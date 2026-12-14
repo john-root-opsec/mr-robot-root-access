@@ -4,7 +4,12 @@
 
   <img src="https://img.shields.io/badge/MR.ROBOT-ROOT_ACCESS-B5121B?style=for-the-badge&labelColor=080808&color=B5121B" alt="MR. ROBOT — ROOT ACCESS">
 
-  <h3>AUTHORIZED CTF · PENETRATION TESTING · LINUX PRIVILEGE ESCALATION</h3>
+  <div align="center">
+
+  <img src="https://img.shields.io/badge/AUTHORIZED_CTF_%C2%B7_PENETRATION_TESTING_%C2%B7_LINUX_PRIVILEGE_ESCALATION-B5121B?style=for-the-badge&labelColor=080808&color=B5121B" alt="AUTHORIZED CTF · PENETRATION TESTING · LINUX PRIVILEGE ESCALATION">
+  
+
+</div>
 
   <p>
     <img src="https://img.shields.io/badge/TRYHACKME-MR_ROBOT_CTF-B5121B?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe">
@@ -31,7 +36,14 @@
 
   <sub>FIELD DOCUMENT // 001 &nbsp;·&nbsp; SECURITY RESEARCH &nbsp;·&nbsp; TRYHACKME</sub>
 
-  <h2 id="overview">01 / OPERATOR OVERVIEW</h2>
+  <a id="overview"></a>
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/01_%2F_OPERATOR_OVERVIEW-B5121B?style=for-the-badge&labelColor=080808&color=B5121B" alt="01 / OPERATOR OVERVIEW">
+  
+
+</div>
 
 </div>
 
@@ -44,7 +56,14 @@ The exercise followed a practical progression through network reconnaissance, we
 
 <div align="center">
 
-  <h2 id="operation-brief">02 / OPERATION BRIEF</h2>
+  <a id="operation-brief"></a>
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/02_%2F_OPERATION_BRIEF-B5121B?style=for-the-badge&labelColor=080808&color=B5121B" alt="02 / OPERATION BRIEF">
+  
+
+</div>
 
 </div>
 
@@ -79,7 +98,14 @@ The exercise followed a practical progression through network reconnaissance, we
 
 <div align="center">
 
-  <h2 id="attack-surface">03 / TOOLING &amp; ATTACK SURFACE</h2>
+  <a id="attack-surface"></a>
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/03_%2F_TOOLING_%26amp%3B_ATTACK_SURFACE-B5121B?style=for-the-badge&labelColor=080808&color=B5121B" alt="03 / TOOLING &amp; ATTACK SURFACE">
+  
+
+</div>
   <sub>TOOLS WERE USED AS PARTS OF A SEQUENTIAL LAB WORKFLOW</sub>
 
 </div>
@@ -136,7 +162,14 @@ The exercise followed a practical progression through network reconnaissance, we
 
 <div align="center">
 
-  <h2 id="methodology">04 / TECHNICAL METHODOLOGY</h2>
+  <a id="methodology"></a>
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/04_%2F_TECHNICAL_METHODOLOGY-B5121B?style=for-the-badge&labelColor=080808&color=B5121B" alt="04 / TECHNICAL METHODOLOGY">
+  
+
+</div>
   <sub>RECONNAISSANCE → ENUMERATION → ACCESS → PRIVILEGE ANALYSIS</sub>
 
 </div>
@@ -267,7 +300,14 @@ The three keys were retrieved and submitted to TryHackMe. The room accepted the 
 
 <div align="center">
 
-  <h2 id="evidence">05 / EVIDENCE ARCHIVE</h2>
+  <a id="evidence"></a>
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/05_%2F_EVIDENCE_ARCHIVE-B5121B?style=for-the-badge&labelColor=080808&color=B5121B" alt="05 / EVIDENCE ARCHIVE">
+  
+
+</div>
   <sub>SCREENSHOT INDEX · STAGE-BY-STAGE DOCUMENTATION</sub>
 
 </div>
@@ -297,7 +337,12 @@ See **[docs/methodology.md](./docs/methodology.md)** for the expanded technical 
 
 <div align="center">
 
-  <h2>06 / KEY TECHNICAL TAKEAWAYS</h2>
+  <div align="center">
+
+  <img src="https://img.shields.io/badge/06_%2F_KEY_TECHNICAL_TAKEAWAYS-B5121B?style=for-the-badge&labelColor=080808&color=B5121B" alt="06 / KEY TECHNICAL TAKEAWAYS">
+  
+
+</div>
 
 </div>
 
@@ -316,9 +361,19 @@ See **[docs/methodology.md](./docs/methodology.md)** for the expanded technical 
 
 <div align="center">
 
-  <h2>07 / FINAL STATUS</h2>
+  <div align="center">
 
-  <h3>CTF COMPLETED // ROOT ACCESS OBTAINED</h3>
+  <img src="https://img.shields.io/badge/07_%2F_FINAL_STATUS-B5121B?style=for-the-badge&labelColor=080808&color=B5121B" alt="07 / FINAL STATUS">
+  
+
+</div>
+
+  <div align="center">
+
+  <img src="https://img.shields.io/badge/CTF_COMPLETED_%2F%2F_ROOT_ACCESS_OBTAINED-B5121B?style=for-the-badge&labelColor=080808&color=B5121B" alt="CTF COMPLETED // ROOT ACCESS OBTAINED">
+  
+
+</div>
 
   <p><strong>THREE KEYS RECOVERED · LAB OBJECTIVES COMPLETED</strong></p>
 
