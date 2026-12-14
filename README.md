@@ -19,13 +19,13 @@
   </p>
 
   <p>
-    <a href="#01-overview">01 OVERVIEW</a> ·
-    <a href="#02-objectives">02 OBJECTIVES</a> ·
-    <a href="#03-lab-environment">03 LAB</a> ·
-    <a href="#04-toolkit">04 TOOLKIT</a> ·
-    <a href="#05-methodology">05 METHODOLOGY</a> ·
-    <a href="#06-evidence">06 EVIDENCE</a> ·
-    <a href="#07-results">07 RESULTS</a>
+    <a href="#overview">01 OVERVIEW</a> ·
+    <a href="#operation-brief">02 OBJECTIVES</a> ·
+    <a href="#attack-surface">03 LAB</a> ·
+    <a href="#attack-surface">04 TOOLKIT</a> ·
+    <a href="#methodology">05 METHODOLOGY</a> ·
+    <a href="#evidence">06 EVIDENCE</a> ·
+    <a href="#final-status">07 RESULTS</a>
   </p>
 
 </div>
