@@ -1,29 +1,26 @@
-<!--
-  MR. ROBOT — ROOT ACCESS
-  Dark editorial / crimson security-lab project README.
--->
+<!-- MR. ROBOT / ROOT ACCESS — README VISUAL SYSTEM -->
 
 <div align="center">
 
-  <img src="./assets/mr-robot-root-access.svg" alt="MR. ROBOT — ROOT ACCESS" width="100%">
+  <img src="https://img.shields.io/badge/MR.ROBOT-ROOT_ACCESS-B5121B?style=for-the-badge&labelColor=080808&color=B5121B" alt="MR. ROBOT — ROOT ACCESS">
+
+  <h3>AUTHORIZED CTF · PENETRATION TESTING · LINUX PRIVILEGE ESCALATION</h3>
 
   <p>
-    <strong>PENETRATION TESTING · LINUX ENUMERATION · PRIVILEGE ESCALATION</strong>
+    <img src="https://img.shields.io/badge/TRYHACKME-MR_ROBOT_CTF-B5121B?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe">
+    <img src="https://img.shields.io/badge/KALI_LINUX-ATTACK_PLATFORM-171717?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux">
+    <img src="https://img.shields.io/badge/STATUS-COMPLETED-167C3A?style=for-the-badge" alt="Completed">
+    <img src="https://img.shields.io/badge/SCOPE-AUTHORIZED_LAB-333333?style=for-the-badge" alt="Authorized lab">
   </p>
 
   <p>
-    <a href="https://tryhackme.com/room/mrrobot"><img src="https://img.shields.io/badge/TRYHACKME-MR_ROBOT_CTF-B5121B?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe Mr Robot CTF"></a>
-    <img src="https://img.shields.io/badge/PLATFORM-KALI_LINUX-111111?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux">
-    <img src="https://img.shields.io/badge/STATUS-COMPLETED-7A1118?style=for-the-badge" alt="Completed">
-    <img src="https://img.shields.io/badge/SCOPE-AUTHORIZED_LAB-222222?style=for-the-badge" alt="Authorized lab">
-  </p>
-
-  <p>
-    <a href="#overview">OVERVIEW</a> &nbsp;·&nbsp;
-    <a href="#operation-brief">OPERATION BRIEF</a> &nbsp;·&nbsp;
-    <a href="#attack-surface">ATTACK SURFACE</a> &nbsp;·&nbsp;
-    <a href="#methodology">METHODOLOGY</a> &nbsp;·&nbsp;
-    <a href="#evidence">EVIDENCE</a>
+    <a href="#01-overview">01 OVERVIEW</a> ·
+    <a href="#02-objectives">02 OBJECTIVES</a> ·
+    <a href="#03-lab-environment">03 LAB</a> ·
+    <a href="#04-toolkit">04 TOOLKIT</a> ·
+    <a href="#05-methodology">05 METHODOLOGY</a> ·
+    <a href="#06-evidence">06 EVIDENCE</a> ·
+    <a href="#07-results">07 RESULTS</a>
   </p>
 
 </div>
@@ -61,6 +58,12 @@ The exercise followed a practical progression through network reconnaissance, we
 | **Final objective** | Retrieve the three CTF keys and complete the room |
 | **Outcome** | Completed — root-level access obtained in the lab |
 
+<div align="center">
+
+  <img src="https://img.shields.io/badge/▸-Mission_objectives-202020?style=flat-square&labelColor=8B111B&color=202020" alt="Mission objectives">
+
+</div>
+
 ### Mission objectives
 
 - [x] Identify the target and enumerate exposed services.
@@ -92,6 +95,12 @@ The exercise followed a practical progression through network reconnaissance, we
 | **Netcat** | Shell connection handling |
 | **John the Ripper** | Password-hash auditing |
 | **Linux CLI** | System enumeration and privilege analysis |
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/▸-Workflow_map-202020?style=flat-square&labelColor=8B111B&color=202020" alt="Workflow map">
+
+</div>
 
 ### Workflow map
 
@@ -132,6 +141,12 @@ The exercise followed a practical progression through network reconnaissance, we
 
 </div>
 
+<div align="center">
+
+  <img src="https://img.shields.io/badge/▸-01_%E2%80%94_Network_reconnaissance-202020?style=flat-square&labelColor=8B111B&color=202020" alt="01 — Network reconnaissance">
+
+</div>
+
 ### 01 — Network reconnaissance
 
 **Objective:** Confirm connectivity and identify exposed services.
@@ -140,6 +155,12 @@ The exercise followed a practical progression through network reconnaissance, we
 
 Connected to the TryHackMe network and confirmed reachability of the lab target. Nmap identified accessible SSH and HTTP(S) services in the observed scan. The results guided the subsequent enumeration.
 
+<div align="center">
+
+  <img src="https://img.shields.io/badge/▸-02_%E2%80%94_Web_enumeration-202020?style=flat-square&labelColor=8B111B&color=202020" alt="02 — Web enumeration">
+
+</div>
+
 ### 02 — Web enumeration
 
 **Objective:** Identify accessible paths and application entry points.
@@ -147,6 +168,12 @@ Connected to the TryHackMe network and confirmed reachability of the lab target.
 **Tooling:** Gobuster.
 
 Directory discovery identified WordPress-related paths and other web resources. Findings were treated as leads for manual validation, not as vulnerabilities by themselves.
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/▸-03_%E2%80%94_HTTP_traffic_inspection-202020?style=flat-square&labelColor=8B111B&color=202020" alt="03 — HTTP traffic inspection">
+
+</div>
 
 ### 03 — HTTP traffic inspection
 
@@ -158,6 +185,12 @@ The browser's HTTP traffic was inspected through Burp Suite. The captured histor
 
 **Technical note:** This demonstrates HTTP interception and inspection. It is not presented as proof that Burp Suite itself exploited the application.
 
+<div align="center">
+
+  <img src="https://img.shields.io/badge/▸-04_%E2%80%94_WordPress_assessment-202020?style=flat-square&labelColor=8B111B&color=202020" alt="04 — WordPress assessment">
+
+</div>
+
 ### 04 — WordPress assessment
 
 **Objective:** Collect security-relevant information about the WordPress application.
@@ -165,6 +198,12 @@ The browser's HTTP traffic was inspected through Burp Suite. The captured histor
 **Tooling:** WPScan.
 
 WPScan was used to enumerate the installation and review information exposed by the application. Authentication testing was conducted within the authorized CTF scope.
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/▸-05_%E2%80%94_Initial_shell_access-202020?style=flat-square&labelColor=8B111B&color=202020" alt="05 — Initial shell access">
+
+</div>
 
 ### 05 — Initial shell access
 
@@ -174,11 +213,23 @@ WPScan was used to enumerate the installation and review information exposed by 
 
 A shell session was established with the lab host. Basic system-identification commands were used to inspect the session context. The initial shell operated with restricted privileges.
 
+<div align="center">
+
+  <img src="https://img.shields.io/badge/▸-06_%E2%80%94_Linux_enumeration-202020?style=flat-square&labelColor=8B111B&color=202020" alt="06 — Linux enumeration">
+
+</div>
+
 ### 06 — Linux enumeration
 
 **Objective:** Understand local users, permissions, files, and privilege boundaries.
 
 Reviewed local users, home directories, file permissions, password-hash material, and available executables to identify potential privilege boundaries.
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/▸-07_%E2%80%94_Password-hash_auditing-202020?style=flat-square&labelColor=8B111B&color=202020" alt="07 — Password-hash auditing">
+
+</div>
 
 ### 07 — Password-hash auditing
 
@@ -188,6 +239,12 @@ Reviewed local users, home directories, file permissions, password-hash material
 
 John the Ripper was used to test the recovered hash against candidate material. Sensitive credentials and reusable secrets are intentionally excluded from this repository.
 
+<div align="center">
+
+  <img src="https://img.shields.io/badge/▸-08_%E2%80%94_Privilege_escalation-202020?style=flat-square&labelColor=8B111B&color=202020" alt="08 — Privilege escalation">
+
+</div>
+
 ### 08 — Privilege escalation
 
 **Objective:** Identify and validate a path from the restricted account to root.
@@ -195,6 +252,12 @@ John the Ripper was used to test the recovered hash against candidate material. 
 **Finding:** An Nmap binary with SUID permissions.
 
 Enumeration revealed an Nmap executable with SUID permissions. Its interactive functionality was investigated and provided the privilege-escalation path used to obtain root-level access in the intentionally vulnerable machine.
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/▸-09_%E2%80%94_CTF_completion-202020?style=flat-square&labelColor=8B111B&color=202020" alt="09 — CTF completion">
+
+</div>
 
 ### 09 — CTF completion
 
@@ -266,6 +329,12 @@ See **[docs/methodology.md](./docs/methodology.md)** for the expanded technical 
 </div>
 
 ---
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/▸-Disclaimer-202020?style=flat-square&labelColor=8B111B&color=202020" alt="Disclaimer">
+
+</div>
 
 ### Disclaimer
 
