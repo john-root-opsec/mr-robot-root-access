@@ -13,7 +13,7 @@
   <filter id="redglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <rect width="1600" height="900" fill="url(#bg)"/>
-<rect width="1600" height="600" fill="url(#grid)"/>
+<rect width="1600" height="900" fill="url(#grid)"/>
 <ellipse cx="805" cy="320" rx="620" ry="330" fill="url(#glow)"/>
 <path d="M0 120H1600M0 780H1600" stroke="#9c151c" stroke-opacity=".65"/>
 <path d="M28 28H1572V872H28Z" fill="none" stroke="#777" stroke-opacity=".34" stroke-width="2"/>
@@ -68,7 +68,7 @@
  <text x="465" y="310">0x7F  0x45  0x4C  0x46</text><text x="1080" y="320">01010010 01001111</text>
  <text x="470" y="725">SSH // HTTP // LINUX</text><text x="1080" y="725">UID=0 // SUID // ROOT</text>
 </g>
-<rect width="1600" height="600" fill="url(#scan)"/>
+<rect width="1600" height="900" fill="url(#scan)"/>
 <path d="M42 820H1558" stroke="#d2d2d2" stroke-opacity=".2"/>
 <text x="800" y="850" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="4" fill="#858585">MR-ROBOT-ROOT-ACCESS // TRYHACKME LAB WALKTHROUGH</text>
 </svg>
