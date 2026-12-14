@@ -1,138 +1,279 @@
-![MR. ROBOT — ROOT ACCESS | Penetration Testing & Linux Privilege Escalation](./assets/mr-robot-root-access.svg)
+<!--
+  MR. ROBOT — ROOT ACCESS
+  Dark editorial / crimson security-lab project README.
+-->
 
 <div align="center">
-  <strong>HANDS-ON PENETRATION TESTING &amp; LINUX PRIVILEGE ESCALATION</strong>
+
+  <img src="./assets/mr-robot-root-access.svg" alt="MR. ROBOT — ROOT ACCESS" width="100%">
+
+  <p>
+    <strong>PENETRATION TESTING · LINUX ENUMERATION · PRIVILEGE ESCALATION</strong>
+  </p>
+
+  <p>
+    <a href="https://tryhackme.com/room/mrrobot"><img src="https://img.shields.io/badge/TRYHACKME-MR_ROBOT_CTF-B5121B?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe Mr Robot CTF"></a>
+    <img src="https://img.shields.io/badge/PLATFORM-KALI_LINUX-111111?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux">
+    <img src="https://img.shields.io/badge/STATUS-COMPLETED-7A1118?style=for-the-badge" alt="Completed">
+    <img src="https://img.shields.io/badge/SCOPE-AUTHORIZED_LAB-222222?style=for-the-badge" alt="Authorized lab">
+  </p>
+
+  <p>
+    <a href="#overview">OVERVIEW</a> &nbsp;·&nbsp;
+    <a href="#operation-brief">OPERATION BRIEF</a> &nbsp;·&nbsp;
+    <a href="#attack-surface">ATTACK SURFACE</a> &nbsp;·&nbsp;
+    <a href="#methodology">METHODOLOGY</a> &nbsp;·&nbsp;
+    <a href="#evidence">EVIDENCE</a>
+  </p>
+
 </div>
-
-![Platform](https://img.shields.io/badge/Platform-TryHackMe-red)
-![Category](https://img.shields.io/badge/Focus-Penetration%20Testing-blue)
-![Status](https://img.shields.io/badge/Status-Completed-success)
-![Environment](https://img.shields.io/badge/Environment-Kali%20Linux-black)
-
-## Overview
-
-This repository documents my practical work on the **Mr. Robot CTF** room on TryHackMe. It presents the methodology, tools, observations, and selected screenshots from an authorized, intentionally vulnerable lab environment.
-
-The exercise covered network reconnaissance, web enumeration, WordPress assessment, HTTP traffic inspection, initial access, Linux enumeration, and privilege escalation.
-
-> **Lab scope:** All testing described here was performed against the TryHackMe lab machine, not a public production system.
-
-## Objectives
-
-- Identify the target and enumerate exposed services.
-- Discover web resources and application entry points.
-- Inspect HTTP requests and responses with Burp Suite.
-- Enumerate the WordPress installation with WPScan.
-- Establish and inspect an initial shell session.
-- Review Linux users, permissions, hashes, and binaries.
-- Identify and validate a privilege-escalation path.
-- Retrieve the three CTF keys and complete the room.
-
-## Lab Environment
-
-| Item | Details |
-|---|---|
-| Platform | TryHackMe |
-| Room | Mr. Robot CTF |
-| Attacker environment | Kali Linux |
-| Target | Ephemeral TryHackMe lab machine |
-| Scope | Authorized CTF environment |
-
-Target IP addresses and VPN details are intentionally omitted because they are temporary lab information.
-
-## Tools Used
-
-| Tool | Role in the assessment |
-|---|---|
-| OpenVPN | Connect to the TryHackMe lab network |
-| Nmap | Host and service enumeration |
-| Gobuster | Web directory and resource discovery |
-| Burp Suite Community | HTTP request/response inspection |
-| WPScan | WordPress enumeration |
-| Hydra | Authentication testing in the lab |
-| Netcat | Shell connection handling |
-| John the Ripper | Password-hash auditing |
-| Linux CLI | System enumeration and privilege analysis |
-
-## Methodology
-
-### 1. Network reconnaissance
-
-Connected to the TryHackMe network and confirmed reachability of the lab target. Nmap was used to identify accessible services and collect service-version information.
-
-### 2. Web enumeration
-
-Used Gobuster to discover web paths and resources exposed by the target web server. Findings helped identify the WordPress application and other relevant files.
-
-### 3. HTTP traffic inspection
-
-Configured the browser to route traffic through Burp Suite Community. The HTTP history captured a POST request to the WordPress login endpoint, including request parameters and the corresponding server response.
-
-This evidence demonstrates HTTP interception and inspection; it is not presented as proof that Burp itself exploited the application.
-
-### 4. WordPress assessment
-
-Used WPScan to enumerate the WordPress installation and review information exposed by the application. Authentication testing was conducted within the authorized CTF scope.
-
-### 5. Initial access
-
-Established a shell session with the lab host and confirmed the context of the session through basic system-identification commands.
-
-### 6. Linux enumeration
-
-Reviewed local users, home directories, file permissions, password-hash material, and available executables to understand the system and identify potential privilege boundaries.
-
-### 7. Password-hash auditing
-
-Used John the Ripper to audit the recovered password hash during the lab exercise. Sensitive credentials and reusable secrets are not reproduced in this repository.
-
-### 8. Privilege escalation
-
-Identified an Nmap binary with SUID permissions and investigated its interactive functionality. This provided the privilege-escalation path used to obtain root-level access in the intentionally vulnerable machine.
-
-### 9. CTF completion
-
-Retrieved the three keys and submitted them to TryHackMe, completing the room.
-
-## Evidence
-
-Screenshots are organized in the `evidence/` directory and grouped by stage:
-
-| Stage | Evidence |
-|---|---|
-| Network access | VPN connection and target reachability |
-| Reconnaissance | Nmap service scan |
-| Web discovery | Gobuster results and discovered resources |
-| HTTP analysis | Burp Suite HTTP history |
-| WordPress assessment | WPScan findings |
-| Initial access | Reverse-shell session |
-| Linux enumeration | User context, permissions, and hash-audit process |
-| Privilege escalation | SUID Nmap discovery and root session |
-| Completion | TryHackMe room completion and accepted keys |
-
-See [evidence/README.md](evidence/README.md) for the evidence index and notes.
-
-## Key Learnings
-
-- Structured reconnaissance and service enumeration.
-- Web content discovery and attack-surface mapping.
-- HTTP proxying and request/response analysis.
-- WordPress security enumeration.
-- Shell access and Linux post-exploitation enumeration.
-- Password-hash auditing.
-- SUID permissions and Linux privilege escalation.
-- Recording technical findings as reproducible evidence.
-
-## Result
-
-**Completed — three CTF keys recovered and root-level access obtained in the TryHackMe lab.**
-
-## Disclaimer
-
-This repository is for educational and portfolio purposes. All activities were performed within the explicitly authorized TryHackMe Mr. Robot CTF environment. Do not apply these techniques to systems without explicit permission.
 
 ---
 
-**Author:** João Batista  
-**GitHub:** [@john-root-opsec](https://github.com/john-root-opsec)  
-**Lab:** [TryHackMe — Mr. Robot](https://tryhackme.com/room/mrrobot)
+<div align="center">
+
+  <sub>FIELD DOCUMENT // 001 &nbsp;·&nbsp; SECURITY RESEARCH &nbsp;·&nbsp; TRYHACKME</sub>
+
+  <h2 id="overview">01 / OPERATOR OVERVIEW</h2>
+
+</div>
+
+This repository documents my hands-on completion of the **Mr. Robot CTF** room on TryHackMe. It records the methodology, tools, observations, and supporting evidence from an authorized, intentionally vulnerable lab environment.
+
+The exercise followed a practical progression through network reconnaissance, web enumeration, WordPress assessment, HTTP traffic inspection, initial shell access, Linux enumeration, password-hash auditing, and privilege escalation.
+
+> **SCOPE / AUTHORIZATION**  
+> All testing documented here was performed against the designated TryHackMe lab machine. No public production system was targeted. Target IP addresses and VPN details are omitted because they are temporary lab information.
+
+<div align="center">
+
+  <h2 id="operation-brief">02 / OPERATION BRIEF</h2>
+
+</div>
+
+| FIELD | DETAILS |
+|:---|:---|
+| **Exercise** | Mr. Robot CTF |
+| **Platform** | TryHackMe |
+| **Attacker environment** | Kali Linux |
+| **Target environment** | Ephemeral TryHackMe lab machine |
+| **Assessment type** | Network and web enumeration, Linux post-exploitation |
+| **Final objective** | Retrieve the three CTF keys and complete the room |
+| **Outcome** | Completed — root-level access obtained in the lab |
+
+### Mission objectives
+
+- [x] Identify the target and enumerate exposed services.
+- [x] Discover web resources and application entry points.
+- [x] Inspect HTTP requests and responses with Burp Suite.
+- [x] Enumerate the WordPress installation with WPScan.
+- [x] Establish and inspect an initial shell session.
+- [x] Review Linux users, permissions, hashes, and binaries.
+- [x] Identify and validate a privilege-escalation path.
+- [x] Retrieve the three CTF keys and complete the room.
+
+---
+
+<div align="center">
+
+  <h2 id="attack-surface">03 / TOOLING &amp; ATTACK SURFACE</h2>
+  <sub>TOOLS WERE USED AS PARTS OF A SEQUENTIAL LAB WORKFLOW</sub>
+
+</div>
+
+| TOOL | FUNCTION IN THIS EXERCISE |
+|:---|:---|
+| **OpenVPN** | Connection to the TryHackMe lab network |
+| **Nmap** | Host and service enumeration |
+| **Gobuster** | Web directory and resource discovery |
+| **Burp Suite Community** | HTTP request/response inspection |
+| **WPScan** | WordPress enumeration |
+| **Hydra** | Authentication testing within the lab |
+| **Netcat** | Shell connection handling |
+| **John the Ripper** | Password-hash auditing |
+| **Linux CLI** | System enumeration and privilege analysis |
+
+### Workflow map
+
+<div align="center">
+
+  <table>
+    <tr>
+      <td align="center"><strong>01</strong><br>RECON</td>
+      <td align="center">➜</td>
+      <td align="center"><strong>02</strong><br>WEB ENUM</td>
+      <td align="center">➜</td>
+      <td align="center"><strong>03</strong><br>HTTP ANALYSIS</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>04</strong><br>WORDPRESS</td>
+      <td align="center">➜</td>
+      <td align="center"><strong>05</strong><br>INITIAL SHELL</td>
+      <td align="center">➜</td>
+      <td align="center"><strong>06</strong><br>LINUX ENUM</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>07</strong><br>HASH AUDIT</td>
+      <td align="center">➜</td>
+      <td align="center"><strong>08</strong><br>PRIVILEGE ESCALATION</td>
+      <td align="center">➜</td>
+      <td align="center"><strong>09</strong><br>CTF COMPLETE</td>
+    </tr>
+  </table>
+
+</div>
+
+---
+
+<div align="center">
+
+  <h2 id="methodology">04 / TECHNICAL METHODOLOGY</h2>
+  <sub>RECONNAISSANCE → ENUMERATION → ACCESS → PRIVILEGE ANALYSIS</sub>
+
+</div>
+
+### 01 — Network reconnaissance
+
+**Objective:** Confirm connectivity and identify exposed services.
+
+**Tooling:** OpenVPN, ping, Nmap.
+
+Connected to the TryHackMe network and confirmed reachability of the lab target. Nmap identified accessible SSH and HTTP(S) services in the observed scan. The results guided the subsequent enumeration.
+
+### 02 — Web enumeration
+
+**Objective:** Identify accessible paths and application entry points.
+
+**Tooling:** Gobuster.
+
+Directory discovery identified WordPress-related paths and other web resources. Findings were treated as leads for manual validation, not as vulnerabilities by themselves.
+
+### 03 — HTTP traffic inspection
+
+**Objective:** Understand the login request and corresponding server response.
+
+**Tooling:** Burp Suite Community.
+
+The browser's HTTP traffic was inspected through Burp Suite. The captured history included a POST request to `/wp-login.php`, its submitted parameters, and the HTTP response.
+
+**Technical note:** This demonstrates HTTP interception and inspection. It is not presented as proof that Burp Suite itself exploited the application.
+
+### 04 — WordPress assessment
+
+**Objective:** Collect security-relevant information about the WordPress application.
+
+**Tooling:** WPScan.
+
+WPScan was used to enumerate the installation and review information exposed by the application. Authentication testing was conducted within the authorized CTF scope.
+
+### 05 — Initial shell access
+
+**Objective:** Establish the initial system context.
+
+**Tooling:** Netcat and Linux command-line utilities.
+
+A shell session was established with the lab host. Basic system-identification commands were used to inspect the session context. The initial shell operated with restricted privileges.
+
+### 06 — Linux enumeration
+
+**Objective:** Understand local users, permissions, files, and privilege boundaries.
+
+Reviewed local users, home directories, file permissions, password-hash material, and available executables to identify potential privilege boundaries.
+
+### 07 — Password-hash auditing
+
+**Objective:** Audit recovered hash material as part of the CTF workflow.
+
+**Tooling:** John the Ripper.
+
+John the Ripper was used to test the recovered hash against candidate material. Sensitive credentials and reusable secrets are intentionally excluded from this repository.
+
+### 08 — Privilege escalation
+
+**Objective:** Identify and validate a path from the restricted account to root.
+
+**Finding:** An Nmap binary with SUID permissions.
+
+Enumeration revealed an Nmap executable with SUID permissions. Its interactive functionality was investigated and provided the privilege-escalation path used to obtain root-level access in the intentionally vulnerable machine.
+
+### 09 — CTF completion
+
+The three keys were retrieved and submitted to TryHackMe. The room accepted the keys and the exercise was completed.
+
+---
+
+<div align="center">
+
+  <h2 id="evidence">05 / EVIDENCE ARCHIVE</h2>
+  <sub>SCREENSHOT INDEX · STAGE-BY-STAGE DOCUMENTATION</sub>
+
+</div>
+
+Screenshots are organized in the `evidence/` directory. The index below maps each evidence file to its corresponding stage.
+
+| FILE | DOCUMENTED STAGE |
+|:---|:---|
+| `01-vpn-connection.png` | OpenVPN connection to the TryHackMe lab |
+| `02-target-reachability.png` | Target reachability check |
+| `03-nmap-enumeration.png` | Nmap service enumeration |
+| `04-gobuster-enumeration.png` | Web directory discovery |
+| `05-burp-http-history.png` | Burp Suite HTTP history |
+| `06-wpscan-enumeration.png` | WPScan WordPress findings |
+| `07-initial-shell.png` | Initial shell session |
+| `08-linux-enumeration.png` | Linux user and permission enumeration |
+| `09-hash-auditing.png` | John the Ripper hash-audit process |
+| `10-suid-discovery.png` | SUID binary discovery |
+| `11-root-access.png` | Root-level access in the lab |
+| `12-tryhackme-completion.png` | TryHackMe completion evidence |
+
+See **[evidence/README.md](./evidence/README.md)** for the evidence index and publication notes.
+
+See **[docs/methodology.md](./docs/methodology.md)** for the expanded technical walkthrough.
+
+---
+
+<div align="center">
+
+  <h2>06 / KEY TECHNICAL TAKEAWAYS</h2>
+
+</div>
+
+| DOMAIN | PRACTICAL EXPERIENCE |
+|:---|:---|
+| Network reconnaissance | Connectivity validation and service enumeration |
+| Web security | Directory discovery and attack-surface mapping |
+| HTTP analysis | Proxying and request/response inspection |
+| WordPress | Application security enumeration |
+| Linux | Shell access and post-exploitation enumeration |
+| Credential auditing | Password-hash auditing |
+| Privilege management | SUID permissions and privilege escalation |
+| Technical reporting | Evidence organization and reproducible documentation |
+
+---
+
+<div align="center">
+
+  <h2>07 / FINAL STATUS</h2>
+
+  <h3>CTF COMPLETED // ROOT ACCESS OBTAINED</h3>
+
+  <p><strong>THREE KEYS RECOVERED · LAB OBJECTIVES COMPLETED</strong></p>
+
+  <a href="https://tryhackme.com/room/mrrobot">
+    <img src="https://img.shields.io/badge/OPEN_LAB-TRYHACKME_MR_ROBOT-B5121B?style=for-the-badge&logo=tryhackme&logoColor=white" alt="Open TryHackMe lab">
+  </a>
+
+</div>
+
+---
+
+### Disclaimer
+
+This repository is intended for educational and portfolio purposes. All activities were performed within the explicitly authorized TryHackMe Mr. Robot CTF environment. Do not apply these techniques to systems without explicit permission.
+
+<div align="center">
+
+  <sub>JOÃO BATISTA · <a href="https://github.com/john-root-opsec">@john-root-opsec</a></sub><br>
+  <sub>MR. ROBOT CTF // SECURITY LAB DOCUMENTATION</sub>
+
+</div>
