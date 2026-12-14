@@ -124,7 +124,6 @@
   <rect x="133" y="57" width="15" height="29" rx="1.5" fill="#ff344c" stroke="#ff9aa5" stroke-width="1">
     <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.42;.5;.92;1" dur="1.15s" repeatCount="indefinite"/>
   </rect>
-  <rect x="136" y="60" width="3" height="23" fill="#ffd4d9" opacity=".75"/>
 </g>
 
 <!-- A restrained moving highlight confined to the central title area -->
