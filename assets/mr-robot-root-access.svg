@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
 <title id="title">MR. ROBOT — ROOT ACCESS</title>
 <desc id="desc">Cinematic dark cybersecurity banner with dimensional crimson typography, Linux terminal panels, network nodes, and abstract masked silhouette.</desc>
 <defs>
@@ -12,12 +12,12 @@
   <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="12"/><feComponentTransfer><feFuncA type="linear" slope=".65"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <filter id="redglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1600" height="600" fill="url(#bg)"/>
+<rect width="1600" height="900" fill="url(#bg)"/>
 <rect width="1600" height="600" fill="url(#grid)"/>
 <ellipse cx="805" cy="320" rx="620" ry="330" fill="url(#glow)"/>
-<path d="M0 90H1600M0 510H1600" stroke="#9c151c" stroke-opacity=".65"/>
-<path d="M28 28H1572V572H28Z" fill="none" stroke="#777" stroke-opacity=".34" stroke-width="2"/>
-<path d="M40 40H1560V560H40Z" fill="none" stroke="#e21b23" stroke-opacity=".45" stroke-width="1"/>
+<path d="M0 120H1600M0 780H1600" stroke="#9c151c" stroke-opacity=".65"/>
+<path d="M28 28H1572V872H28Z" fill="none" stroke="#777" stroke-opacity=".34" stroke-width="2"/>
+<path d="M40 40H1560V860H40Z" fill="none" stroke="#e21b23" stroke-opacity=".45" stroke-width="1"/>
 <!-- abstract network traces -->
 <g fill="none" stroke="#e21b23" stroke-opacity=".5" stroke-width="2">
  <path d="M90 150H240L290 200H390M1510 140H1380L1320 200H1240M80 440H210L260 390H350M1520 450H1390L1330 400H1240"/>
@@ -25,7 +25,7 @@
 </g>
 <g fill="#ef3037" filter="url(#redglow)"><circle cx="240" cy="150" r="4"/><circle cx="390" cy="200" r="4"/><circle cx="1380" cy="140" r="4"/><circle cx="1240" cy="200" r="4"/><circle cx="210" cy="440" r="4"/><circle cx="1390" cy="450" r="4"/></g>
 <!-- left terminal -->
-<g transform="translate(88 205) rotate(-4 150 100)" filter="url(#shadow)">
+<g transform="translate(88 455) rotate(-4 150 100)" filter="url(#shadow)">
  <rect width="300" height="176" rx="12" fill="url(#glass)" stroke="#777" stroke-opacity=".7"/>
  <path d="M0 36H300" stroke="#8e171d"/>
  <circle cx="20" cy="18" r="5" fill="#e21b23"/><circle cx="38" cy="18" r="5" fill="#b6a05b"/><circle cx="56" cy="18" r="5" fill="#5c9b69"/>
@@ -36,7 +36,7 @@
  <text x="20" y="157" fill="#e34a50" font-family="monospace" font-size="12">_ access: authorized lab</text>
 </g>
 <!-- right terminal -->
-<g transform="translate(1210 215) rotate(4 150 90)" filter="url(#shadow)">
+<g transform="translate(1210 455) rotate(4 150 90)" filter="url(#shadow)">
  <rect width="300" height="170" rx="12" fill="url(#glass)" stroke="#777" stroke-opacity=".7"/>
  <path d="M0 36H300" stroke="#8e171d"/>
  <circle cx="20" cy="18" r="5" fill="#e21b23"/><circle cx="38" cy="18" r="5" fill="#b6a05b"/><circle cx="56" cy="18" r="5" fill="#5c9b69"/>
@@ -46,7 +46,7 @@
  <text x="20" y="145" fill="#d7d7d7" font-family="monospace" font-size="12">$ id && uname -a</text>
 </g>
 <!-- abstract mask silhouette -->
-<g transform="translate(800 170)" filter="url(#shadow)">
+<g transform="translate(800 440)" filter="url(#shadow)">
  <path d="M-112 -70Q-145 -25 -130 70L-95 170Q0 235 95 170L130 70Q145 -25 112 -70Q0 -145 -112 -70Z" fill="#080808" stroke="#6c1117" stroke-width="5"/>
  <path d="M-84 -30Q0 -85 84 -30L72 95Q0 155 -72 95Z" fill="#171717" stroke="#a7a7a7" stroke-opacity=".45" stroke-width="3"/>
  <path d="M-66 8Q-38 -12 -12 8M12 8Q38 -12 66 8" fill="none" stroke="#e21b23" stroke-width="9" stroke-linecap="round"/>
@@ -55,20 +55,20 @@
 </g>
 <!-- headline -->
 <g text-anchor="middle" filter="url(#shadow)">
- <text x="800" y="128" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="8" fill="#d6d6d6">AUTHORIZED CTF • SECURITY RESEARCH</text>
- <text x="800" y="290" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="112" font-weight="900" letter-spacing="2" fill="#4a080c" stroke="#7c0c13" stroke-width="2" transform="translate(0 10)">MR. ROBOT</text>
- <text x="800" y="280" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="112" font-weight="900" letter-spacing="2" fill="url(#red)" stroke="#ff5a52" stroke-opacity=".65" stroke-width="1">MR. ROBOT</text>
- <text x="800" y="355" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="800" letter-spacing="13" fill="url(#metal)">ROOT ACCESS</text>
- <path d="M525 382H1075" stroke="#e21b23" stroke-width="2"/>
- <text x="800" y="425" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="#e6e6e6">PENETRATION TESTING &amp; LINUX PRIVILEGE ESCALATION</text>
- <text x="800" y="466" font-family="monospace" font-size="14" letter-spacing="3" fill="#e34a50">RECONNAISSANCE  •  EXPLOITATION  •  PRIVILEGE ESCALATION</text>
+ <text x="800" y="185" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="8" fill="#d6d6d6">AUTHORIZED CTF • SECURITY RESEARCH</text>
+ <text x="800" y="405" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="112" font-weight="900" letter-spacing="2" fill="#4a080c" stroke="#7c0c13" stroke-width="2" transform="translate(0 10)">MR. ROBOT</text>
+ <text x="800" y="395" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="112" font-weight="900" letter-spacing="2" fill="url(#red)" stroke="#ff5a52" stroke-opacity=".65" stroke-width="1">MR. ROBOT</text>
+ <text x="800" y="495" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="800" letter-spacing="13" fill="url(#metal)">ROOT ACCESS</text>
+ <path d="M525 525H1075" stroke="#e21b23" stroke-width="2"/>
+ <text x="800" y="575" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="#e6e6e6">PENETRATION TESTING &amp; LINUX PRIVILEGE ESCALATION</text>
+ <text x="800" y="620" font-family="monospace" font-size="14" letter-spacing="3" fill="#e34a50">RECONNAISSANCE  •  EXPLOITATION  •  PRIVILEGE ESCALATION</text>
 </g>
 <!-- floating data fragments -->
 <g font-family="monospace" font-size="12" fill="#f04a50" opacity=".65">
- <text x="465" y="170">0x7F  0x45  0x4C  0x46</text><text x="1080" y="180">01010010 01001111</text>
- <text x="470" y="505">SSH // HTTP // LINUX</text><text x="1080" y="505">UID=0 // SUID // ROOT</text>
+ <text x="465" y="310">0x7F  0x45  0x4C  0x46</text><text x="1080" y="320">01010010 01001111</text>
+ <text x="470" y="725">SSH // HTTP // LINUX</text><text x="1080" y="725">UID=0 // SUID // ROOT</text>
 </g>
 <rect width="1600" height="600" fill="url(#scan)"/>
-<path d="M42 542H1558" stroke="#d2d2d2" stroke-opacity=".2"/>
-<text x="800" y="550" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="4" fill="#858585">MR-ROBOT-ROOT-ACCESS // TRYHACKME LAB WALKTHROUGH</text>
+<path d="M42 820H1558" stroke="#d2d2d2" stroke-opacity=".2"/>
+<text x="800" y="850" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="4" fill="#858585">MR-ROBOT-ROOT-ACCESS // TRYHACKME LAB WALKTHROUGH</text>
 </svg>
