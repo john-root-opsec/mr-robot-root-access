@@ -1,4 +1,6 @@
-[![MR. ROBOT — ROOT ACCESS](assets/mr-robot-root-access.svg)](assets/mr-robot-root-access.svg)
+<div align="center">
+  <img src="assets/mr-robot-root-access.svg" alt="MR. ROBOT — ROOT ACCESS | Penetration Testing & Linux Privilege Escalation" width="100%">
+</div>
 
 <div align="center">
   <strong>HANDS-ON PENETRATION TESTING &amp; LINUX PRIVILEGE ESCALATION</strong>
