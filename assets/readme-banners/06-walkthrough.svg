@@ -1,41 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-labelledby="title desc">
-<title id="title">06 / WALKTHROUGH</title><desc id="desc">Mr. Robot inspired crimson and black cinematic section banner.</desc>
+<title id="title">06 / WALKTHROUGH</title><desc id="desc">Cinematic Mr. Robot inspired cybersecurity banner in black and crimson with dimensional metallic typography and animated technical artwork.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#020203"/><stop offset=".48" stop-color="#100609"/><stop offset="1" stop-color="#030304"/></linearGradient>
- <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".22" stop-color="#bfc0c2"/><stop offset=".48" stop-color="#f5eeee"/><stop offset=".72" stop-color="#77777b"/><stop offset="1" stop-color="#29292d"/></linearGradient>
- <linearGradient id="red" x2=".15" y2="1"><stop stop-color="#ff858c"/><stop offset=".18" stop-color="#ed2436"/><stop offset=".55" stop-color="#8d0715"/><stop offset=".82" stop-color="#e91b30"/><stop offset="1" stop-color="#39050b"/></linearGradient>
- <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#202126"/><stop offset=".45" stop-color="#08090c"/><stop offset="1" stop-color="#151014"/></linearGradient>
- <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9b1424" stroke-opacity=".18" stroke-width=".7"/></pattern>
- <pattern id="scan" width="3" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H3" stroke="#fff" stroke-opacity=".08"/></pattern>
- <filter id="deep" x="-30%" y="-40%" width="170%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dx="4" dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".85"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="redglow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <radialGradient id="vignette"><stop offset=".2" stop-color="#351018" stop-opacity=".25"/><stop offset="1" stop-color="#000" stop-opacity=".9"/></radialGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020203"/><stop offset=".52" stop-color="#120509"/><stop offset="1" stop-color="#030304"/></linearGradient>
+ <linearGradient id="redmetal" x1="0" y1="0" x2=".15" y2="1"><stop stop-color="#ff9aa1"/><stop offset=".16" stop-color="#ff354b"/><stop offset=".48" stop-color="#c10e26"/><stop offset=".72" stop-color="#680714"/><stop offset="1" stop-color="#210308"/></linearGradient>
+ <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".25" stop-color="#c7c8cb"/><stop offset=".55" stop-color="#f1e8e9"/><stop offset=".82" stop-color="#77777d"/><stop offset="1" stop-color="#27282d"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#34343a"/><stop offset=".2" stop-color="#111216"/><stop offset=".75" stop-color="#050608"/><stop offset="1" stop-color="#1b0b10"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5364"/><stop offset=".5" stop-color="#80101d"/><stop offset="1" stop-color="#24050a"/></linearGradient>
+ <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#fff" stroke-opacity=".055"/></pattern>
+ <pattern id="microgrid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#9d1728" stroke-opacity=".15" stroke-width=".65"/></pattern>
+ <filter id="shadow" x="-30%" y="-40%" width="170%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dx="5" dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".9"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="glow" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <radialGradient id="vignette"><stop offset="0" stop-color="#4a0b18" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".8"/></radialGradient>
 </defs>
-<rect width="1200" height="176" rx="12" fill="url(#bg)"/><rect width="1200" height="176" rx="12" fill="url(#grid)"/><rect width="1200" height="176" rx="12" fill="url(#scan)"/><rect width="1200" height="176" rx="12" fill="url(#vignette)"/>
-<path d="M12 26V18Q12 8 24 8H1176Q1188 8 1188 20V156Q1188 168 1176 168H24Q12 168 12 156V150" fill="none" stroke="#b91427" stroke-width="1.6"/>
-<path d="M22 31H1178M22 145H1178" stroke="#75111c" stroke-width="1"/>
-<path d="M0 0H54L0 54Z" fill="#d9162b"/><path d="M12 15H38M12 22H31" stroke="#080808" stroke-width="2"/>
-<path d="M42 65L65 46H95L112 29" fill="none" stroke="#f02a3c" stroke-width="1.6"/><circle cx="112" cy="29" r="3" fill="#ff3445" filter="url(#redglow)"/>
-<g filter="url(#deep)">
- <path d="M96 37L112 23H157L173 37V132L157 147H112L96 132Z" fill="#21060b" stroke="#f02b3c" stroke-width="2"/>
- <path d="M102 39L116 29H153L167 39V129L153 141H116L102 129Z" fill="url(#red)" stroke="#ff727b" stroke-width="1"/>
- <path d="M106 43L119 34H150L163 43V125L150 136H119L106 125Z" fill="none" stroke="#5a0710" stroke-width="1.5"/>
- <text x="134" y="105" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="900" fill="#fff" stroke="#5c0710" stroke-width="1">06</text>
+<rect width="1200" height="176" rx="12" fill="#000"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#bg)"/>
+<rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#microgrid)"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#scan)"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#vignette)"/>
+<path d="M20 30V20Q20 10 32 10H1168Q1180 10 1180 22V154Q1180 166 1168 166H32Q20 166 20 154V144" fill="none" stroke="#d21b31" stroke-width="1.7"/>
+<path d="M34 32H1166M34 145H1166" stroke="#6f101d" stroke-width="1"/>
+<path d="M0 0H54L0 54Z" fill="#df1830"/><path d="M11 15H38M11 22H31" stroke="#080808" stroke-width="2"/>
+<path d="M42 67L67 47H94L111 30H690" fill="none" stroke="#c91b30" stroke-width="1.3"/>
+<circle cx="111" cy="30" r="3" fill="#ff4054" filter="url(#glow)"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>
+<g filter="url(#shadow)">
+ <path d="M96 37L112 23H157L173 37V132L157 147H112L96 132Z" fill="#21060b" stroke="#fa3045" stroke-width="2.2"/>
+ <path d="M102 39L116 29H153L167 39V129L153 141H116L102 129Z" fill="url(#redmetal)" stroke="#ff9299" stroke-width="1"/>
+ <path d="M107 43L119 34H150L162 43V125L150 136H119L107 125Z" fill="none" stroke="#5c0813" stroke-width="1.5"/>
+ <path d="M110 45L120 38H149" fill="none" stroke="#ffc0c4" stroke-opacity=".6" stroke-width="1.2"/>
+ <text x="134" y="105" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="900" fill="#fff" stroke="#5c0710" stroke-width="1.2">06</text>
 </g>
-<path d="M191 36L207 25H706" stroke="#b81a2a" stroke-width="1.3"/>
-<text x="204" y="101" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="2" fill="#30050b" stroke="#30050b" stroke-width="8" filter="url(#deep)">WALKTHROUGH</text>
-<text x="200" y="94" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="2" fill="url(#steel)" stroke="#fff" stroke-opacity=".28" stroke-width=".7">WALKTHROUGH</text>
-<path d="M204 111H700" stroke="#ec1c31" stroke-width="2" filter="url(#redglow)"/>
-<text x="204" y="132" font-family="monospace" font-size="10" letter-spacing="2.1" fill="#c18b91">FSOCIETY  //  SECURITY OPERATIONS  //  06</text>
-<g transform="translate(850 18)" filter="url(#deep)">
- <rect x="0" y="4" width="270" height="124" rx="7" fill="url(#glass)" stroke="#b51b2b" stroke-width="2"/>
- <path d="M0 28H270" stroke="#781420"/><circle cx="16" cy="16" r="4" fill="#ff3043"/><circle cx="30" cy="16" r="4" fill="#b31a29"/><circle cx="44" cy="16" r="4" fill="#777"/>
- <text x="18" y="56" fill="#ff3447" font-family="monospace" font-size="13">root@mr-robot:~# id</text><text x="18" y="79" fill="#e9e9e9" font-family="monospace" font-size="12">uid=0(root) gid=0(root)</text>
- <rect x="18" y="94" width="9" height="16" fill="#00ff41"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
- </g>
+<path d="M192 36L208 25H706" stroke="#9f1526" stroke-width="1.2"/>
+<text x="204" y="101" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="#160307" stroke="#190307" stroke-width="8" filter="url(#shadow)">WALKTHROUGH</text>
+<text x="200" y="94" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="url(#steel)" stroke="#fff" stroke-opacity=".22" stroke-width=".7">WALKTHROUGH</text>
+<path d="M204 111H700" stroke="#e51c34" stroke-width="2" filter="url(#glow)"/>
+<text x="204" y="132" font-family="monospace" font-size="12" letter-spacing="1.6" fill="#c18b91">FSOCIETY  //  ENUMERATION TO ROOT CONTEXT  //  06</text>
+<g transform="translate(844 16) rotate(-1.5 145 70)" filter="url(#shadow)">
+ <path d="M8 8L282 0L290 9V132L281 140H0V16Z" fill="#08090c" stroke="#8d1423" stroke-width="2"/>
+ <path d="M0 15L8 8L282 0L289 8V132L281 140H0Z" fill="url(#glass)" stroke="#d51b31" stroke-width="1.5"/>
+ <path d="M0 15H289" stroke="#ff5263" stroke-opacity=".65"/>
+ <circle cx="14" cy="11" r="3" fill="#ff3047"/><circle cx="25" cy="11" r="3" fill="#a61629"/><circle cx="36" cy="11" r="3" fill="#555"/>
+ <path d="M10 25H278" stroke="#5b111b" stroke-width="1"/>
+ <text x="13" y="43" fill="#ff4a5c" font-family="monospace" font-size="12" font-weight="bold">root@mr-robot:~# id</text>
+ <text x="13" y="62" fill="#c9c3c5" font-family="monospace" font-size="11">uid=0(root) gid=0(root)</text><text x="13" y="80" fill="#c9c3c5" font-family="monospace" font-size="11">Linux privilege context</text><text x="13" y="98" fill="#d34a58" font-family="monospace" font-size="11">interactive shell session</text>
+ <path d="M8 132L280 132" stroke="#f33146" stroke-opacity=".55"/>
+ <rect x="13" y="119" width="8" height="9" fill="#e52a40"><animate attributeName="opacity" values="1;.15;1" dur="1.2s" repeatCount="indefinite"/></rect>
+ </g><g transform="translate(1118 22)" filter="url(#glow)"><path d="M0 0L25 8V38L0 30Z" fill="#4c0913" stroke="#e52b40"/><path d="M5 7L20 12V30L5 25Z" fill="#d91d33"/><path d="M9 15L14 20L19 12" fill="none" stroke="#ffe5e7" stroke-width="2"/></g>
 <path d="M1040 25H1170M1070 32H1170" stroke="#68121c" stroke-width="1"/>
-<text x="1168" y="157" text-anchor="end" font-family="monospace" font-size="8" letter-spacing="1.4" fill="#8f1a25">MR_ROBOT // ROOT_ACCESS</text>
-<path d="M0 160H1200" stroke="#f02134" stroke-opacity=".22"><animate attributeName="opacity" values=".08;.38;.08" dur="4.8s" repeatCount="indefinite"/></path>
-<path d="M0 88H1200" stroke="#ff2338" stroke-opacity=".06"><animate attributeName="opacity" values=".02;.16;.02" dur="5.5s" repeatCount="indefinite"/></path>
-<rect x="6" y="6" width="1188" height="164" rx="9" fill="none" stroke="#ff2638" stroke-opacity=".1"/>
+<text x="1168" y="157" text-anchor="end" font-family="monospace" font-size="9" letter-spacing="1.2" fill="#9d2633">MR_ROBOT // ROOT_ACCESS</text>
+<path d="M0 160H1200" stroke="#f02134" stroke-opacity=".2"><animate attributeName="opacity" values=".06;.32;.06" dur="5s" repeatCount="indefinite"/></path>
+<rect x="6" y="6" width="1188" height="164" rx="9" fill="none" stroke="#ff2638" stroke-opacity=".12"/>
 </svg>
