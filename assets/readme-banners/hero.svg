@@ -1,57 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="heroTitle heroDesc">
-<title id="heroTitle">MR. ROBOT — ROOT ACCESS</title><desc id="heroDesc">Cinematic Mr. Robot inspired security lab banner in black, crimson and steel.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="t d">
+<title id="t">MR. ROBOT — ROOT ACCESS</title><desc id="d">Cinematic underground cybersecurity command environment with server racks, industrial architecture, crimson lighting and terminal interfaces. No characters or faces.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#010102"/><stop offset=".5" stop-color="#100508"/><stop offset="1" stop-color="#020203"/></linearGradient>
- <linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff7b84"/><stop offset=".22" stop-color="#ed1e32"/><stop offset=".56" stop-color="#8e0715"/><stop offset=".82" stop-color="#e51b30"/><stop offset="1" stop-color="#36040a"/></linearGradient>
- <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".3" stop-color="#c9c9cc"/><stop offset=".58" stop-color="#f0eded"/><stop offset="1" stop-color="#55565b"/></linearGradient>
- <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#292a30"/><stop offset=".5" stop-color="#08090c"/><stop offset="1" stop-color="#161014"/></linearGradient>
- <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8c1725" stroke-opacity=".16"/></pattern>
- <pattern id="scan" width="3" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H3" stroke="#fff" stroke-opacity=".08"/></pattern>
- <filter id="shadow" x="-30%" y="-40%" width="170%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dx="7" dy="13"/><feComponentTransfer><feFuncA type="linear" slope=".85"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <radialGradient id="vignette"><stop offset=".1" stop-color="#5a101c" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity=".92"/></radialGradient>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#010102"/><stop offset=".5" stop-color="#100508"/><stop offset="1" stop-color="#020203"/></linearGradient>
+<linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff7b84"/><stop offset=".2" stop-color="#ed1e32"/><stop offset=".58" stop-color="#8e0715"/><stop offset=".84" stop-color="#e51b30"/><stop offset="1" stop-color="#36040a"/></linearGradient>
+<linearGradient id="silver" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".3" stop-color="#c9c9cc"/><stop offset=".58" stop-color="#f0eded"/><stop offset="1" stop-color="#55565b"/></linearGradient>
+<linearGradient id="panel" x2="0" y2="1"><stop stop-color="#25262b"/><stop offset=".5" stop-color="#08090c"/><stop offset="1" stop-color="#151014"/></linearGradient>
+<linearGradient id="rack" x2="1"><stop stop-color="#050507"/><stop offset=".5" stop-color="#242329"/><stop offset="1" stop-color="#030304"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8c1725" stroke-opacity=".16"/></pattern>
+<pattern id="scan" width="3" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H3" stroke="#fff" stroke-opacity=".07"/></pattern>
+<filter id="shadow" x="-30%" y="-40%" width="170%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dx="7" dy="13"/><feComponentTransfer><feFuncA type="linear" slope=".85"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<radialGradient id="v"><stop offset=".12" stop-color="#55101b" stop-opacity=".34"/><stop offset="1" stop-color="#000" stop-opacity=".94"/></radialGradient>
 </defs>
-<rect width="1600" height="560" rx="16" fill="url(#bg)"/><rect width="1600" height="560" rx="16" fill="url(#grid)"/><rect width="1600" height="560" rx="16" fill="url(#scan)"/><rect width="1600" height="560" rx="16" fill="url(#vignette)"/>
-<path d="M20 62V25Q20 12 35 12H1565Q1580 12 1580 27V533Q1580 548 1565 548H35Q20 548 20 533V490" fill="none" stroke="#b91427" stroke-width="2"/>
-<path d="M38 76H1562M38 470H1562" stroke="#74121d" stroke-width="1"/>
-<text x="58" y="52" font-family="monospace" font-size="15" letter-spacing="3" fill="#d8c5c7">JOHN-ROOT-OPSEC  /  SECURITY LAB</text>
-<text x="1540" y="52" text-anchor="end" font-family="monospace" font-size="15" letter-spacing="3" fill="#ef293d">TRYHACKME  //  CTF WALKTHROUGH</text>
-<!-- cinematic hood silhouette -->
-<g transform="translate(70 90)" filter="url(#shadow)">
- <path d="M25 345Q-5 218 35 94Q74 0 210 0Q344 10 380 116L405 355L320 390H95Z" fill="#030405" stroke="#76111d" stroke-width="5"/>
- <path d="M92 320Q65 186 112 89Q145 36 211 34Q286 39 320 111Q355 218 305 326Q220 389 133 342Z" fill="#101115" stroke="#343036" stroke-width="3"/>
- <path d="M135 128Q207 77 281 128L294 235Q259 300 209 299Q147 286 126 221Z" fill="#030405"/>
- <path d="M146 174Q174 149 198 172M222 172Q248 148 273 174" fill="none" stroke="#d9d3d4" stroke-width="8" stroke-linecap="round"/>
- <path d="M170 255Q211 279 251 252" fill="none" stroke="#a51525" stroke-width="7"/>
- <path d="M94 334L35 420M315 334L380 420" stroke="#8c1020" stroke-width="12" opacity=".6"/>
- <path d="M118 98L298 98" stroke="#ef2639" stroke-width="2" opacity=".45"/>
-</g>
-<!-- center identity -->
-<text x="895" y="220" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="116" font-weight="900" letter-spacing="3" fill="#3b050c" stroke="#3b050c" stroke-width="12" filter="url(#shadow)">MR. ROBOT</text>
-<text x="887" y="208" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="116" font-weight="900" letter-spacing="3" fill="url(#red)" stroke="#ff5c69" stroke-width="1.8" filter="url(#glow)">MR. ROBOT</text>
-<path d="M500 238H1280" stroke="#d21a2d" stroke-width="3"/>
-<text x="890" y="310" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="67" font-weight="800" letter-spacing="7" fill="url(#steel)" filter="url(#shadow)">ROOT ACCESS</text>
-<text x="890" y="355" text-anchor="middle" font-family="monospace" font-size="20" letter-spacing="3" fill="#e5dcde">PENETRATION TESTING  /  LINUX PRIVILEGE ESCALATION</text>
-<!-- CRT mask monitor -->
-<g transform="translate(1260 105)" filter="url(#shadow)">
- <path d="M18 35L170 0L270 35V270L170 305L18 270Z" fill="#08090c" stroke="#bd1728" stroke-width="4"/>
- <path d="M34 49L167 19L250 48V255L167 285L34 255Z" fill="#16171c" stroke="#8c8c92" stroke-width="3"/>
- <path d="M53 76Q144 31 232 76L231 221Q143 277 53 221Z" fill="#d8d3d0" stroke="#fff" stroke-width="4"/>
- <path d="M78 124Q101 98 124 124M160 124Q185 98 208 124" fill="none" stroke="#08090b" stroke-width="12" stroke-linecap="round"/>
- <path d="M82 176Q142 224 203 174Q186 244 143 244Q101 238 82 176Z" fill="#08090b"/>
- <path d="M57 82H230M57 91H230M57 100H230" stroke="#777" stroke-opacity=".35"/>
- <path d="M255 55V250" stroke="#f02236" stroke-width="8"/>
-</g>
-<text x="1395" y="445" text-anchor="middle" font-family="monospace" font-size="26" letter-spacing="3" fill="#f02b3d">fsociety</text>
-<!-- terminal plate -->
-<g filter="url(#shadow)">
- <rect x="70" y="493" width="1460" height="34" rx="5" fill="url(#glass)" stroke="#951525" stroke-width="1.5"/>
- <circle cx="91" cy="510" r="5" fill="#ff2639"><animate attributeName="opacity" values="1;.25;1" dur="1.5s" repeatCount="indefinite"/></circle>
- <text x="112" y="516" font-family="monospace" font-size="15" fill="#ff3a4c">$ root@mr-robot:~#</text>
- <text x="340" y="516" font-family="monospace" font-size="15" fill="#d7d0d1">authorized CTF environment  //  privilege-escalation walkthrough</text>
- <rect x="1498" y="499" width="3" height="22" fill="#ff2639"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
-</g>
-<path d="M0 420H1600" stroke="#c21b2b" stroke-opacity=".14"/>
-<path d="M0 0L100 0L0 100M1600 0H1500L1600 100" stroke="#c61b2b" fill="none" stroke-width="3" opacity=".55"/>
-<path d="M420 0L340 92M1320 0L1400 92" stroke="#ed2537" stroke-width="2" opacity=".3"><animateTransform attributeName="transform" type="translate" values="0 0;0 9;0 0" dur="6s" repeatCount="indefinite"/></path>
+<rect width="1600" height="560" rx="16" fill="url(#bg)"/><rect width="1600" height="560" rx="16" fill="url(#grid)"/><rect width="1600" height="560" rx="16" fill="url(#scan)"/><rect width="1600" height="560" rx="16" fill="url(#v)"/>
+<path d="M20 62V25Q20 12 35 12H1565Q1580 12 1580 27V533Q1580 548 1565 548H35Q20 548 20 533V490" fill="none" stroke="#b91427" stroke-width="2"/><path d="M38 76H1562M38 470H1562" stroke="#74121d"/>
+<text x="58" y="52" font-family="monospace" font-size="15" letter-spacing="3" fill="#d8c5c7">JOHN-ROOT-OPSEC  /  SECURITY LAB</text><text x="1540" y="52" text-anchor="end" font-family="monospace" font-size="15" letter-spacing="3" fill="#ef293d">TRYHACKME  //  CTF WALKTHROUGH</text>
+<!-- left server bank -->
+<g transform="translate(55 105)" filter="url(#shadow)"><path d="M0 35L210 0L380 55V365L210 420L0 365Z" fill="#050507" stroke="#67101b" stroke-width="3"/><path d="M18 48L210 20L359 68V350L210 395L18 350Z" fill="url(#rack)" stroke="#3d3439" stroke-width="2"/><path d="M38 65L207 40L337 82V334L207 372L38 334Z" fill="#07080b" stroke="#8c1422" stroke-opacity=".7"/>
+<g stroke="#55545a" stroke-width="2" fill="#090a0d"><path d="M55 89L197 67V130L55 150Z"/><path d="M55 166L197 145V208L55 228Z"/><path d="M55 244L197 223V286L55 306Z"/><path d="M216 67L319 96V151L216 132Z"/><path d="M216 145L319 174V229L216 210Z"/><path d="M216 223L319 252V307L216 288Z"/></g>
+<g fill="#c21b30"><rect x="72" y="108" width="9" height="4"/><rect x="91" y="105" width="9" height="4"/><rect x="110" y="102" width="9" height="4"/><rect x="72" y="185" width="9" height="4"/><rect x="91" y="182" width="9" height="4"/><rect x="110" y="179" width="9" height="4"/><rect x="72" y="263" width="9" height="4"/><rect x="91" y="260" width="9" height="4"/></g><g fill="#00ff41"><circle cx="154" cy="110" r="3"/><circle cx="174" cy="107" r="3"/><circle cx="154" cy="187" r="3"/><circle cx="174" cy="184" r="3"/><circle cx="154" cy="265" r="3"/></g><path d="M20 355H360" stroke="#ed1b30" stroke-width="3" filter="url(#glow)"/></g>
+<!-- right server bank -->
+<g transform="translate(1170 108)" filter="url(#shadow)"><path d="M0 55L160 0L355 35V365L160 420L0 365Z" fill="#050507" stroke="#78111e" stroke-width="3"/><path d="M18 70L160 22L336 55V348L160 393L18 348Z" fill="url(#rack)" stroke="#454047" stroke-width="2"/><g stroke="#68646a" stroke-width="2" fill="#090a0d"><path d="M37 91L151 55V119L37 154Z"/><path d="M37 171L151 135V199L37 234Z"/><path d="M37 251L151 215V279L37 314Z"/><path d="M169 60L316 88V151L169 123Z"/><path d="M169 140L316 168V231L169 203Z"/><path d="M169 220L316 248V311L169 283Z"/></g><g stroke="#d51c30" stroke-width="3"><path d="M52 122L135 96"/><path d="M52 202L135 176"/><path d="M52 282L135 256"/></g><g fill="#b8b8bd"><circle cx="292" cy="106" r="3"/><circle cx="292" cy="186" r="3"/><circle cx="292" cy="266" r="3"/></g><path d="M10 350H345" stroke="#ed1b30" stroke-width="3" filter="url(#glow)"/></g>
+<!-- central project identity -->
+<text x="805" y="222" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="112" font-weight="900" letter-spacing="3" fill="#3b050c" stroke="#3b050c" stroke-width="12" filter="url(#shadow)">MR. ROBOT</text>
+<text x="797" y="210" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="112" font-weight="900" letter-spacing="3" fill="url(#red)" stroke="#ff5c69" stroke-width="1.8" filter="url(#glow)">MR. ROBOT</text>
+<path d="M435 242H1170" stroke="#d21a2d" stroke-width="3" filter="url(#glow)"/><text x="802" y="315" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="66" font-weight="800" letter-spacing="7" fill="url(#silver)" filter="url(#shadow)">ROOT ACCESS</text>
+<text x="802" y="360" text-anchor="middle" font-family="monospace" font-size="18" letter-spacing="2.5" fill="#e5dcde">PENETRATION TESTING  /  LINUX PRIVILEGE ESCALATION</text>
+<!-- technical telemetry -->
+<g transform="translate(430 390)" filter="url(#shadow)"><path d="M0 0H330L350 15V66H0Z" fill="url(#panel)" stroke="#871321" stroke-width="1.5"/><path d="M0 17H350" stroke="#5f1019"/><circle cx="13" cy="9" r="3" fill="#ed2639"/><circle cx="24" cy="9" r="3" fill="#8e1723"/><circle cx="35" cy="9" r="3" fill="#555"/><text x="16" y="39" fill="#f12a3d" font-family="monospace" font-size="11">NETWORK / RECONNAISSANCE</text><text x="16" y="56" fill="#c9c4c6" font-family="monospace" font-size="10">SSH 22  //  HTTP 80  //  HTTPS 443</text><path d="M264 31H326M264 43H311M264 55H320" stroke="#b51a2a" stroke-width="2"/></g>
+<g transform="translate(835 390)" filter="url(#shadow)"><path d="M0 0H320L340 15V66H0Z" fill="url(#panel)" stroke="#871321" stroke-width="1.5"/><path d="M0 17H340" stroke="#5f1019"/><circle cx="13" cy="9" r="3" fill="#ed2639"/><circle cx="24" cy="9" r="3" fill="#8e1723"/><circle cx="35" cy="9" r="3" fill="#555"/><text x="16" y="39" fill="#f12a3d" font-family="monospace" font-size="11">PRIVILEGE / ESCALATION</text><text x="16" y="56" fill="#c9c4c6" font-family="monospace" font-size="10">SUID ANALYSIS  //  ROOT CONTEXT</text><path d="M262 31H316M262 43H301M262 55H310" stroke="#b51a2a" stroke-width="2"/></g>
+<!-- terminal strip -->
+<g filter="url(#shadow)"><rect x="70" y="493" width="1460" height="34" rx="5" fill="url(#panel)" stroke="#951525" stroke-width="1.5"/><circle cx="91" cy="510" r="5" fill="#ff2639"><animate attributeName="opacity" values="1;.25;1" dur="1.5s" repeatCount="indefinite"/></circle><text x="112" y="516" font-family="monospace" font-size="15" fill="#ff3a4c">$ root@mr-robot:~#</text><text x="340" y="516" font-family="monospace" font-size="15" fill="#d7d0d1">authorized CTF environment  //  privilege-escalation walkthrough</text><rect x="1498" y="499" width="3" height="22" fill="#ff2639"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></g>
+<path d="M0 420H1600" stroke="#c21b2b" stroke-opacity=".14"/><path d="M0 0L100 0L0 100M1600 0H1500L1600 100" stroke="#c61b2b" fill="none" stroke-width="3" opacity=".55"/>
+<path d="M405 0L340 92M1280 0L1350 92" stroke="#ed2537" stroke-width="2" opacity=".3"><animateTransform attributeName="transform" type="translate" values="0 0;0 9;0 0" dur="6s" repeatCount="indefinite"/></path>
+<path d="M0 275H1600" stroke="#ed2537" stroke-width="2" opacity=".25"><animate attributeName="opacity" values=".08;.5;.08" dur="5s" repeatCount="indefinite"/></path>
 </svg>
