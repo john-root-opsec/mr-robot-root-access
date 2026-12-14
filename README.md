@@ -1,6 +1,8 @@
-# MR. ROBOT — ROOT ACCESS
+[![MR. ROBOT — ROOT ACCESS](assets/mr-robot-root-access.svg)](assets/mr-robot-root-access.svg)
 
-### Hands-on Penetration Testing & Linux Privilege Escalation
+<div align="center">
+  <strong>HANDS-ON PENETRATION TESTING &amp; LINUX PRIVILEGE ESCALATION</strong>
+</div>
 
 ![Platform](https://img.shields.io/badge/Platform-TryHackMe-red)
 ![Category](https://img.shields.io/badge/Focus-Penetration%20Testing-blue)
