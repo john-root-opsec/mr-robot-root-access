@@ -1,54 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
- <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030405"/><stop offset=".48" stop-color="#10090c"/><stop offset="1" stop-color="#020405"/></linearGradient>
- <linearGradient id="redMetal" x1="0" y1="0" x2=".15" y2="1"><stop stop-color="#ff6870"/><stop offset=".18" stop-color="#ef1b2d"/><stop offset=".52" stop-color="#8c0714"/><stop offset=".78" stop-color="#ed2636"/><stop offset="1" stop-color="#48050c"/></linearGradient>
- <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#aeb0b5"/><stop offset=".7" stop-color="#f4eeee"/><stop offset="1" stop-color="#55565c"/></linearGradient>
- <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1b0a0e"/><stop offset=".5" stop-color="#09090b"/><stop offset="1" stop-color="#17080c"/></linearGradient>
- <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7c1722" stroke-width=".7" opacity=".32"/></pattern>
- <pattern id="scan" width="3" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H3" stroke="#fff" stroke-width=".5" opacity=".08"/></pattern>
- <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="7"/><feOffset dx="5" dy="9" result="off"/><feComponentTransfer><feFuncA type="linear" slope=".75"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- </defs>
- <rect width="1200" height="430" rx="14" fill="url(#bg)"/><rect width="1200" height="430" rx="14" fill="url(#grid)"/><rect width="1200" height="430" rx="14" fill="url(#scan)"/>
- <rect x="13" y="13" width="1174" height="404" rx="9" fill="none" stroke="#b91425" stroke-width="2"/><rect x="21" y="21" width="1158" height="388" rx="6" fill="none" stroke="#5d111b"/>
- <path d="M30 55H1170M30 360H1170" stroke="#a71929" stroke-width="1.4"/>
- <text x="42" y="43" fill="#d7bfc0" font-family="monospace" font-size="13" letter-spacing="2">JOHN-ROOT-OPSEC  /  SECURITY LAB</text>
- <text x="1155" y="43" text-anchor="end" fill="#f52b3d" font-family="monospace" font-size="13" letter-spacing="2">TRYHACKME  •  CTF WALKTHROUGH</text>
- <!-- hooded silhouette -->
- <g filter="url(#shadow)" transform="translate(48 76)">
-  <path d="M18 246Q4 150 30 66Q50 8 126 2Q197 12 218 86L236 248L185 268H49Z" fill="#050608" stroke="#69111b" stroke-width="3"/>
-  <path d="M56 232Q44 156 62 91Q79 40 127 36Q176 42 191 101Q207 169 178 235Q139 267 91 246Z" fill="#111216" stroke="#29262b" stroke-width="2"/>
-  <path d="M88 105Q119 78 153 105L165 160Q148 194 118 193Q86 179 81 148Z" fill="#050608"/>
-  <path d="M92 128Q111 117 126 129M139 129Q155 116 169 129" stroke="#d7d2d1" stroke-width="4" fill="none"/>
-  <path d="M108 170Q133 184 154 169" stroke="#9e1522" stroke-width="4" fill="none"/>
-  <path d="M74 238L37 285M183 238L222 284" stroke="#a90e20" stroke-width="8" opacity=".6"/>
- </g>
- <!-- central type -->
- <text x="626" y="151" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="91" font-weight="900" letter-spacing="2" fill="#3d070d" stroke="#3d070d" stroke-width="10" filter="url(#shadow)">MR. ROBOT</text>
- <text x="620" y="143" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="91" font-weight="900" letter-spacing="2" fill="url(#redMetal)" stroke="#ff4653" stroke-width="1.5" filter="url(#glow)">MR. ROBOT</text>
- <path d="M335 165H910" stroke="#d51a2b" stroke-width="2"/>
- <text x="626" y="214" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="56" font-weight="800" letter-spacing="5" fill="url(#silver)" filter="url(#shadow)">ROOT ACCESS</text>
- <text x="626" y="251" text-anchor="middle" font-family="monospace" font-size="17" letter-spacing="2" fill="#e7dfe0">PENETRATION TESTING  /  LINUX PRIVILEGE ESCALATION</text>
- <!-- CRT mask -->
- <g transform="translate(930 74)" filter="url(#shadow)">
-  <path d="M20 30L166 0L218 27V219L166 248L20 218Z" fill="#08090c" stroke="#bd1728" stroke-width="3"/>
-  <path d="M34 43L158 19L197 39V199L158 225L34 205Z" fill="#141519" stroke="#eee" stroke-width="2"/>
-  <path d="M48 65Q112 30 177 67L176 160Q113 209 48 160Z" fill="#ddd7d4" stroke="#fff" stroke-width="3"/>
-  <path d="M65 96Q82 79 99 97M127 97Q145 79 162 96" fill="none" stroke="#08090b" stroke-width="9" stroke-linecap="round"/>
-  <path d="M71 135Q112 167 157 134Q145 187 111 185Q83 177 71 135Z" fill="#08090b"/>
-  <path d="M40 52L175 28M40 62L175 38" stroke="#fff" opacity=".5" stroke-width="2"/>
-  <path d="M204 43V197" stroke="#ef1e30" stroke-width="7"/>
- </g>
- <text x="1035" y="348" text-anchor="middle" fill="#ed1e30" font-family="monospace" font-size="25" letter-spacing="2">fsociety</text>
- <!-- terminal strip -->
- <rect x="62" y="377" width="1076" height="25" rx="5" fill="#08090b" stroke="#8c1420"/>
- <circle cx="80" cy="389" r="4" fill="#ff2436"><animate attributeName="opacity" values="1;.35;1" dur="1.4s" repeatCount="indefinite"/></circle>
- <text x="98" y="394" fill="#ff3445" font-family="monospace" font-size="13">$ root@mr-robot:~#</text>
- <text x="270" y="394" fill="#d4cbcc" font-family="monospace" font-size="13">./authorized-lab --scope tryhackme --mode privilege-escalation</text>
- <rect x="1130" y="374" width="2" height="30" fill="#ff2638"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
- <path d="M0 300H1200" stroke="#c21b2b" opacity=".12" stroke-width="1"/>
- <path d="M0 0L90 0L0 90M1200 0H1110L1200 90" stroke="#c61b2b" fill="none" stroke-width="2" opacity=".55"/>
- <path d="M240 0L180 70M1010 0L1080 70" stroke="#ed2537" stroke-width="2" opacity=".35"><animateTransform attributeName="transform" type="translate" values="0 0;0 7;0 0" dur="6s" repeatCount="indefinite"/></path>
- <rect x="0" y="0" width="1200" height="430" fill="none" stroke="#ff2537" stroke-width="1" opacity=".1"/>
- <path d="M20 300H1180" stroke="#ff2436" stroke-width="2" opacity=".12"><animate attributeName="opacity" values=".05;.35;.05" dur="4s" repeatCount="indefinite"/></path>
- </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="heroTitle heroDesc">
+<title id="heroTitle">MR. ROBOT — ROOT ACCESS</title><desc id="heroDesc">Cinematic Mr. Robot inspired security lab banner in black, crimson and steel.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#010102"/><stop offset=".5" stop-color="#100508"/><stop offset="1" stop-color="#020203"/></linearGradient>
+ <linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff7b84"/><stop offset=".22" stop-color="#ed1e32"/><stop offset=".56" stop-color="#8e0715"/><stop offset=".82" stop-color="#e51b30"/><stop offset="1" stop-color="#36040a"/></linearGradient>
+ <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".3" stop-color="#c9c9cc"/><stop offset=".58" stop-color="#f0eded"/><stop offset="1" stop-color="#55565b"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#292a30"/><stop offset=".5" stop-color="#08090c"/><stop offset="1" stop-color="#161014"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8c1725" stroke-opacity=".16"/></pattern>
+ <pattern id="scan" width="3" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H3" stroke="#fff" stroke-opacity=".08"/></pattern>
+ <filter id="shadow" x="-30%" y="-40%" width="170%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dx="7" dy="13"/><feComponentTransfer><feFuncA type="linear" slope=".85"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <radialGradient id="vignette"><stop offset=".1" stop-color="#5a101c" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity=".92"/></radialGradient>
+</defs>
+<rect width="1600" height="560" rx="16" fill="url(#bg)"/><rect width="1600" height="560" rx="16" fill="url(#grid)"/><rect width="1600" height="560" rx="16" fill="url(#scan)"/><rect width="1600" height="560" rx="16" fill="url(#vignette)"/>
+<path d="M20 62V25Q20 12 35 12H1565Q1580 12 1580 27V533Q1580 548 1565 548H35Q20 548 20 533V490" fill="none" stroke="#b91427" stroke-width="2"/>
+<path d="M38 76H1562M38 470H1562" stroke="#74121d" stroke-width="1"/>
+<text x="58" y="52" font-family="monospace" font-size="15" letter-spacing="3" fill="#d8c5c7">JOHN-ROOT-OPSEC  /  SECURITY LAB</text>
+<text x="1540" y="52" text-anchor="end" font-family="monospace" font-size="15" letter-spacing="3" fill="#ef293d">TRYHACKME  //  CTF WALKTHROUGH</text>
+<!-- cinematic hood silhouette -->
+<g transform="translate(70 90)" filter="url(#shadow)">
+ <path d="M25 345Q-5 218 35 94Q74 0 210 0Q344 10 380 116L405 355L320 390H95Z" fill="#030405" stroke="#76111d" stroke-width="5"/>
+ <path d="M92 320Q65 186 112 89Q145 36 211 34Q286 39 320 111Q355 218 305 326Q220 389 133 342Z" fill="#101115" stroke="#343036" stroke-width="3"/>
+ <path d="M135 128Q207 77 281 128L294 235Q259 300 209 299Q147 286 126 221Z" fill="#030405"/>
+ <path d="M146 174Q174 149 198 172M222 172Q248 148 273 174" fill="none" stroke="#d9d3d4" stroke-width="8" stroke-linecap="round"/>
+ <path d="M170 255Q211 279 251 252" fill="none" stroke="#a51525" stroke-width="7"/>
+ <path d="M94 334L35 420M315 334L380 420" stroke="#8c1020" stroke-width="12" opacity=".6"/>
+ <path d="M118 98L298 98" stroke="#ef2639" stroke-width="2" opacity=".45"/>
+</g>
+<!-- center identity -->
+<text x="895" y="220" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="116" font-weight="900" letter-spacing="3" fill="#3b050c" stroke="#3b050c" stroke-width="12" filter="url(#shadow)">MR. ROBOT</text>
+<text x="887" y="208" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="116" font-weight="900" letter-spacing="3" fill="url(#red)" stroke="#ff5c69" stroke-width="1.8" filter="url(#glow)">MR. ROBOT</text>
+<path d="M500 238H1280" stroke="#d21a2d" stroke-width="3"/>
+<text x="890" y="310" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="67" font-weight="800" letter-spacing="7" fill="url(#steel)" filter="url(#shadow)">ROOT ACCESS</text>
+<text x="890" y="355" text-anchor="middle" font-family="monospace" font-size="20" letter-spacing="3" fill="#e5dcde">PENETRATION TESTING  /  LINUX PRIVILEGE ESCALATION</text>
+<!-- CRT mask monitor -->
+<g transform="translate(1260 105)" filter="url(#shadow)">
+ <path d="M18 35L170 0L270 35V270L170 305L18 270Z" fill="#08090c" stroke="#bd1728" stroke-width="4"/>
+ <path d="M34 49L167 19L250 48V255L167 285L34 255Z" fill="#16171c" stroke="#8c8c92" stroke-width="3"/>
+ <path d="M53 76Q144 31 232 76L231 221Q143 277 53 221Z" fill="#d8d3d0" stroke="#fff" stroke-width="4"/>
+ <path d="M78 124Q101 98 124 124M160 124Q185 98 208 124" fill="none" stroke="#08090b" stroke-width="12" stroke-linecap="round"/>
+ <path d="M82 176Q142 224 203 174Q186 244 143 244Q101 238 82 176Z" fill="#08090b"/>
+ <path d="M57 82H230M57 91H230M57 100H230" stroke="#777" stroke-opacity=".35"/>
+ <path d="M255 55V250" stroke="#f02236" stroke-width="8"/>
+</g>
+<text x="1395" y="445" text-anchor="middle" font-family="monospace" font-size="26" letter-spacing="3" fill="#f02b3d">fsociety</text>
+<!-- terminal plate -->
+<g filter="url(#shadow)">
+ <rect x="70" y="493" width="1460" height="34" rx="5" fill="url(#glass)" stroke="#951525" stroke-width="1.5"/>
+ <circle cx="91" cy="510" r="5" fill="#ff2639"><animate attributeName="opacity" values="1;.25;1" dur="1.5s" repeatCount="indefinite"/></circle>
+ <text x="112" y="516" font-family="monospace" font-size="15" fill="#ff3a4c">$ root@mr-robot:~#</text>
+ <text x="340" y="516" font-family="monospace" font-size="15" fill="#d7d0d1">authorized CTF environment  //  privilege-escalation walkthrough</text>
+ <rect x="1498" y="499" width="3" height="22" fill="#ff2639"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</g>
+<path d="M0 420H1600" stroke="#c21b2b" stroke-opacity=".14"/>
+<path d="M0 0L100 0L0 100M1600 0H1500L1600 100" stroke="#c61b2b" fill="none" stroke-width="3" opacity=".55"/>
+<path d="M420 0L340 92M1320 0L1400 92" stroke="#ed2537" stroke-width="2" opacity=".3"><animateTransform attributeName="transform" type="translate" values="0 0;0 9;0 0" dur="6s" repeatCount="indefinite"/></path>
+</svg>
