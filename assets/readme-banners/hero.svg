@@ -95,14 +95,34 @@
   <text x="800" y="383" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" letter-spacing="2.2" fill="#e5dfe1">PENETRATION TESTING  /  LINUX PRIVILEGE ESCALATION</text>
 </g>
 
-<!-- One restrained terminal signature and animated cursor -->
-<g transform="translate(575 430)">
-  <path d="M0 0H450" stroke="#7e0b1a" stroke-width="1.5" opacity=".85"/>
-  <text x="225" y="34" text-anchor="middle" font-family="monospace" font-size="24" font-weight="500" letter-spacing="1.1" fill="#ed293f">(root㉿mr-robot)-[~]</text>
-  <text x="153" y="72" text-anchor="middle" font-family="monospace" font-size="27" font-weight="500" fill="#ed293f">#</text>
-  <rect x="169" y="48" width="13" height="27" rx="1" fill="#f2eeee">
-    <animate attributeName="opacity" values="1;0;1" dur="1.15s" repeatCount="indefinite"/>
+<!-- Two-line Kali-inspired root prompt: crimson, bold, dimensional -->
+<defs>
+  <linearGradient id="promptRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ff8792"/>
+    <stop offset=".34" stop-color="#ff263f"/>
+    <stop offset="1" stop-color="#9d071b"/>
+  </linearGradient>
+  <filter id="promptGlow" x="-35%" y="-60%" width="170%" height="230%">
+    <feGaussianBlur stdDeviation="4" result="blur"/>
+    <feColorMatrix in="blur" type="matrix" values="1 0 0 0 .45  0 0 0 0 0  0 0 0 0 0  0 0 0 .7 0" result="redGlow"/>
+    <feMerge><feMergeNode in="redGlow"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<g transform="translate(575 420)">
+  <!-- Open terminal-corner frame, echoing the reference prompt -->
+  <path d="M44 18V0H92 M358 0H406V18" fill="none" stroke="#b80e27" stroke-width="3" stroke-linecap="round" opacity=".95"/>
+  <path d="M44 18V0H92 M358 0H406V18" fill="none" stroke="#ff5366" stroke-width="1" opacity=".65" transform="translate(0 -2)"/>
+  <!-- Extruded shadow layer -->
+  <text x="225" y="39" text-anchor="middle" font-family="monospace" font-size="28" font-weight="900" letter-spacing=".35" fill="#4b0610" opacity=".95" transform="translate(0 5)">(root㉿mr-robot)-[~]</text>
+  <!-- Main raised lettering -->
+  <text x="225" y="39" text-anchor="middle" font-family="monospace" font-size="28" font-weight="900" letter-spacing=".35" fill="url(#promptRed)" stroke="#ff6475" stroke-width=".65" paint-order="stroke fill" filter="url(#promptGlow)">(root㉿mr-robot)-[~]</text>
+  <!-- Second terminal line -->
+  <text x="112" y="82" text-anchor="middle" font-family="monospace" font-size="31" font-weight="900" fill="#570713" transform="translate(0 4)">#</text>
+  <text x="112" y="82" text-anchor="middle" font-family="monospace" font-size="31" font-weight="900" fill="url(#promptRed)" stroke="#ff6475" stroke-width=".5" paint-order="stroke fill" filter="url(#promptGlow)">#</text>
+  <rect x="133" y="57" width="15" height="29" rx="1.5" fill="#ff344c" stroke="#ff9aa5" stroke-width="1">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.42;.5;.92;1" dur="1.15s" repeatCount="indefinite"/>
   </rect>
+  <rect x="136" y="60" width="3" height="23" fill="#ffd4d9" opacity=".75"/>
 </g>
 
 <!-- A restrained moving highlight confined to the central title area -->
