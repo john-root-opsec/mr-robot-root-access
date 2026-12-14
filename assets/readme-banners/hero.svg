@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050609"/><stop offset=".55" stop-color="#171014"/><stop offset="1" stop-color="#030507"/></linearGradient>
+ <linearGradient id="title" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff3642"/><stop offset="1" stop-color="#9b0715"/></linearGradient>
+ <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#8b1721" stroke-width=".5" opacity=".35"/></pattern>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#4d151d" stroke-width=".7" opacity=".45"/></pattern>
+</defs>
+<rect width="1200" height="310" rx="10" fill="url(#bg)"/><rect width="1200" height="310" rx="10" fill="url(#grid)"/><rect width="1200" height="310" rx="10" fill="url(#scan)"/>
+<rect x="12" y="12" width="1176" height="286" rx="6" fill="none" stroke="#c51c2b" stroke-width="1.5"/>
+<path d="M28 48H1172M28 258H1172" stroke="#8e1420" stroke-width="1"/>
+<text x="42" y="36" fill="#c6aeb0" font-family="monospace" font-size="12" letter-spacing="2">JOHN-ROOT-OPSEC  /  SECURITY LAB</text>
+<text x="1158" y="36" text-anchor="end" fill="#e72b38" font-family="monospace" font-size="12" letter-spacing="2">TRYHACKME  •  CTF WALKTHROUGH</text>
+<g opacity=".65" stroke="#d21d2b" fill="none"><path d="M38 90H170L200 60H260M38 110H115L150 145H210M1160 85H1040L1010 55H950M1160 110H1080L1040 150H980" stroke-width="2"/><circle cx="170" cy="90" r="4"/><circle cx="1040" cy="85" r="4"/><path d="M65 180H180M1020 180H1135" stroke-dasharray="3 6"/></g>
+<g fill="#c51b2b" opacity=".65" font-family="monospace" font-size="10"><text x="42" y="220">01001010  0xA17F  ROOT</text><text x="1010" y="220">RECON // ENUM</text></g>
+<text x="600" y="133" text-anchor="middle" fill="url(#title)" stroke="#ef2838" stroke-width=".7" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="900" letter-spacing="2">MR. ROBOT</text>
+<text x="600" y="193" text-anchor="middle" fill="#f0e9e7" font-family="Arial,Helvetica,sans-serif" font-size="49" font-weight="800" letter-spacing="5">ROOT ACCESS</text>
+<text x="600" y="229" text-anchor="middle" fill="#d5c5c5" font-family="monospace" font-size="16" letter-spacing="2">PENETRATION TESTING  /  LINUX PRIVILEGE ESCALATION</text>
+<rect x="395" y="270" width="410" height="18" rx="3" fill="#12090d" stroke="#9f1724"/><text x="600" y="283" text-anchor="middle" fill="#f02a38" font-family="monospace" font-size="11">root@mr-robot:~#  ./authorized-lab</text>
+</svg>
