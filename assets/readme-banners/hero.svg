@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="t d">
-<title id="t">MR. ROBOT — ROOT ACCESS</title><desc id="d">Cinematic underground cybersecurity command environment with server racks, industrial architecture, crimson lighting and terminal interfaces. No characters or faces.</desc>
+<title id="t">MR. ROBOT — ROOT ACCESS</title><desc id="d">Cinematic underground cybersecurity command environment with server racks, industrial architecture, crimson lighting, terminal interfaces and two sculpted 3D FSociety masks.</desc>
 <defs>
 <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#010102"/><stop offset=".5" stop-color="#100508"/><stop offset="1" stop-color="#020203"/></linearGradient>
 <linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff7b84"/><stop offset=".2" stop-color="#ed1e32"/><stop offset=".58" stop-color="#8e0715"/><stop offset=".84" stop-color="#e51b30"/><stop offset="1" stop-color="#36040a"/></linearGradient>
@@ -43,5 +43,5 @@
 <g filter="url(#shadow)"><rect x="70" y="493" width="1460" height="34" rx="5" fill="url(#panel)" stroke="#951525" stroke-width="1.5"/><circle cx="91" cy="510" r="5" fill="#ff2639"><animate attributeName="opacity" values="1;.25;1" dur="1.5s" repeatCount="indefinite"/></circle><text x="112" y="516" font-family="monospace" font-size="15" fill="#ff3a4c">$ root@mr-robot:~#</text><text x="340" y="516" font-family="monospace" font-size="15" fill="#d7d0d1">authorized CTF environment  //  privilege-escalation walkthrough</text><rect x="1498" y="499" width="3" height="22" fill="#ff2639"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></g>
 <path d="M0 420H1600" stroke="#c21b2b" stroke-opacity=".14"/><path d="M0 0L100 0L0 100M1600 0H1500L1600 100" stroke="#c61b2b" fill="none" stroke-width="3" opacity=".55"/>
 <path d="M405 0L340 92M1280 0L1350 92" stroke="#ed2537" stroke-width="2" opacity=".3"><animateTransform attributeName="transform" type="translate" values="0 0;0 9;0 0" dur="6s" repeatCount="indefinite"/></path>
-<path d="M0 275H1600" stroke="#ed2537" stroke-width="2" opacity=".25"><animate attributeName="opacity" values=".08;.5;.08" dur="5s" repeatCount="indefinite"/></path>
+
 </svg>
