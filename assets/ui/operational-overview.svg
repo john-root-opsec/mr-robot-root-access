@@ -20,6 +20,17 @@
  <filter id="panelShadow" x="-10%" y="-12%" width="120%" height="130%"><feGaussianBlur in="SourceAlpha" stdDeviation="13" result="blur"/><feOffset dy="9" result="offset"/><feColorMatrix in="offset" type="matrix" values="0 0 0 0 .025 0 0 0 0 .003 0 0 0 0 .008 0 0 0 .85 0" result="shadow"/><feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <filter id="cardShadow" x="-12%" y="-18%" width="124%" height="145%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/><feOffset dy="5" result="offset"/><feColorMatrix in="offset" type="matrix" values="0 0 0 0 .01 0 0 0 0 .002 0 0 0 0 .006 0 0 0 .72 0" result="shadow"/><feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <filter id="redBloom" x="-120%" y="-120%" width="340%" height="340%"><feGaussianBlur stdDeviation="13"/></filter>
+ <linearGradient id="diagonalSweep" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox" gradientTransform="rotate(28)">
+  <stop offset="0" stop-color="#ff2948" stop-opacity="0"/>
+  <stop offset=".28" stop-color="#d70d2d" stop-opacity=".045"/>
+  <stop offset=".46" stop-color="#ff5268" stop-opacity=".19"/>
+  <stop offset=".53" stop-color="#ffd0d5" stop-opacity=".12"/>
+  <stop offset=".62" stop-color="#e21b3a" stop-opacity=".14"/>
+  <stop offset=".82" stop-color="#a90722" stop-opacity=".035"/>
+  <stop offset="1" stop-color="#ff2948" stop-opacity="0"/>
+ </linearGradient>
+ <clipPath id="moduleSweepClip"><rect x="58" y="158" width="356" height="186" rx="15"/></clipPath>
+ <clipPath id="profileSweepClip"><rect x="58" y="490" width="716" height="124" rx="13"/></clipPath>
  <style>
  .head{font-family:Arial,Helvetica,sans-serif;font-size:27px;font-weight:800;letter-spacing:2px;fill:#f1e9eb}
  .subhead{font-family:Arial,Helvetica,sans-serif;font-size:17px;font-weight:700;letter-spacing:2px;fill:#c5b9bf}
@@ -30,6 +41,25 @@
  .foot{font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:700;letter-spacing:2px;fill:#bdb2b8}
  .field{font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:700;letter-spacing:1.2px;fill:#a99da4}
  
+ /* Restrained diagonal metallic reflection; only the card surfaces are animated. */
+ @keyframes moduleLightSweep {
+   0%, 13% { transform: translateX(-250px); opacity: 0; }
+   25% { opacity: .92; }
+   58% { opacity: .72; }
+   76%, 100% { transform: translateX(470px); opacity: 0; }
+ }
+ @keyframes profileLightSweep {
+   0%, 13% { transform: translateX(-250px); opacity: 0; }
+   25% { opacity: .92; }
+   58% { opacity: .72; }
+   76%, 100% { transform: translateX(830px); opacity: 0; }
+ }
+ .module-sweep { animation: moduleLightSweep 9.5s ease-in-out infinite; }
+ .profile-sweep { animation: profileLightSweep 10.5s ease-in-out infinite; }
+ .sweep-delay-1 { animation-delay: -2.1s; }
+ .sweep-delay-2 { animation-delay: -4.3s; }
+ .sweep-delay-3 { animation-delay: -6.4s; }
+ .sweep-band { fill: url(#diagonalSweep); }
  /* Cinematic motion: restrained, layered, and static-safe on unsupported renderers. */
  @keyframes crimsonFrameBreath { 0%,100% { stroke-opacity:.42; } 50% { stroke-opacity:.82; } }
  @keyframes statusBreath { 0%,100% { opacity:.24; } 50% { opacity:.78; } }
@@ -40,7 +70,7 @@
  .status-pulse { animation:statusBreath 4.8s ease-in-out infinite; }
  .metal-edge { animation:edgeReflection 9s ease-in-out infinite; }
  @media (prefers-reduced-motion: reduce) {
-     .frame-motion,.perimeter-glint,.status-pulse,.metal-edge { animation:none !important; }
+     .frame-motion,.perimeter-glint,.status-pulse,.metal-edge,.module-sweep,.profile-sweep { animation:none !important; opacity:0 !important; }
  }
 
  </style>
@@ -68,6 +98,9 @@
  <rect x="56" y="156" width="360" height="190" rx="17" fill="#050609" stroke="#66505a" stroke-opacity=".62" stroke-width="1.5"/>
  <rect x="58" y="158" width="356" height="186" rx="15" fill="url(#moduleSurface)" stroke="#aab0ba" stroke-opacity=".12"/>
  <rect x="59" y="159" width="354" height="184" rx="14" fill="url(#moduleSheen)"/>
+ <g clip-path="url(#moduleSweepClip)" transform="translate(-2 -2)" pointer-events="none">
+  <path class="module-sweep" d="M-170 -18 L-70 -18 L170 204 L70 204 Z" fill="url(#diagonalSweep)"/>
+ </g>
  <path d="M73 160H399" stroke="#fff" stroke-opacity=".23" stroke-width="1.2" class="metal-edge"/>
  <path d="M58 179V324" stroke="#ef2945" stroke-width="4"/>
  <path d="M59 180V323" stroke="#ef2945" stroke-opacity=".45" stroke-width="1"/>
@@ -85,6 +118,9 @@
  <rect x="432" y="156" width="360" height="190" rx="17" fill="#050609" stroke="#66505a" stroke-opacity=".62" stroke-width="1.5"/>
  <rect x="434" y="158" width="356" height="186" rx="15" fill="url(#moduleSurface)" stroke="#aab0ba" stroke-opacity=".12"/>
  <rect x="435" y="159" width="354" height="184" rx="14" fill="url(#moduleSheen)"/>
+ <g clip-path="url(#moduleSweepClip)" transform="translate(374 -2)" pointer-events="none">
+  <path class="module-sweep sweep-delay-1" d="M-170 -18 L-70 -18 L170 204 L70 204 Z" fill="url(#diagonalSweep)"/>
+ </g>
  <path d="M449 160H775" stroke="#fff" stroke-opacity=".23" stroke-width="1.2" class="metal-edge"/>
  <path d="M434 179V324" stroke="#ef2945" stroke-width="4"/>
  <path d="M435 180V323" stroke="#ef2945" stroke-opacity=".45" stroke-width="1"/>
@@ -102,6 +138,9 @@
  <rect x="808" y="156" width="360" height="190" rx="17" fill="#050609" stroke="#66505a" stroke-opacity=".62" stroke-width="1.5"/>
  <rect x="810" y="158" width="356" height="186" rx="15" fill="url(#moduleSurface)" stroke="#aab0ba" stroke-opacity=".12"/>
  <rect x="811" y="159" width="354" height="184" rx="14" fill="url(#moduleSheen)"/>
+ <g clip-path="url(#moduleSweepClip)" transform="translate(750 -2)" pointer-events="none">
+  <path class="module-sweep sweep-delay-2" d="M-170 -18 L-70 -18 L170 204 L70 204 Z" fill="url(#diagonalSweep)"/>
+ </g>
  <path d="M825 160H1151" stroke="#fff" stroke-opacity=".23" stroke-width="1.2" class="metal-edge"/>
  <path d="M810 179V324" stroke="#32d99a" stroke-width="4"/>
  <path d="M811 180V323" stroke="#32d99a" stroke-opacity=".45" stroke-width="1"/>
@@ -119,6 +158,9 @@
  <rect x="1184" y="156" width="360" height="190" rx="17" fill="#050609" stroke="#66505a" stroke-opacity=".62" stroke-width="1.5"/>
  <rect x="1186" y="158" width="356" height="186" rx="15" fill="url(#moduleSurface)" stroke="#aab0ba" stroke-opacity=".12"/>
  <rect x="1187" y="159" width="354" height="184" rx="14" fill="url(#moduleSheen)"/>
+ <g clip-path="url(#moduleSweepClip)" transform="translate(1126 -2)" pointer-events="none">
+  <path class="module-sweep sweep-delay-3" d="M-170 -18 L-70 -18 L170 204 L70 204 Z" fill="url(#diagonalSweep)"/>
+ </g>
  <path d="M1201 160H1527" stroke="#fff" stroke-opacity=".23" stroke-width="1.2" class="metal-edge"/>
  <path d="M1186 179V324" stroke="#ef2945" stroke-width="4"/>
  <path d="M1187 180V323" stroke="#ef2945" stroke-opacity=".45" stroke-width="1"/>
@@ -142,6 +184,9 @@
  <rect x="56" y="488" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="58" y="490" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="59" y="491" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
+ <g clip-path="url(#profileSweepClip)" transform="translate(-2 -2)" pointer-events="none">
+  <path class="profile-sweep" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
+ </g>
  <path d="M72 491H760" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
  <path d="M58 509V594" stroke="#ed2944" stroke-width="4"/>
  <path d="M59 510V593" stroke="#ed2944" stroke-opacity=".45"/>
@@ -157,6 +202,9 @@
  <rect x="824" y="488" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="826" y="490" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="827" y="491" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
+ <g clip-path="url(#profileSweepClip)" transform="translate(766 -2)" pointer-events="none">
+  <path class="profile-sweep sweep-delay-1" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
+ </g>
  <path d="M840 491H1528" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
  <path d="M826 509V594" stroke="#ed2944" stroke-width="4"/>
  <path d="M827 510V593" stroke="#ed2944" stroke-opacity=".45"/>
@@ -172,6 +220,9 @@
  <rect x="56" y="632" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="58" y="634" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="59" y="635" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
+ <g clip-path="url(#profileSweepClip)" transform="translate(-2 142)" pointer-events="none">
+  <path class="profile-sweep sweep-delay-2" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
+ </g>
  <path d="M72 635H760" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
  <path d="M58 653V738" stroke="#ed2944" stroke-width="4"/>
  <path d="M59 654V737" stroke="#ed2944" stroke-opacity=".45"/>
@@ -187,6 +238,9 @@
  <rect x="824" y="632" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="826" y="634" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="827" y="635" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
+ <g clip-path="url(#profileSweepClip)" transform="translate(766 142)" pointer-events="none">
+  <path class="profile-sweep sweep-delay-3" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
+ </g>
  <path d="M840 635H1528" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
  <path d="M826 653V738" stroke="#ed2944" stroke-width="4"/>
  <path d="M827 654V737" stroke="#ed2944" stroke-opacity=".45"/>
@@ -202,6 +256,9 @@
  <rect x="56" y="776" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="58" y="778" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="59" y="779" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
+ <g clip-path="url(#profileSweepClip)" transform="translate(-2 286)" pointer-events="none">
+  <path class="profile-sweep" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
+ </g>
  <path d="M72 779H760" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
  <path d="M58 797V882" stroke="#ed2944" stroke-width="4"/>
  <path d="M59 798V881" stroke="#ed2944" stroke-opacity=".45"/>
@@ -217,6 +274,9 @@
  <rect x="824" y="776" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="826" y="778" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="827" y="779" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
+ <g clip-path="url(#profileSweepClip)" transform="translate(766 286)" pointer-events="none">
+  <path class="profile-sweep sweep-delay-1" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
+ </g>
  <path d="M840 779H1528" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
  <path d="M826 797V882" stroke="#ed2944" stroke-width="4"/>
  <path d="M827 798V881" stroke="#ed2944" stroke-opacity=".45"/>
@@ -232,6 +292,9 @@
  <rect x="56" y="920" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="58" y="922" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="59" y="923" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
+ <g clip-path="url(#profileSweepClip)" transform="translate(-2 430)" pointer-events="none">
+  <path class="profile-sweep sweep-delay-2" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
+ </g>
  <path d="M72 923H760" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
  <path d="M58 941V1026" stroke="#ed2944" stroke-width="4"/>
  <path d="M59 942V1025" stroke="#ed2944" stroke-opacity=".45"/>
@@ -247,6 +310,9 @@
  <rect x="824" y="920" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="826" y="922" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="827" y="923" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
+ <g clip-path="url(#profileSweepClip)" transform="translate(766 430)" pointer-events="none">
+  <path class="profile-sweep sweep-delay-3" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
+ </g>
  <path d="M840 923H1528" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
  <path d="M826 941V1026" stroke="#32d99a" stroke-width="4"/>
  <path d="M827 942V1025" stroke="#32d99a" stroke-opacity=".45"/>
