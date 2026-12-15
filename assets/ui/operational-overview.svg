@@ -35,13 +35,14 @@
  @keyframes ambientBreath { 0%,100% { opacity:.68; } 50% { opacity:.94; } }
  @keyframes statusBreath { 0%,100% { opacity:.24; } 50% { opacity:.78; } }
  @keyframes surfaceBreath { 0%,100% { opacity:.72; } 50% { opacity:1; } }
- @keyframes specularTravel { from { transform:translateX(0); } to { transform:translateX(1900px); } }
+ @keyframes perimeterTravel { from { stroke-dashoffset:0; } to { stroke-dashoffset:-5300; } }
  .frame-motion { animation:crimsonFrameBreath 12s ease-in-out infinite; }
+ .perimeter-glint { animation:perimeterTravel 34s linear infinite; }
  .ambient-motion { animation:ambientBreath 14s ease-in-out infinite; }
  .status-pulse { animation:statusBreath 4.2s ease-in-out infinite; }
  .surface-sheen { animation:surfaceBreath 11s ease-in-out infinite; }
  @media (prefers-reduced-motion: reduce) {
-     .frame-motion,.ambient-motion,.status-pulse,.surface-sheen { animation:none !important; }
+     .frame-motion,.perimeter-glint,.ambient-motion,.status-pulse,.surface-sheen { animation:none !important; }
  }
 
  </style>
@@ -54,6 +55,8 @@
 <rect width="1600" height="1140" rx="20" fill="url(#microGrid)"/>
 <rect width="1600" height="1140" rx="20" fill="url(#scanlines)"/>
 <rect class="frame-motion" x="16" y="16" width="1568" height="1108" rx="25" fill="none" stroke="url(#frame)" stroke-opacity=".62" stroke-width="1.6"/>
+<rect class="perimeter-glint" x="16" y="16" width="1568" height="1108" rx="25" fill="none" stroke="#ff435b" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="118 5182" opacity=".42" filter="url(#redBloom)" pointer-events="none"/>
+<rect class="perimeter-glint" x="16" y="16" width="1568" height="1108" rx="25" fill="none" stroke="#ff7180" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="76 5224" opacity=".72" pointer-events="none"/>
 <rect x="24" y="24" width="1552" height="1092" rx="23" fill="none" stroke="#a9a0a5" stroke-opacity=".30" stroke-width="1.2"/>
 <path d="M42 62V45Q42 34 55 34H1545Q1558 34 1558 45V62" fill="none" stroke="#c8102e" stroke-opacity=".58" stroke-width="2"/>
 <path d="M44 37H382" stroke="url(#metalRed)" stroke-width="4"/>
