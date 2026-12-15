@@ -33,7 +33,7 @@
 <!-- Removed the two diagonal corner strokes as requested. -->
 <path d="M32 49H455M755 49H1168M32 128H1168" stroke="#71101d" stroke-width=".8" opacity=".72"/>
 <path d="M40 30H470" stroke="#ff8993" stroke-opacity=".24" stroke-width="1"/>
-<path d="M0 0H54L0 54Z" fill="#df1830"/><path d="M11 15H38M11 22H31" stroke="#080808" stroke-width="2"/>
+<!-- Removed the upper-left red corner accent to match 02 / OBJECTIVES. -->
 <path d="M42 67L67 47H94L111 30H690" fill="none" stroke="#c91b30" stroke-width="1.3"/>
 <circle cx="111" cy="30" r="3" fill="#ff4054" filter="url(#glow)"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>
 <g filter="url(#shadow)">
