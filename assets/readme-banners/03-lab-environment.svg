@@ -47,7 +47,6 @@
 <text x="204" y="101" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="#160307" stroke="#190307" stroke-width="8" filter="url(#shadow)">LAB ENVIRONMENT</text>
 <text x="200" y="94" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="url(#steel)" stroke="#fff" stroke-opacity=".22" stroke-width=".7">LAB ENVIRONMENT</text>
 <path d="M204 111H700" stroke="#e51c34" stroke-width="2" filter="url(#glow)"/>
-<rect x="194" y="119" width="535" height="19" rx="2" fill="#100408" opacity=".96"/>
 <text x="204" y="132" font-family="monospace" font-size="12" letter-spacing="1.6" fill="#c18b91">FSOCIETY  //  KALI LINUX / TRYHACKME LAB  //  03</text>
 <g id="data-center-3d" filter="url(#shadow)">
  <path d="M850 53L917 38L945 51V143L918 157L850 142Z" fill="#08090d" stroke="#8b1728" stroke-width="1.4"/><path d="M850 53L917 38V146L850 142Z" fill="#15171d" stroke="#57515a"/><path d="M917 38L945 51V143L918 157Z" fill="#090a0e" stroke="#a51a30"/><path d="M858 60L910 48V137L858 131Z" fill="#05070a" stroke="#66616b"/>
