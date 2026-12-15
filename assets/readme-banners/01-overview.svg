@@ -3,11 +3,18 @@
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020203"/><stop offset=".5" stop-color="#130509"/><stop offset="1" stop-color="#030304"/></linearGradient>
  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#c9c9cc"/><stop offset=".5" stop-color="#f1e7e8"/><stop offset=".78" stop-color="#77777d"/><stop offset="1" stop-color="#29292d"/></linearGradient>
- <linearGradient id="redmetal" x1="0" y1="0" x2=".15" y2="1"><stop stop-color="#ff9aa1"/><stop offset=".18" stop-color="#ff344b"/><stop offset=".52" stop-color="#c10e26"/><stop offset=".8" stop-color="#680714"/><stop offset="1" stop-color="#210308"/></linearGradient>
+ <linearGradient id="redmetal" x1="0" y1="0" x2=".18" y2="1"><stop stop-color="#ffc0c5"/><stop offset=".12" stop-color="#ff5268"/><stop offset=".3" stop-color="#e51d39"/><stop offset=".58" stop-color="#a20b22"/><stop offset=".82" stop-color="#5b0715"/><stop offset="1" stop-color="#1c0308"/></linearGradient>
  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#45434a"/><stop offset=".14" stop-color="#1b1b21"/><stop offset=".52" stop-color="#08090d"/><stop offset=".86" stop-color="#111015"/><stop offset="1" stop-color="#310812"/></linearGradient>
  <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7180"/><stop offset=".24" stop-color="#a5142a"/><stop offset=".58" stop-color="#4c0915"/><stop offset="1" stop-color="#e52b43"/></linearGradient>
- <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff314b" stop-opacity="0"/><stop offset=".5" stop-color="#ffe5e7" stop-opacity=".45"/><stop offset="1" stop-color="#ff314b" stop-opacity="0"/></linearGradient>
+ <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#ff314b" stop-opacity="0"/>
+  <stop offset=".34" stop-color="#ff5368" stop-opacity=".12"/>
+  <stop offset=".5" stop-color="#ffe5e7" stop-opacity=".48"/>
+  <stop offset=".62" stop-color="#f12a45" stop-opacity=".16"/>
+  <stop offset="1" stop-color="#ff314b" stop-opacity="0"/>
+ </linearGradient>
  <radialGradient id="atmosphere"><stop stop-color="#8f1026" stop-opacity=".38"/><stop offset=".58" stop-color="#450914" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+ <clipPath id="bannerClip"><rect x="3" y="3" width="1194" height="170" rx="13"/></clipPath>
  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9b1424" stroke-opacity=".15" stroke-width=".7"/></pattern>
  <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#fff" stroke-opacity=".045"/></pattern>
  <filter id="shadow" x="-30%" y="-40%" width="180%" height="210%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dx="5" dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".9"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -45,11 +52,11 @@
  <g><path d="M0 -31L5 -20L0 -15L-5 -20Z" fill="#e52b43" stroke="#ff9ba5" stroke-width=".8"/><path d="M0 -31V-12" stroke="#ff9ba5" stroke-width="1.5"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></g>
  <circle r="2.5" fill="#fff" filter="url(#glow)"><animate attributeName="opacity" values=".35;1;.35" dur="1.8s" repeatCount="indefinite"/></circle>
 </g>
-<!-- Animated specular pass across the full chassis -->
-<g opacity=".42">
- <path d="M-180 0H-95L95 176H10Z" fill="url(#reflection)">
+<!-- Diagonal specular reflection, matched to the Objectives banner -->
+<g clip-path="url(#bannerClip)" pointer-events="none">
+ <path d="M-210 0H-120L80 176H-10Z" fill="url(#reflection)" opacity="0">
   <animateTransform attributeName="transform" type="translate" values="-260 0;1510 0" dur="10s" repeatCount="indefinite"/>
-  <animate attributeName="opacity" values="0;.65;.65;0" keyTimes="0;.18;.78;1" dur="10s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;.62;.62;0" keyTimes="0;.18;.78;1" dur="10s" repeatCount="indefinite"/>
  </path>
 </g>
 <text x="1168" y="157" text-anchor="end" font-family="monospace" font-size="9" letter-spacing="1.2" fill="#9d2633">MR_ROBOT // ROOT_ACCESS</text><path d="M0 160H1200" stroke="#f02134" stroke-opacity=".2"><animate attributeName="opacity" values=".06;.32;.06" dur="5s" repeatCount="indefinite"/></path><path d="M35 152H1165" stroke="#f02134" stroke-opacity=".2" stroke-width="1"><animate attributeName="stroke-opacity" values=".12;.34;.12" dur="6s" repeatCount="indefinite"/></path>
