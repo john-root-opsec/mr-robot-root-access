@@ -53,7 +53,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="objectives"></a>
 <div align="center">
-  <img src="./assets/readme-banners/02-objectives.svg" alt="02 / Objectives" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/02-objectives.svg?v=2" alt="02 / Objectives" width="100%">
 </div>
 
 - [x] Identify the target and enumerate exposed services.
