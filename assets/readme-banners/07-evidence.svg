@@ -30,7 +30,6 @@
 <text x="204" y="101" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="#160307" stroke="#190307" stroke-width="8" filter="url(#shadow)">EVIDENCE ARCHIVE</text>
 <text x="200" y="94" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="url(#steel)" stroke="#fff" stroke-opacity=".22" stroke-width=".7">EVIDENCE ARCHIVE</text>
 <path d="M204 111H700" stroke="#e51c34" stroke-width="2" filter="url(#glow)"/>
-<rect x="194" y="119" width="535" height="19" rx="2" fill="#100408" opacity=".96"/>
 <text x="204" y="132" font-family="monospace" font-size="12" letter-spacing="1.6" fill="#c18b91">FSOCIETY  //  SCREENSHOTS & LAB ARTIFACTS  //  07</text>
 <g transform="translate(855 16)" filter="url(#shadow)">
  <path d="M38 5H198L226 31V139H38Z" fill="#090a0d" stroke="#8e1726" stroke-width="2"/>
