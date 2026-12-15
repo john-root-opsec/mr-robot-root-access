@@ -205,9 +205,9 @@
  <rect x="854" y="813" width="56" height="56" rx="13" fill="none" stroke="#fff" stroke-opacity=".08"/>
  <g transform="translate(870 828)" fill="none" stroke="#ed2944" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="m11 7-5 9m7-9 5 9M7 18h10"/></g>
  <text x="950" y="825" class="label">TECHNIQUES</text>
- <text x="950" y="853" class="value">RECONNAISSANCE · ENUMERATION</text><text x="950" y="884" class="value">· EXPLOITATION</text>
- <path d="M950 884H1514" stroke="#fff" stroke-opacity=".075"/>
- <text x="1514" y="895" class="field" text-anchor="end">FIELD 06</text>
+ <text x="950" y="850" class="value">RECONNAISSANCE · ENUMERATION</text><text x="950" y="879" class="value">· EXPLOITATION</text>
+ <path d="M950 891H1514" stroke="#fff" stroke-opacity=".075"/>
+ <text x="1514" y="900" class="field" text-anchor="end">FIELD 06</text>
  </g>
 <g filter="url(#cardShadow)">
  <rect x="56" y="920" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
