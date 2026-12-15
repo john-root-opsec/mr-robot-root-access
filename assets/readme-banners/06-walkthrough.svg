@@ -44,6 +44,6 @@
  </g><g transform="translate(1118 22)" filter="url(#glow)"><path d="M0 0L25 8V38L0 30Z" fill="#4c0913" stroke="#e52b40"/><path d="M5 7L20 12V30L5 25Z" fill="#d91d33"/><path d="M9 15L14 20L19 12" fill="none" stroke="#ffe5e7" stroke-width="2"/></g>
 <path d="M1040 25H1170M1070 32H1170" stroke="#68121c" stroke-width="1"/>
 <text x="1168" y="157" text-anchor="end" font-family="monospace" font-size="9" letter-spacing="1.2" fill="#9d2633">MR_ROBOT // ROOT_ACCESS</text>
-<path d="M0 160H1200" stroke="#f02134" stroke-opacity=".2"><animate attributeName="opacity" values=".06;.32;.06" dur="5s" repeatCount="indefinite"/></path>
+
 <rect x="6" y="6" width="1188" height="164" rx="9" fill="none" stroke="#ff2638" stroke-opacity=".12"/>
 </svg>
