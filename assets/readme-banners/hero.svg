@@ -72,7 +72,7 @@
 <rect x="20" y="18" width="1560" height="524" rx="17" fill="none" stroke="url(#frame)" stroke-width="2"/>
 <path d="M42 74V43Q42 30 55 30H1545Q1558 30 1558 43V74" fill="none" stroke="#b5122a" stroke-opacity=".72" stroke-width="2"/>
 <path d="M42 486V517Q42 530 55 530H1545Q1558 530 1558 517V486" fill="none" stroke="#b5122a" stroke-opacity=".72" stroke-width="2"/>
-<path d="M20 104L104 18M1496 18L1580 104" fill="none" stroke="#b5122a" stroke-width="3" opacity=".58"/>
+<!-- Removed the two diagonal corner strokes as requested. -->
 
 <!-- Soft dimensional halos behind the original masks -->
 <ellipse cx="183" cy="245" rx="150" ry="172" fill="none" stroke="#8f1020" stroke-width="2" opacity=".62"/>
