@@ -12,7 +12,7 @@
 
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/ui/mission-file-index.svg?v=38f05872dc" alt="Documentation System — Mission File Index" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/ui/mission-file-index.svg?v=7c57a14cfeb6" alt="Documentation System — Mission File Index" width="100%">
 
 </div>
 
