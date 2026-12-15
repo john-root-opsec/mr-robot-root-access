@@ -2,110 +2,36 @@
 
   <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/hero.svg?v=10" alt="MR. ROBOT — ROOT ACCESS | Penetration Testing and Linux Privilege Escalation" width="100%">
 
-  <table width="100%">
+</div>
+
+<div align="center">
+  <img src="./assets/ui/operational-overview.svg" alt="MR. ROBOT operational metadata and technical profile" width="100%">
+</div>
+
+---
+
+<div align="center">
+
+  <p><sub><strong>DOCUMENTATION SYSTEM</strong></sub><br><strong>MISSION FILE INDEX</strong></p>
+
+  <table>
     <tr>
-      <td align="center" width="25%">
-        <img src="https://cdn.simpleicons.org/tryhackme/E50926" alt="TryHackMe" height="25"><br>
-        <sub><strong>PLATFORM</strong></sub><br>
-        <strong>TRYHACKME</strong>
-      </td>
-      <td align="center" width="25%">
-        <img src="https://api.iconify.design/lucide:crosshair.svg?color=%23E50926" alt="Target" height="25"><br>
-        <sub><strong>ASSESSMENT</strong></sub><br>
-        <strong>PENETRATION TESTING</strong>
-      </td>
-      <td align="center" width="25%">
-        <img src="https://api.iconify.design/lucide:shield-check.svg?color=%2320C878" alt="Completed" height="25"><br>
-        <sub><strong>STATUS</strong></sub><br>
-        <strong>COMPLETED</strong>
-      </td>
-      <td align="center" width="25%">
-        <img src="https://cdn.simpleicons.org/kalilinux/E50926" alt="Kali Linux" height="25"><br>
-        <sub><strong>ENVIRONMENT</strong></sub><br>
-        <strong>KALI LINUX</strong>
-      </td>
+      <td align="center"><a href="#overview"><img src="./assets/ui/navigation/01-overview.svg" alt="01 Overview" width="390"></a></td>
+      <td align="center"><a href="#objectives"><img src="./assets/ui/navigation/02-objectives.svg" alt="02 Objectives" width="390"></a></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="#lab-environment"><img src="./assets/ui/navigation/03-lab-environment.svg" alt="03 Lab Environment" width="390"></a></td>
+      <td align="center"><a href="#tools"><img src="./assets/ui/navigation/04-tools.svg" alt="04 Tools and Technologies" width="390"></a></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="#methodology"><img src="./assets/ui/navigation/05-methodology.svg" alt="05 Methodology" width="390"></a></td>
+      <td align="center"><a href="#walkthrough"><img src="./assets/ui/navigation/06-walkthrough.svg" alt="06 Walkthrough" width="390"></a></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="#evidence"><img src="./assets/ui/navigation/07-evidence.svg" alt="07 Practical Evidence" width="390"></a></td>
+      <td align="center"><a href="#results"><img src="./assets/ui/navigation/08-results.svg" alt="08 Results" width="390"></a></td>
     </tr>
   </table>
-
-</div>
-
----
-
-<div align="center">
-
-  <img src="https://img.shields.io/badge/CLASSIFICATION-OPERATIONAL_PROFILE-E50926?style=for-the-badge&labelColor=171717" alt="Operational Profile">
-
-</div>
-
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <img src="https://api.iconify.design/lucide:terminal-square.svg?color=%23E50926" alt="Project" height="18"> &nbsp; <sub>PROJECT</sub><br>
-      <strong>MR. ROBOT — ROOT ACCESS</strong>
-    </td>
-    <td width="50%">
-      <img src="https://api.iconify.design/lucide:crosshair.svg?color=%23E50926" alt="Category" height="18"> &nbsp; <sub>CATEGORY</sub><br>
-      <strong>PENETRATION TESTING</strong>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://cdn.simpleicons.org/tryhackme/E50926" alt="Platform" height="18"> &nbsp; <sub>PLATFORM</sub><br>
-      <strong>TRYHACKME · MR. ROBOT CTF</strong>
-    </td>
-    <td>
-      <img src="https://cdn.simpleicons.org/kalilinux/E50926" alt="Environment" height="18"> &nbsp; <sub>ENVIRONMENT</sub><br>
-      <strong>KALI LINUX</strong>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://api.iconify.design/lucide:server.svg?color=%23E50926" alt="Target" height="18"> &nbsp; <sub>TARGET</sub><br>
-      <strong>MR. ROBOT LAB MACHINE</strong>
-    </td>
-    <td>
-      <img src="https://api.iconify.design/lucide:network.svg?color=%23E50926" alt="Techniques" height="18"> &nbsp; <sub>TECHNIQUES</sub><br>
-      <strong>RECONNAISSANCE · ENUMERATION · EXPLOITATION</strong>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://api.iconify.design/lucide:shield-check.svg?color=%23E50926" alt="Privilege" height="18"> &nbsp; <sub>PRIVILEGE LEVEL</sub><br>
-      <strong>ROOT ACCESS</strong>
-    </td>
-    <td>
-      <img src="https://api.iconify.design/lucide:key-round.svg?color=%2320C878" alt="Result" height="18"> &nbsp; <sub>RESULT</sub><br>
-      <strong>THREE CTF KEYS RECOVERED</strong>
-    </td>
-  </tr>
-</table>
-
----
-
-<div align="center">
-
-  <img src="https://img.shields.io/badge/INDEX-DOCUMENTATION-E50926?style=for-the-badge&labelColor=171717" alt="Documentation Index">
-
-  <p>
-    <a href="#overview"><img src="https://api.iconify.design/lucide:scan-eye.svg?color=%23E50926" alt="" height="17"><img src="https://img.shields.io/badge/01-OVERVIEW-242424?style=for-the-badge&labelColor=E50926" alt="01 Overview"></a>
-    &nbsp;
-    <a href="#objectives"><img src="https://api.iconify.design/lucide:target.svg?color=%23E50926" alt="" height="17"><img src="https://img.shields.io/badge/02-OBJECTIVES-242424?style=for-the-badge&labelColor=E50926" alt="02 Objectives"></a>
-  </p>
-  <p>
-    <a href="#lab-environment"><img src="https://api.iconify.design/lucide:flask-conical.svg?color=%23E50926" alt="" height="17"><img src="https://img.shields.io/badge/03-LAB_ENVIRONMENT-242424?style=for-the-badge&labelColor=E50926" alt="03 Lab Environment"></a>
-    &nbsp;
-    <a href="#tools"><img src="https://api.iconify.design/lucide:wrench.svg?color=%23E50926" alt="" height="17"><img src="https://img.shields.io/badge/04-TOOLS_&_TECHNOLOGIES-242424?style=for-the-badge&labelColor=E50926" alt="04 Tools and Technologies"></a>
-  </p>
-  <p>
-    <a href="#methodology"><img src="https://api.iconify.design/lucide:workflow.svg?color=%23E50926" alt="" height="17"><img src="https://img.shields.io/badge/05-METHODOLOGY-242424?style=for-the-badge&labelColor=E50926" alt="05 Methodology"></a>
-    &nbsp;
-    <a href="#walkthrough"><img src="https://api.iconify.design/lucide:footprints.svg?color=%23E50926" alt="" height="17"><img src="https://img.shields.io/badge/06-WALKTHROUGH-242424?style=for-the-badge&labelColor=E50926" alt="06 Walkthrough"></a>
-  </p>
-  <p>
-    <a href="#evidence"><img src="https://api.iconify.design/lucide:folder-search.svg?color=%23E50926" alt="" height="17"><img src="https://img.shields.io/badge/07-PRACTICAL_EVIDENCE-242424?style=for-the-badge&labelColor=E50926" alt="07 Practical Evidence"></a>
-    &nbsp;
-    <a href="#results"><img src="https://api.iconify.design/lucide:badge-check.svg?color=%2320C878" alt="" height="17"><img src="https://img.shields.io/badge/08-RESULTS-242424?style=for-the-badge&labelColor=E50926" alt="08 Results"></a>
-  </p>
 
 </div>
 
