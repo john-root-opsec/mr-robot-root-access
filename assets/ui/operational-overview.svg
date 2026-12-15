@@ -58,11 +58,11 @@
  <rect x="84" y="193" width="56" height="56" rx="13" fill="none" stroke="#fff" stroke-opacity=".08"/>
  <g transform="translate(99 208)" fill="none" stroke="#ef2945" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10a4 4 0 0 0 .4-8 6 6 0 0 0-11.5-1.5A4.8 4.8 0 0 0 7 20Z"/><path d="M12 11v6m-2.5-2.5L12 17l2.5-2.5"/></g>
  <text x="168" y="207" class="eyebrow">01 / PLATFORM</text>
- <text x="168" y="270" class="primary" font-size="28">TRYHACKME</text>
+ <text x="168" y="270" class="primary" font-size="27">TRYHACKME</text>
  <path d="M81 282H391" stroke="#fff" stroke-opacity=".10"/>
- <text x="81" y="319" class="foot">PLATFORM</text>
- <circle cx="386" cy="314" r="4" fill="#ef2945"/>
- <circle cx="386" cy="314" r="12" fill="url(#redAura)" opacity=".7"/>
+ <text x="81" y="325" class="foot">PLATFORM</text>
+ <circle cx="386" cy="320" r="4" fill="#ef2945"/>
+ <circle cx="386" cy="320" r="12" fill="url(#redAura)" opacity=".7"/>
  </g>
 <g filter="url(#cardShadow)">
  <rect x="432" y="156" width="360" height="190" rx="17" fill="#050609" stroke="#66505a" stroke-opacity=".62" stroke-width="1.5"/>
@@ -75,11 +75,11 @@
  <rect x="460" y="193" width="56" height="56" rx="13" fill="none" stroke="#fff" stroke-opacity=".08"/>
  <g transform="translate(475 208)" fill="none" stroke="#ef2945" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></g>
  <text x="544" y="207" class="eyebrow">02 / SCOPE</text>
- <text x="544" y="252" class="primary" font-size="28">PENETRATION</text><text x="544" y="286" class="primary" font-size="28">TESTING</text>
+ <text x="544" y="245" class="primary" font-size="27">PENETRATION</text><text x="544" y="276" class="primary" font-size="27">TESTING</text>
  <path d="M457 282H767" stroke="#fff" stroke-opacity=".10"/>
- <text x="457" y="319" class="foot">ASSESSMENT</text>
- <circle cx="762" cy="314" r="4" fill="#ef2945"/>
- <circle cx="762" cy="314" r="12" fill="url(#redAura)" opacity=".7"/>
+ <text x="457" y="325" class="foot">ASSESSMENT</text>
+ <circle cx="762" cy="320" r="4" fill="#ef2945"/>
+ <circle cx="762" cy="320" r="12" fill="url(#redAura)" opacity=".7"/>
  </g>
 <g filter="url(#cardShadow)">
  <rect x="808" y="156" width="360" height="190" rx="17" fill="#050609" stroke="#66505a" stroke-opacity=".62" stroke-width="1.5"/>
@@ -92,11 +92,11 @@
  <rect x="836" y="193" width="56" height="56" rx="13" fill="none" stroke="#fff" stroke-opacity=".08"/>
  <g transform="translate(851 208)" fill="none" stroke="#32d99a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m8.5 12 2.3 2.3 4.7-4.8"/></g>
  <text x="920" y="207" class="eyebrow">03 / VALIDATION</text>
- <text x="920" y="270" class="primary" font-size="28">COMPLETED</text>
+ <text x="920" y="270" class="primary" font-size="27">COMPLETED</text>
  <path d="M833 282H1143" stroke="#fff" stroke-opacity=".10"/>
- <text x="833" y="319" class="foot">STATUS</text>
- <circle cx="1138" cy="314" r="4" fill="#32d99a"/>
- <circle cx="1138" cy="314" r="12" fill="url(#greenAura)" opacity=".7"/>
+ <text x="833" y="325" class="foot">STATUS</text>
+ <circle cx="1138" cy="320" r="4" fill="#32d99a"/>
+ <circle cx="1138" cy="320" r="12" fill="url(#greenAura)" opacity=".7"/>
  </g>
 <g filter="url(#cardShadow)">
  <rect x="1184" y="156" width="360" height="190" rx="17" fill="#050609" stroke="#66505a" stroke-opacity=".62" stroke-width="1.5"/>
@@ -109,11 +109,11 @@
  <rect x="1212" y="193" width="56" height="56" rx="13" fill="none" stroke="#fff" stroke-opacity=".08"/>
  <g transform="translate(1227 208)" fill="none" stroke="#ef2945" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18c-2 0-3-1-3-3 0-2 2-3 2-6 0-3 2-5 6-5s6 2 6 5c0 3 2 4 2 6 0 2-1 3-3 3"/><path d="M8 18v2m8-2v2M9 10h.01M15 10h.01M9 14c2 1 4 1 6 0"/></g>
  <text x="1296" y="207" class="eyebrow">04 / WORKSTATION</text>
- <text x="1296" y="270" class="primary" font-size="28">KALI LINUX</text>
+ <text x="1296" y="270" class="primary" font-size="27">KALI LINUX</text>
  <path d="M1209 282H1519" stroke="#fff" stroke-opacity=".10"/>
- <text x="1209" y="319" class="foot">ENVIRONMENT</text>
- <circle cx="1514" cy="314" r="4" fill="#ef2945"/>
- <circle cx="1514" cy="314" r="12" fill="url(#redAura)" opacity=".7"/>
+ <text x="1209" y="325" class="foot">ENVIRONMENT</text>
+ <circle cx="1514" cy="320" r="4" fill="#ef2945"/>
+ <circle cx="1514" cy="320" r="12" fill="url(#redAura)" opacity=".7"/>
  </g>
 <path d="M56 378H1544" stroke="#9e7c85" stroke-opacity=".48"/>
 <path d="M56 378H355" stroke="url(#metalRed)" stroke-width="3"/>
