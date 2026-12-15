@@ -14,24 +14,16 @@
 
   <img src="./assets/ui/mission-file-index.svg" alt="Documentation System — Mission File Index" width="100%">
 
-  <table role="presentation" border="0" cellpadding="10" cellspacing="0">
-    <tr>
-      <td align="center"><a href="#overview"><img src="./assets/ui/navigation/01-overview.svg" alt="01 Overview" width="100%"></a></td>
-      <td align="center"><a href="#objectives"><img src="./assets/ui/navigation/02-objectives.svg" alt="02 Objectives" width="100%"></a></td>
-    </tr>
-    <tr>
-      <td align="center"><a href="#lab-environment"><img src="./assets/ui/navigation/03-lab-environment.svg" alt="03 Lab Environment" width="100%"></a></td>
-      <td align="center"><a href="#tools"><img src="./assets/ui/navigation/04-tools.svg" alt="04 Tools and Technologies" width="100%"></a></td>
-    </tr>
-    <tr>
-      <td align="center"><a href="#methodology"><img src="./assets/ui/navigation/05-methodology.svg" alt="05 Methodology" width="100%"></a></td>
-      <td align="center"><a href="#walkthrough"><img src="./assets/ui/navigation/06-walkthrough.svg" alt="06 Walkthrough" width="100%"></a></td>
-    </tr>
-    <tr>
-      <td align="center"><a href="#evidence"><img src="./assets/ui/navigation/07-evidence.svg" alt="07 Practical Evidence" width="100%"></a></td>
-      <td align="center"><a href="#results"><img src="./assets/ui/navigation/08-results.svg" alt="08 Results" width="100%"></a></td>
-    </tr>
-  </table>
+  <div align="center">
+    <a href="#overview"><img src="./assets/ui/navigation/01-overview.svg" alt="01 Overview" width="48%"></a>
+    <a href="#objectives"><img src="./assets/ui/navigation/02-objectives.svg" alt="02 Objectives" width="48%"></a><br>
+    <a href="#lab-environment"><img src="./assets/ui/navigation/03-lab-environment.svg" alt="03 Lab Environment" width="48%"></a>
+    <a href="#tools"><img src="./assets/ui/navigation/04-tools.svg" alt="04 Tools and Technologies" width="48%"></a><br>
+    <a href="#methodology"><img src="./assets/ui/navigation/05-methodology.svg" alt="05 Methodology" width="48%"></a>
+    <a href="#walkthrough"><img src="./assets/ui/navigation/06-walkthrough.svg" alt="06 Walkthrough" width="48%"></a><br>
+    <a href="#evidence"><img src="./assets/ui/navigation/07-evidence.svg" alt="07 Practical Evidence" width="48%"></a>
+    <a href="#results"><img src="./assets/ui/navigation/08-results.svg" alt="08 Results" width="48%"></a>
+  </div>e>
 
 </div>
 
