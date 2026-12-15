@@ -12,9 +12,9 @@
 
 <div align="center">
 
-  <p><sub><strong>DOCUMENTATION SYSTEM</strong></sub><br><strong>MISSION FILE INDEX</strong></p>
+  <img src="./assets/ui/mission-file-index.svg" alt="Documentation System — Mission File Index" width="100%">
 
-  <table>
+  <table role="presentation" border="0" cellpadding="10" cellspacing="0">
     <tr>
       <td align="center"><a href="#overview"><img src="./assets/ui/navigation/01-overview.svg" alt="01 Overview" width="100%"></a></td>
       <td align="center"><a href="#objectives"><img src="./assets/ui/navigation/02-objectives.svg" alt="02 Objectives" width="100%"></a></td>
