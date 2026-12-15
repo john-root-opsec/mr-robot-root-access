@@ -69,7 +69,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="lab-environment"></a>
 <div align="center">
-  <img src="./assets/readme-banners/03-lab-environment.svg" alt="03 / Lab Environment" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/03-lab-environment.svg?v=4cc141c6e448ad8c9fdb648ccedee1acca6c6ec3" alt="03 / Lab Environment" width="100%">
 </div>
 
 | ITEM | DETAILS |
