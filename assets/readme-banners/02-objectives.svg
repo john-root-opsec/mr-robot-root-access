@@ -67,7 +67,7 @@
 <rect x="15" y="14" width="1170" height="148" rx="17" fill="none" stroke="url(#frame)" stroke-width="2.1"/>
 <rect x="22" y="21" width="1156" height="134" rx="13" fill="none" stroke="#6d101e" stroke-width="1.15"/>
 <path d="M31 43V35Q31 27 40 27H1160Q1169 27 1169 36V43M31 133V141Q31 149 40 149H1160Q1169 149 1169 140V133" fill="none" stroke="#e32940" stroke-opacity=".78" stroke-width="1.4"/>
-<path d="M17 99L100 16M1100 16L1183 99" fill="none" stroke="#bd1830" stroke-width="2" opacity=".48"/>
+<!-- Removed the two diagonal corner strokes as requested. -->
 <path d="M32 49H455M755 49H1168M32 128H1168" stroke="#71101d" stroke-width=".8" opacity=".72"/>
 <path d="M40 30H470" stroke="#ff8993" stroke-opacity=".24" stroke-width="1"/>
 
