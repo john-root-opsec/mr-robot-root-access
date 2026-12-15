@@ -29,8 +29,8 @@
   <stop offset=".82" stop-color="#a90722" stop-opacity=".035"/>
   <stop offset="1" stop-color="#ff2948" stop-opacity="0"/>
  </linearGradient>
- <clipPath id="moduleSweepClip"><rect x="58" y="158" width="356" height="186" rx="15"/></clipPath>
- <clipPath id="profileSweepClip"><rect x="58" y="490" width="716" height="124" rx="13"/></clipPath>
+ <clipPath id="moduleSweepClip"><rect x="0" y="0" width="356" height="186" rx="15"/></clipPath>
+ <clipPath id="profileSweepClip"><rect x="0" y="0" width="716" height="124" rx="13"/></clipPath>
  <style>
  .head{font-family:Arial,Helvetica,sans-serif;font-size:27px;font-weight:800;letter-spacing:2px;fill:#f1e9eb}
  .subhead{font-family:Arial,Helvetica,sans-serif;font-size:17px;font-weight:700;letter-spacing:2px;fill:#c5b9bf}
@@ -98,7 +98,7 @@
  <rect x="56" y="156" width="360" height="190" rx="17" fill="#050609" stroke="#66505a" stroke-opacity=".62" stroke-width="1.5"/>
  <rect x="58" y="158" width="356" height="186" rx="15" fill="url(#moduleSurface)" stroke="#aab0ba" stroke-opacity=".12"/>
  <rect x="59" y="159" width="354" height="184" rx="14" fill="url(#moduleSheen)"/>
- <g clip-path="url(#moduleSweepClip)" transform="translate(-2 -2)" pointer-events="none">
+ <g clip-path="url(#moduleSweepClip)" transform="translate(58 158)" pointer-events="none">
   <path class="module-sweep" d="M-170 -18 L-70 -18 L170 204 L70 204 Z" fill="url(#diagonalSweep)"/>
  </g>
  <path d="M73 160H399" stroke="#fff" stroke-opacity=".23" stroke-width="1.2" class="metal-edge"/>
@@ -118,7 +118,7 @@
  <rect x="432" y="156" width="360" height="190" rx="17" fill="#050609" stroke="#66505a" stroke-opacity=".62" stroke-width="1.5"/>
  <rect x="434" y="158" width="356" height="186" rx="15" fill="url(#moduleSurface)" stroke="#aab0ba" stroke-opacity=".12"/>
  <rect x="435" y="159" width="354" height="184" rx="14" fill="url(#moduleSheen)"/>
- <g clip-path="url(#moduleSweepClip)" transform="translate(374 -2)" pointer-events="none">
+ <g clip-path="url(#moduleSweepClip)" transform="translate(434 158)" pointer-events="none">
   <path class="module-sweep sweep-delay-1" d="M-170 -18 L-70 -18 L170 204 L70 204 Z" fill="url(#diagonalSweep)"/>
  </g>
  <path d="M449 160H775" stroke="#fff" stroke-opacity=".23" stroke-width="1.2" class="metal-edge"/>
@@ -138,7 +138,7 @@
  <rect x="808" y="156" width="360" height="190" rx="17" fill="#050609" stroke="#66505a" stroke-opacity=".62" stroke-width="1.5"/>
  <rect x="810" y="158" width="356" height="186" rx="15" fill="url(#moduleSurface)" stroke="#aab0ba" stroke-opacity=".12"/>
  <rect x="811" y="159" width="354" height="184" rx="14" fill="url(#moduleSheen)"/>
- <g clip-path="url(#moduleSweepClip)" transform="translate(750 -2)" pointer-events="none">
+ <g clip-path="url(#moduleSweepClip)" transform="translate(810 158)" pointer-events="none">
   <path class="module-sweep sweep-delay-2" d="M-170 -18 L-70 -18 L170 204 L70 204 Z" fill="url(#diagonalSweep)"/>
  </g>
  <path d="M825 160H1151" stroke="#fff" stroke-opacity=".23" stroke-width="1.2" class="metal-edge"/>
@@ -158,7 +158,7 @@
  <rect x="1184" y="156" width="360" height="190" rx="17" fill="#050609" stroke="#66505a" stroke-opacity=".62" stroke-width="1.5"/>
  <rect x="1186" y="158" width="356" height="186" rx="15" fill="url(#moduleSurface)" stroke="#aab0ba" stroke-opacity=".12"/>
  <rect x="1187" y="159" width="354" height="184" rx="14" fill="url(#moduleSheen)"/>
- <g clip-path="url(#moduleSweepClip)" transform="translate(1126 -2)" pointer-events="none">
+ <g clip-path="url(#moduleSweepClip)" transform="translate(1186 158)" pointer-events="none">
   <path class="module-sweep sweep-delay-3" d="M-170 -18 L-70 -18 L170 204 L70 204 Z" fill="url(#diagonalSweep)"/>
  </g>
  <path d="M1201 160H1527" stroke="#fff" stroke-opacity=".23" stroke-width="1.2" class="metal-edge"/>
@@ -184,7 +184,7 @@
  <rect x="56" y="488" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="58" y="490" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="59" y="491" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
- <g clip-path="url(#profileSweepClip)" transform="translate(-2 -2)" pointer-events="none">
+ <g clip-path="url(#profileSweepClip)" transform="translate(58 490)" pointer-events="none">
   <path class="profile-sweep" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
  </g>
  <path d="M72 491H760" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
@@ -202,7 +202,7 @@
  <rect x="824" y="488" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="826" y="490" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="827" y="491" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
- <g clip-path="url(#profileSweepClip)" transform="translate(766 -2)" pointer-events="none">
+ <g clip-path="url(#profileSweepClip)" transform="translate(826 490)" pointer-events="none">
   <path class="profile-sweep sweep-delay-1" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
  </g>
  <path d="M840 491H1528" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
@@ -220,7 +220,7 @@
  <rect x="56" y="632" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="58" y="634" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="59" y="635" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
- <g clip-path="url(#profileSweepClip)" transform="translate(-2 142)" pointer-events="none">
+ <g clip-path="url(#profileSweepClip)" transform="translate(58 634)" pointer-events="none">
   <path class="profile-sweep sweep-delay-2" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
  </g>
  <path d="M72 635H760" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
@@ -238,7 +238,7 @@
  <rect x="824" y="632" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="826" y="634" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="827" y="635" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
- <g clip-path="url(#profileSweepClip)" transform="translate(766 142)" pointer-events="none">
+ <g clip-path="url(#profileSweepClip)" transform="translate(826 634)" pointer-events="none">
   <path class="profile-sweep sweep-delay-3" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
  </g>
  <path d="M840 635H1528" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
@@ -256,7 +256,7 @@
  <rect x="56" y="776" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="58" y="778" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="59" y="779" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
- <g clip-path="url(#profileSweepClip)" transform="translate(-2 286)" pointer-events="none">
+ <g clip-path="url(#profileSweepClip)" transform="translate(58 778)" pointer-events="none">
   <path class="profile-sweep" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
  </g>
  <path d="M72 779H760" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
@@ -274,7 +274,7 @@
  <rect x="824" y="776" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="826" y="778" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="827" y="779" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
- <g clip-path="url(#profileSweepClip)" transform="translate(766 286)" pointer-events="none">
+ <g clip-path="url(#profileSweepClip)" transform="translate(826 778)" pointer-events="none">
   <path class="profile-sweep sweep-delay-1" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
  </g>
  <path d="M840 779H1528" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
@@ -292,7 +292,7 @@
  <rect x="56" y="920" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="58" y="922" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="59" y="923" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
- <g clip-path="url(#profileSweepClip)" transform="translate(-2 430)" pointer-events="none">
+ <g clip-path="url(#profileSweepClip)" transform="translate(58 922)" pointer-events="none">
   <path class="profile-sweep sweep-delay-2" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
  </g>
  <path d="M72 923H760" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
@@ -310,7 +310,7 @@
  <rect x="824" y="920" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="826" y="922" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
  <rect x="827" y="923" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
- <g clip-path="url(#profileSweepClip)" transform="translate(766 430)" pointer-events="none">
+ <g clip-path="url(#profileSweepClip)" transform="translate(826 922)" pointer-events="none">
   <path class="profile-sweep sweep-delay-3" d="M-210 -18 L-90 -18 L170 150 L50 150 Z" fill="url(#diagonalSweep)"/>
  </g>
  <path d="M840 923H1528" stroke="#fff" stroke-opacity=".21" class="metal-edge"/>
