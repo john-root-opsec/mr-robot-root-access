@@ -29,15 +29,40 @@
  .value{font-family:Arial,Helvetica,sans-serif;font-size:27px;font-weight:800;letter-spacing:.1px;fill:#f4edef}
  .foot{font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:700;letter-spacing:2px;fill:#bdb2b8}
  .field{font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:700;letter-spacing:1.2px;fill:#a99da4}
+ 
+ /* Cinematic motion: restrained, layered, and static-safe on unsupported renderers. */
+ @keyframes crimsonFrameBreath { 0%,100% { stroke-opacity:.42; } 50% { stroke-opacity:.82; } }
+ @keyframes ambientBreath { 0%,100% { opacity:.68; } 50% { opacity:.94; } }
+ @keyframes statusBreath { 0%,100% { opacity:.24; } 50% { opacity:.78; } }
+ @keyframes surfaceBreath { 0%,100% { opacity:.72; } 50% { opacity:1; } }
+ @keyframes specularTravel { from { transform:translateX(0); } to { transform:translateX(1900px); } }
+ .frame-motion { animation:crimsonFrameBreath 12s ease-in-out infinite; }
+ .ambient-motion { animation:ambientBreath 14s ease-in-out infinite; }
+ .status-pulse { animation:statusBreath 4.2s ease-in-out infinite; }
+ .surface-sheen { animation:surfaceBreath 11s ease-in-out infinite; }
+ .motion-sweep { animation:specularTravel 18s linear infinite; }
+ @media (prefers-reduced-motion: reduce) {
+   .frame-motion,.ambient-motion,.status-pulse,.surface-sheen,.motion-sweep { animation:none !important; }
+ }
+
  </style>
+
+ <linearGradient id="specularSweep" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#ff304b" stop-opacity="0"/>
+  <stop offset=".38" stop-color="#ff9aa3" stop-opacity=".025"/>
+  <stop offset=".5" stop-color="#fff0f2" stop-opacity=".12"/>
+  <stop offset=".62" stop-color="#ff4357" stop-opacity=".045"/>
+  <stop offset="1" stop-color="#ff304b" stop-opacity="0"/>
+ </linearGradient>
+ <clipPath id="motionClip"><rect x="42" y="145" width="1516" height="930" rx="20"/></clipPath>
 </defs>
 <rect width="1600" height="1140" rx="20" fill="url(#background)"/>
-<ellipse cx="800" cy="245" rx="690" ry="370" fill="url(#centerGlow)"/>
+<ellipse class="ambient-motion" cx="800" cy="245" rx="690" ry="370" fill="url(#centerGlow)"/>
 <ellipse cx="220" cy="530" rx="280" ry="450" fill="url(#leftHalo)"/>
 <ellipse cx="1380" cy="530" rx="280" ry="450" fill="url(#leftHalo)"/>
 <rect width="1600" height="1140" rx="20" fill="url(#microGrid)"/>
 <rect width="1600" height="1140" rx="20" fill="url(#scanlines)"/>
-<rect x="16" y="16" width="1568" height="1108" rx="25" fill="none" stroke="url(#frame)" stroke-opacity=".62" stroke-width="1.6"/>
+<rect class="frame-motion" x="16" y="16" width="1568" height="1108" rx="25" fill="none" stroke="url(#frame)" stroke-opacity=".62" stroke-width="1.6"/>
 <rect x="24" y="24" width="1552" height="1092" rx="23" fill="none" stroke="#a9a0a5" stroke-opacity=".30" stroke-width="1.2"/>
 <path d="M42 62V45Q42 34 55 34H1545Q1558 34 1558 45V62" fill="none" stroke="#c8102e" stroke-opacity=".58" stroke-width="2"/>
 <path d="M44 37H382" stroke="url(#metalRed)" stroke-width="4"/>
@@ -50,7 +75,7 @@
 <g filter="url(#cardShadow)">
  <rect x="56" y="156" width="360" height="190" rx="17" fill="#050609" stroke="#66505a" stroke-opacity=".62" stroke-width="1.5"/>
  <rect x="58" y="158" width="356" height="186" rx="15" fill="url(#moduleSurface)" stroke="#aab0ba" stroke-opacity=".12"/>
- <rect x="59" y="159" width="354" height="184" rx="14" fill="url(#moduleSheen)"/>
+ <rect x="59" y="159" width="354" height="184" rx="14" fill="url(#moduleSheen)" class="surface-sheen"/>
  <path d="M73 160H399" stroke="#fff" stroke-opacity=".23" stroke-width="1.2"/>
  <path d="M58 179V324" stroke="#ef2945" stroke-width="4"/>
  <path d="M59 180V323" stroke="#ef2945" stroke-opacity=".45" stroke-width="1"/>
@@ -62,7 +87,7 @@
  <path d="M81 282H391" stroke="#fff" stroke-opacity=".10"/>
  <text x="81" y="325" class="foot">PLATFORM</text>
  <circle cx="386" cy="320" r="4" fill="#ef2945"/>
- <circle cx="386" cy="320" r="12" fill="url(#redAura)" opacity=".7"/>
+ <circle class="status-pulse" cx="386" cy="320" r="12" fill="url(#redAura)" opacity=".7"/>
  </g>
 <g filter="url(#cardShadow)">
  <rect x="432" y="156" width="360" height="190" rx="17" fill="#050609" stroke="#66505a" stroke-opacity=".62" stroke-width="1.5"/>
@@ -79,7 +104,7 @@
  <path d="M457 282H767" stroke="#fff" stroke-opacity=".10"/>
  <text x="457" y="325" class="foot">ASSESSMENT</text>
  <circle cx="762" cy="320" r="4" fill="#ef2945"/>
- <circle cx="762" cy="320" r="12" fill="url(#redAura)" opacity=".7"/>
+ <circle class="status-pulse" cx="762" cy="320" r="12" fill="url(#redAura)" opacity=".7"/>
  </g>
 <g filter="url(#cardShadow)">
  <rect x="808" y="156" width="360" height="190" rx="17" fill="#050609" stroke="#66505a" stroke-opacity=".62" stroke-width="1.5"/>
@@ -96,7 +121,7 @@
  <path d="M833 282H1143" stroke="#fff" stroke-opacity=".10"/>
  <text x="833" y="325" class="foot">STATUS</text>
  <circle cx="1138" cy="320" r="4" fill="#32d99a"/>
- <circle cx="1138" cy="320" r="12" fill="url(#greenAura)" opacity=".7"/>
+ <circle class="status-pulse" cx="1138" cy="320" r="12" fill="url(#greenAura)" opacity=".7"/>
  </g>
 <g filter="url(#cardShadow)">
  <rect x="1184" y="156" width="360" height="190" rx="17" fill="#050609" stroke="#66505a" stroke-opacity=".62" stroke-width="1.5"/>
@@ -107,13 +132,19 @@
  <path d="M1187 180V323" stroke="#ef2945" stroke-opacity=".45" stroke-width="1"/>
  <rect x="1209" y="190" width="62" height="62" rx="15" fill="url(#iconWell)" stroke="#ef2945" stroke-opacity=".65" stroke-width="1.3"/>
  <rect x="1212" y="193" width="56" height="56" rx="13" fill="none" stroke="#fff" stroke-opacity=".08"/>
- <g transform="translate(1227 208)" fill="none" stroke="#ef2945" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><svg x="-8" y="-3" width="40" height="30" viewBox="22 36 501 378" overflow="visible"><path d="m288.54 102.66s-39.812-2.649-107.61 18.564c-69.088 21.617-108.27 52.259-108.27 52.259s102.97-57.494 219.19-60.762zm148.49 62.512 5.1758-0.33761s-29.652-35.978-86.41-53.502c31.904 12.969 59.673 30.153 81.233 53.837zm8.4705 14.948c0.79583-1.3797 3.3646 4.3831 5.3149 6.804 0.0816 0.48342 0.21835 0.77842-0.91111 0.5457-0.094-0.49695-0.25738-0.64109-0.25738-0.64109s-2.7297-1.6244-3.5667-2.7765c-0.83787-1.1522-0.98634-3.1677-0.57821-3.9319zm69.654 171.26s6.2949-72.269-107.25-88.932c-14.391-2.1116-32.59-3.7366-50.999-3.7833-91.005 1.2032-94.323-104.96-25.746-110.32 28.42-2.3449 62.356 12.986 95.532 28.436-0.12414 4.1203 0.046 7.7816 2.754 11.165 2.7064 3.3823 13.102 7.0726 16.423 8.9786 3.3216 1.9067 13.963 8.6722 20.484 17.16 1.4143-2.6453 13.224-10.333 13.224-10.333s-2.8291 0.0614-9.4108-2.3983c-6.5828-2.4598-14.394-9.9025-14.578-10.333-0.18304-0.43086-0.3079-1.1072 1.2311-1.4149 1.1676-0.98343-1.4775-4.182-2.6463-5.35-1.168-1.1688-8.9803-14.453-9.1643-14.761-0.18323-0.30761-0.24564-0.61476-0.79957-0.98409-1.7228-0.55398-9.2882 0.79943-9.2882 0.79943s-11.636-5.7148-15.647-18.036c0.0584 2.158-1.9952 4.5144 0 9.4724-6.067-2.5665-11.278-6.9437-15.388-17.76-2.4465 6.1521 0 10.064 0 10.064s-14.286-3.992-16.572-17.167c-2.5087 5.9144 0 9.4716 0 9.4716s-23.291-12.152-61.99-12.329c-25.91-2.3765-31.303-47.955-28.904-55.627 0 0-37.371-19.696-110.93-28.397-73.564-8.7021-133.9-1.3114-133.9-1.3114s130.29-6.2527 234.67 36.004c3.5484 15.87 14.222 42.303 19.971 55.007-16.45 11.374-35.001 22.07-37.889 60.001-2.8875 37.931 29.723 71.296 70.165 72.325 38.401 2.0455 64.934 2.3361 97.092 19.009 30.696 16.973 55.864 68.691 58.356 115.2 2.6904-34.511-10.261-108.72-70.695-131.26 84.468 14.782 91.9 77.4 91.9 77.4zm-228.6-254.38-3.0394-9.8034s-50.149-8.9058-117.58-4.113c-67.429 4.7928-135.51 28.395-135.51 28.395s139.3-35.051 256.11-14.48" fill="#ff263f" stroke="#ff8290" stroke-width="2.5" stroke-linejoin="round"/></svg></g>
+ <g transform="translate(1227 208)" fill="none" stroke="#ef2945" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><svg x="-8" y="-3" width="40" height="30" viewBox="22 36 501 378" overflow="visible"><path d="m288.54 102.66s-39.812-2.649-107.61 18.564c-69.088 21.617-108.27 52.259-108.27 52.259s102.97-57.494 219.19-60.762zm148.49 62.512 5.1758-0.33761s-29.652-35.978-86.41-53.502c31.904 12.969 59.673 30.153 81.233 53.837zm8.4705 14.948c0.79583-1.3797 3.3646 4.3831 5.3149 6.804 0.0816 0.48342 0.21835 0.77842-0.91111 0.5457-0.094-0.49695-0.25738-0.64109-0.25738-0.64109s-2.7297-1.6244-3.5667-2.7765c-0.83787-1.1522-0.98634-3.1677-0.57821-3.9319zm69.654 171.26s6.2949-72.269-107.25-88.932c-14.391-2.1116-32.59-3.7366-50.999-3.7833-91.005 1.2032-94.323-104.96-25.746-110.32 28.42-2.3449 62.356 12.986 95.532 28.436-0.12414 4.1203 0.046 7.7816 2.754 11.165 2.7064 3.3823 13.102 7.0726 16.423 8.9786 3.3216 1.9067 13.963 8.6722 20.484 17.16 1.4143-2.6453 13.224-10.333 13.224-10.333s-2.8291 0.0614-9.4108-2.3983c-6.5828-2.4598-14.394-9.9025-14.578-10.333-0.18304-0.43086-0.3079-1.1072 1.2311-1.4149 1.1676-0.98343-1.4775-4.182-2.6463-5.35-1.168-1.1688-8.9803-14.453-9.1643-14.761-0.18323-0.30761-0.24564-0.61476-0.79957-0.98409-1.7228-0.55398-9.2882 0.79943-9.2882 0.79943s-11.636-5.7148-15.647-18.036c0.0584 2.158-1.9952 4.5144 0 9.4724-6.067-2.5665-11.278-6.9437-15.388-17.76-2.4465 6.1521 0 10.064 0 10.064s-14.286-3.992-16.572-17.167c-2.5087 5.9144 0 9.4716 0 9.4716s-23.291-12.152-61.99-12.329c-25.91-2.3765-31.303-47.955-28.904-55.627 0 0-37.371-19.696-110.93-28.397-73.564-8.7021-133.9-1.3114-133.9-1.3114s130.29-6.2527 234.67 36.004c3.5484 15.87 14.222 42.303 19.971 55.007-16.45 11.374-35.001 22.07-37.889 60.001-2.8875 37.931 29.723 71.296 70.165 72.325 38.401 2.0455 64.934 2.3361 97.092 19.009 30.696 16.973 55.864 68.691 58.356 115.2 2.6904-34.511-10.261-108.72-70.695-131.26 84.468 14.782 91.9 77.4 91.9 77.4zm-228.6-254.38-3.0394-9.8034s-50.149-8.9058-117.58-4.113c-67.429 4.7928-135.51 28.395-135.51 28.395s139.3-35.051 256.11-14.48" fill="#ff263f" stroke="#ff8290" stroke-width="2.5" stroke-linejoin="round"/>
+<!-- Single restrained specular pass; clipped to the existing operational panel. -->
+<g clip-path="url(#motionClip)" pointer-events="none" opacity=".72">
+ <path class="motion-sweep" d="M-360 145H-190L-20 1075H-190Z" fill="url(#specularSweep)"/>
+</g>
+
+</svg></g>
  <text x="1296" y="207" class="eyebrow">04 / WORKSTATION</text>
  <text x="1296" y="245" class="primary" font-size="27">KALI LINUX</text>
  <path d="M1209 282H1519" stroke="#fff" stroke-opacity=".10"/>
  <text x="1209" y="325" class="foot">ENVIRONMENT</text>
  <circle cx="1514" cy="320" r="4" fill="#ef2945"/>
- <circle cx="1514" cy="320" r="12" fill="url(#redAura)" opacity=".7"/>
+ <circle class="status-pulse" cx="1514" cy="320" r="12" fill="url(#redAura)" opacity=".7"/>
  </g>
 <path d="M56 378H1544" stroke="#9e7c85" stroke-opacity=".48"/>
 <path d="M56 378H355" stroke="url(#metalRed)" stroke-width="3"/>
@@ -122,7 +153,7 @@
 <g filter="url(#cardShadow)">
  <rect x="56" y="488" width="720" height="128" rx="15" fill="#050609" stroke="#6b5660" stroke-opacity=".64" stroke-width="1.4"/>
  <rect x="58" y="490" width="716" height="124" rx="13" fill="url(#profileSurface)" stroke="#aeb6c1" stroke-opacity=".14"/>
- <rect x="59" y="491" width="714" height="122" rx="12" fill="url(#profileSheen)"/>
+ <rect x="59" y="491" width="714" height="122" rx="12" fill="url(#profileSheen)" class="surface-sheen"/>
  <path d="M72 491H760" stroke="#fff" stroke-opacity=".21"/>
  <path d="M58 509V594" stroke="#ed2944" stroke-width="4"/>
  <path d="M59 510V593" stroke="#ed2944" stroke-opacity=".45"/>
