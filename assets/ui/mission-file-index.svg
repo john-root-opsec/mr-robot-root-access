@@ -1,11 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="126" viewBox="0 0 1200 126" role="img" aria-labelledby="t d">
-<title id="t">DOCUMENTATION SYSTEM — MISSION FILE INDEX</title><desc id="d">Cinematic obsidian and crimson MR. ROBOT documentation navigation header.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090507"/><stop offset=".55" stop-color="#18060b"/><stop offset="1" stop-color="#050507"/></linearGradient><linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6d0a1b"/><stop offset=".5" stop-color="#ff334d"/><stop offset="1" stop-color="#6d0a1b"/></linearGradient><linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#aaa3a7"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect x="2" y="2" width="1196" height="122" rx="13" fill="url(#bg)" stroke="#5a1724" stroke-width="1.4"/><rect x="9" y="9" width="1182" height="108" rx="9" fill="none" stroke="#a20e27" stroke-opacity=".45"/>
-<path d="M22 35V22Q22 15 30 15H1170Q1178 15 1178 22V35M22 91V104Q22 111 30 111H1170Q1178 111 1178 104V91" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
-<path d="M20 2h1160" stroke="#ff4258" stroke-width="2" opacity=".75" filter="url(#glow)"/><path d="M45 43H1155M45 83H1155" stroke="#d7b8bf" stroke-opacity=".15"/>
-<text x="600" y="57" fill="url(#silver)" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="800" letter-spacing="4">DOCUMENTATION SYSTEM</text>
-<text x="600" y="83" fill="#ff4058" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="900" letter-spacing="3" filter="url(#glow)">MISSION FILE INDEX</text>
-<path d="M80 63H300M900 63h220" stroke="#a80c25" stroke-opacity=".55"/><circle cx="68" cy="63" r="3" fill="#ff4058"/><circle cx="1132" cy="63" r="3" fill="#ff4058"/>
-<path d="M0 0L45 0 0 45M1200 0h-45l45 45" fill="none" stroke="#b5122a" stroke-opacity=".65" stroke-width="1.5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="190" viewBox="0 0 1600 190" role="img" aria-labelledby="t d">
+<title id="t">DOCUMENTATION SYSTEM — MISSION FILE INDEX</title>
+<desc id="d">Mission File Index framed with the same rounded double-metallic border, crimson top accent and obsidian surface as the MR. ROBOT Mission Control panel.</desc>
+<defs>
+ <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030303"/><stop offset=".52" stop-color="#100306"/><stop offset="1" stop-color="#020202"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#7d0a19" stop-opacity=".35"/><stop offset=".62" stop-color="#3b050d" stop-opacity=".15"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+ <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1263d"/><stop offset=".5" stop-color="#6c0917"/><stop offset="1" stop-color="#c51028"/></linearGradient>
+ <linearGradient id="metalRed" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff9aa3"/><stop offset=".18" stop-color="#ff4357"/><stop offset=".48" stop-color="#d10f29"/><stop offset=".72" stop-color="#9a071a"/><stop offset="1" stop-color="#51040d"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#aaa3a7"/></linearGradient>
+ <pattern id="scan" width="4" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#fff" stroke-opacity=".025"/></pattern>
+ <filter id="shadow" x="-8%" y="-20%" width="116%" height="145%"><feGaussianBlur in="SourceAlpha" stdDeviation="9" result="b"/><feOffset dy="5" result="o"/><feColorMatrix in="o" type="matrix" values="0 0 0 0 .02 0 0 0 0 .003 0 0 0 0 .008 0 0 0 .75 0" result="s"/><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="redGlow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g filter="url(#shadow)">
+ <rect x="16" y="16" width="1568" height="158" rx="25" fill="url(#background)" stroke="url(#frame)" stroke-opacity=".62" stroke-width="1.6"/>
+ <rect x="24" y="24" width="1552" height="142" rx="23" fill="none" stroke="#a9a0a5" stroke-opacity=".30" stroke-width="1.2"/>
+ <ellipse cx="800" cy="94" rx="650" ry="100" fill="url(#glow)"/>
+ <rect x="16" y="16" width="1568" height="158" rx="25" fill="url(#scan)"/>
+ <path d="M42 62V45Q42 34 55 34H1545Q1558 34 1558 45V62" fill="none" stroke="#c8102e" stroke-opacity=".58" stroke-width="2"/>
+ <path d="M44 37H500" stroke="url(#metalRed)" stroke-width="4"/>
+ <path d="M44 38H500" stroke="#ffb1b8" stroke-opacity=".45" stroke-width="1"/>
+ <path d="M56 130H1544" stroke="#9c7c85" stroke-opacity=".30"/>
+ <path d="M56 130H400" stroke="url(#metalRed)" stroke-width="2"/>
+ <text x="800" y="83" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="800" letter-spacing="4" fill="url(#silver)">DOCUMENTATION SYSTEM</text>
+ <text x="800" y="119" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="900" letter-spacing="3" fill="#f4edef" filter="url(#redGlow)">MISSION FILE INDEX</text>
+ <path d="M80 101H470M1130 101H1520" stroke="#a80c25" stroke-opacity=".55"/>
+ <circle cx="68" cy="101" r="3" fill="#ff4058"/><circle cx="1532" cy="101" r="3" fill="#ff4058"/>
+</g></svg>
