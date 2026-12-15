@@ -34,6 +34,14 @@
   <text x="800" y="109" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="3.2" fill="none" stroke="#ffd1d8" stroke-opacity=".58" stroke-width=".55">MISSION FILE INDEX</text>
   <text x="800" y="77" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="800" letter-spacing="5.4" fill="url(#silverText)">DOCUMENTATION SYSTEM</text>
   <path d="M600 84H1000" stroke="#ff284b" stroke-opacity=".58" stroke-width="1"/><path d="M600 85H1000" stroke="#ff9eac" stroke-opacity=".18" stroke-width=".6"/>
+  <!-- Animated center scan beam: slow left-to-right pass, clipped to the banner. -->
+  <g opacity="0.0">
+    <path d="M-190 8H-105L25 182H-60Z" fill="#ff526c" opacity=".16"/>
+    <path d="M-160 8H-145L-15 182H-30Z" fill="#ffd5dc" opacity=".30"/>
+    <path d="M-145 8H-135L-5 182H-15Z" fill="#ffffff" opacity=".14"/>
+    <animateTransform attributeName="transform" type="translate" from="-260 0" to="1900 0" dur="7.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.08;0.86;1" dur="7.5s" repeatCount="indefinite"/>
+  </g>
   <path d="M1080 8H1160L1280 182H1200Z" fill="url(#reflection)" opacity=".95"/><path d="M1088 8H1094L1214 182H1208Z" fill="#ffb2bf" opacity=".045"/>
 </g>
 <path d="M31 62V43Q31 27 48 27H102M1569 62V43Q1569 27 1552 27H1498" fill="none" stroke="#ff526b" stroke-width="1.5" stroke-opacity=".72"/>
