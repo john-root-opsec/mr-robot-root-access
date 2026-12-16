@@ -85,10 +85,12 @@
   <path d="M1088 190H1515" stroke="#ff536b" stroke-opacity=".45" stroke-width="1"/>
  </g>
  <!-- small dimensional data cube -->
+ <!-- Cube stays anchored to the terminal's upper-left corner, like the supplied reference. -->
  <g transform="translate(1034 47)" filter="url(#shadow)">
-  <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -4;0 0;0 3;0 0" dur="4.8s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -1.5;0 0;0 1.5;0 0" dur="4.8s" repeatCount="indefinite"/>
   <g transform="translate(25 31)">
-   <animateTransform attributeName="transform" type="scale" values="1 1;0.78 0.96;0.32 0.91;0.78 0.96;1 1" dur="5.6s" repeatCount="indefinite"/>
+   <!-- Perspective-like Y rotation: narrow side profile, then return to the front. -->
+   <animateTransform attributeName="transform" type="scale" values="1 1;0.82 1;0.58 1;0.82 1;1 1" dur="5.6s" repeatCount="indefinite"/>
    <g transform="translate(-25 -31)">
   
   
