@@ -8,6 +8,9 @@
 <filter id="shadow" x="-15%" y="-30%" width="130%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feOffset dy="3" result="o"/><feColorMatrix in="o" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .8 0" result="s"/><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <clipPath id="clip"><rect x="4" y="4" width="422" height="66" rx="9"/></clipPath>
+<linearGradient id="reflection" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d182b" stop-opacity="0"/><stop offset=".24" stop-color="#a83b4d" stop-opacity=".16"/><stop offset=".48" stop-color="#f0a0aa" stop-opacity=".34"/><stop offset=".56" stop-color="#ffd0d4" stop-opacity=".22"/><stop offset=".76" stop-color="#b74358" stop-opacity=".17"/><stop offset="1" stop-color="#6d182b" stop-opacity="0"/></linearGradient>
+<linearGradient id="reflectionCore" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffb3bd" stop-opacity="0"/><stop offset=".5" stop-color="#ffd5da" stop-opacity=".22"/><stop offset="1" stop-color="#ff9eac" stop-opacity="0"/></linearGradient>
+<filter id="reflectionBlur" x="-40%" y="-30%" width="180%" height="160%"><feGaussianBlur stdDeviation="3.2"/></filter>
 </defs>
 <g filter="url(#shadow)">
 <rect x="3" y="3" width="424" height="68" rx="10" fill="#030305" stroke="#792235" stroke-width="1.2"/>
@@ -26,6 +29,16 @@
 <path d="M398 24l9 9-9 9" fill="none" stroke="#c4b9be" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M399 25l7 8-7 8" fill="none" stroke="#ff465d" stroke-opacity=".42" stroke-width=".8"/>
 <path d="M145 62H414" stroke="#a52a3c" stroke-opacity=".3"/><path d="M145 64H414" stroke="#fff" stroke-opacity=".05"/>
-<g clip-path="url(#clip)" opacity=".14"><path d="M130 3h35l48 70h-35z" fill="#ff5365"><animateTransform attributeName="transform" type="translate" values="-250 0;360 0;-250 0" dur="14s" repeatCount="indefinite"/></path></g>
+<g clip-path="url(#clip)">
+ <g opacity=".8">
+  <path d="M142 -8H190L251 84H203Z" fill="#d95d70" opacity=".16" filter="url(#reflectionBlur)"/>
+  <path d="M148 -8H185L246 84H209Z" fill="url(#reflection)" opacity=".78"/>
+  <path d="M160 -8H171L232 84H221Z" fill="url(#reflectionCore)" opacity=".72"/>
+  <path d="M166 -8H169L230 84H227Z" fill="#ffd4d8" opacity=".11" filter="url(#reflectionBlur)"/>
+ </g>
+ <g opacity=".45"><animateTransform attributeName="transform" type="translate" values="0 0;12 0;0 0" dur="18s" repeatCount="indefinite">
+  <path d="M142 -8H190L251 84H203Z" fill="#d95d70" opacity=".1"/>
+ </animateTransform></g>
+</g>
 <circle cx="416" cy="9" r="1.1" fill="#ff5365" opacity=".75"><animate attributeName="opacity" values=".3;.85;.3" dur="4s" repeatCount="indefinite"/></circle>
 </g></svg>
