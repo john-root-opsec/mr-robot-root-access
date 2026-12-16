@@ -15,6 +15,7 @@
  <pattern id="scan" width="3" height="6" patternUnits="userSpaceOnUse"><path d="M0 .5H3" stroke="#fff" stroke-opacity=".035" stroke-width=".7"/></pattern>
  <filter id="shadow" x="-30%" y="-35%" width="170%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/><feOffset in="blur" dx="5" dy="8" result="off"/><feColorMatrix in="off" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0" result="shade"/><feMerge><feMergeNode in="shade"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="redNeon" x="-70%" y="-100%" width="240%" height="300%"><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="outer"/><feColorMatrix in="outer" type="matrix" values="1 0 0 0 0.9 0 0.08 0 0 0 0 0 0 0 0 0 0 0 1 0" result="redGlow"/><feGaussianBlur in="SourceGraphic" stdDeviation="1.5" result="inner"/><feMerge><feMergeNode in="redGlow"/><feMergeNode in="inner"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <filter id="beamGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
  <clipPath id="inside"><rect x="12" y="10" width="1576" height="410" rx="19"/></clipPath>
 </defs>
@@ -122,8 +123,8 @@
  </g>
 </g>
 <!-- Completion statement and preserved TryHackMe action -->
-<text x="800" y="361" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="900" letter-spacing=".4" fill="#3b0610" stroke="#21030a" stroke-width="4" paint-order="stroke" filter="url(#shadow)">CTF COMPLETED // ROOT-LEVEL ACCESS OBTAINED IN THE LAB</text>
-<text x="800" y="357" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="900" letter-spacing=".4" fill="url(#ruby)" stroke="#ff8b9b" stroke-opacity=".82" stroke-width=".85" paint-order="stroke" filter="url(#glow)">CTF COMPLETED // ROOT-LEVEL ACCESS OBTAINED IN THE LAB</text>
+<text x="800" y="362" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="900" letter-spacing=".4" fill="#57000f" stroke="#260008" stroke-width="4" paint-order="stroke" filter="url(#shadow)">CTF COMPLETED // ROOT-LEVEL ACCESS OBTAINED IN THE LAB</text>
+<text x="800" y="357" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="900" letter-spacing=".4" fill="#ff003c" stroke="#ffd5dc" stroke-width=".8" paint-order="stroke" filter="url(#redNeon)">CTF COMPLETED // ROOT-LEVEL ACCESS OBTAINED IN THE LAB</text>
 <g transform="translate(484 366)" filter="url(#shadow)">
  <rect width="632" height="42" rx="4" fill="#26050d" stroke="#ed294b" stroke-width="1.6"/>
  <rect x="4" y="4" width="224" height="34" rx="3" fill="#44464b" stroke="#85868b" stroke-opacity=".35"/>
