@@ -40,7 +40,7 @@
   <text x="800" y="113" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="3.2" fill="url(#rubyFace)" stroke="url(#rubyEdge)" stroke-width="1.25" paint-order="stroke" filter="url(#titleGlow)">MISSION FILE INDEX</text>
   <text x="800" y="109" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="3.2" fill="none" stroke="#ffd1d8" stroke-opacity=".58" stroke-width=".55">MISSION FILE INDEX</text>
   <text x="800" y="77" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="800" letter-spacing="5.4" fill="url(#silverText)">DOCUMENTATION SYSTEM</text>
-  <path d="M600 84H1000" stroke="#ff284b" stroke-opacity=".58" stroke-width="1"/><path d="M600 85H1000" stroke="#ff9eac" stroke-opacity=".18" stroke-width=".6"/>
+  <!-- Divider between the two title lines removed as requested. -->
   <!-- Single broad diagonal glass reflection, matching the OBJECTIVES banner. -->
   <g opacity="0">
     <path d="M-210 8H-125L5 182H-80Z" fill="url(#reflectionSweep)"/>
