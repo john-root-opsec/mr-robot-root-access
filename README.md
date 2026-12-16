@@ -27,7 +27,7 @@
   </tr>
   <tr>
     <td width="50%" align="center"><a href="#methodology"><img src="./assets/ui/navigation/05-methodology.svg?v=9e75c0186cc4" alt="05 Methodology" width="100%"></a></td>
-    <td width="50%" align="center"><a href="#walkthrough"><img src="./assets/ui/navigation/06-walkthrough.svg?v=53f58dd104f10d4b" alt="06 Walkthrough" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#walkthrough"><img src="./assets/ui/navigation/06-walkthrough.svg?v=569c529eab433273" alt="06 Walkthrough" width="100%"></a></td>
   </tr>
   <tr>
     <td width="50%" align="center"><a href="#evidence"><img src="./assets/ui/navigation/07-evidence.svg?v=7d85e36a836cc2f8" alt="07 Practical Evidence" width="100%"></a></td>
