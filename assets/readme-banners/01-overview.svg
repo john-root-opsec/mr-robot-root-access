@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-labelledby="title desc">
-<title id="title">01 / OVERVIEW</title><desc id="desc">Cinematic Mr. Robot overview banner with metallic crimson typography, a dimensional Linux terminal and animated radar reconnaissance, terminal telemetry and subtle dimensional elements.</desc>
+<title id="title">01 / OVERVIEW</title><desc id="desc">Cinematic Mr. Robot overview banner with metallic crimson typography, a dimensional Linux terminal and static reconnaissance indicators.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020203"/><stop offset=".5" stop-color="#130509"/><stop offset="1" stop-color="#030304"/></linearGradient>
  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#c9c9cc"/><stop offset=".5" stop-color="#f1e7e8"/><stop offset=".78" stop-color="#77777d"/><stop offset="1" stop-color="#29292d"/></linearGradient>
@@ -34,47 +34,19 @@
 <g transform="translate(826 14) scale(1 .92)" filter="url(#shadow)">
  <path d="M12 7L270 0L286 10V139L273 150H0V18Z" fill="#050609" stroke="#6e101d" stroke-width="2"/><path d="M0 18L12 7L270 0L286 10V137L273 148H0Z" fill="#101116" stroke="#e52b43" stroke-width="2"/>
  <path d="M8 22L17 14L265 7L278 15V130L268 140H8Z" fill="url(#glass)" stroke="#7d1424" stroke-width="1.4"/><path d="M8 22L17 14L265 7L278 15" fill="none" stroke="#ff9aa4" stroke-opacity=".72" stroke-width="1.1"/><path d="M8 39H278" stroke="#8b1728"/><path d="M17 15H260L274 22V34H17Z" fill="#fff" opacity=".025"/>
- <circle cx="22" cy="29" r="3.2" fill="#ff3449"><animate attributeName="opacity" values="1;.4;1" dur="2s" repeatCount="indefinite"/></circle><circle cx="34" cy="29" r="3.2" fill="#a81629"/><circle cx="46" cy="29" r="3.2" fill="#55565b"/>
+ <circle cx="22" cy="29" r="3.2" fill="#ff3449"/><circle cx="34" cy="29" r="3.2" fill="#a81629"/><circle cx="46" cy="29" r="3.2" fill="#55565b"/>
  <text x="21" y="61" fill="#ff4659" font-family="monospace" font-size="13" font-weight="bold">root@mr-robot:~# nmap</text><text x="21" y="82" fill="#e6dfe1" font-family="monospace" font-size="11">RECON / SERVICE DISCOVERY</text><text x="21" y="101" fill="#c6bec1" font-family="monospace" font-size="11">SSH     HTTP     LAB SCOPE</text><text x="21" y="120" fill="#8f8c91" font-family="monospace" font-size="10">AUTHORIZED ENVIRONMENT</text>
- <rect x="21" y="128" width="7" height="7" fill="#f02b42"><animate attributeName="opacity" values="1;.35;1" dur="1.4s" repeatCount="indefinite"/></rect><path d="M287 21L296 16V135L286 141" fill="#27070e" stroke="#a7192b" stroke-width="1.2"/>
+ <rect x="21" y="128" width="7" height="7" fill="#f02b42"></rect><path d="M287 21L296 16V135L286 141" fill="#27070e" stroke="#a7192b" stroke-width="1.2"/>
 </g>
 <!-- Floating reconnaissance reticle with independent rotation and pulsing lock point -->
 <g transform="translate(1138 87)" fill="none" stroke="#e62940" stroke-width="1.35" opacity=".88">
- <circle r="25" stroke-opacity=".42"><animate attributeName="r" values="23;27;23" dur="3.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".35;.8;.35" dur="3.8s" repeatCount="indefinite"/></circle><circle r="15" stroke-opacity=".68"/><circle r="5" stroke="#ff8290" stroke-opacity=".8"/>
+ <circle r="25" stroke-opacity=".42"/><circle r="15" stroke-opacity=".68"/><circle r="5" stroke="#ff8290" stroke-opacity=".8"/>
  <path d="M-34 0H34M0 -34V34" stroke-opacity=".32"/>
- <g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="18s" repeatCount="indefinite"/><path d="M0 -31L5 -20L0 -15L-5 -20Z" fill="#e52b43" stroke="#ff9ba5" stroke-width=".8"/><path d="M0 -31V-12" stroke="#ff9ba5" stroke-width="1.5"/></g>
+ <g><path d="M0 -31L5 -20L0 -15L-5 -20Z" fill="#e52b43" stroke="#ff9ba5" stroke-width=".8"/><path d="M0 -31V-12" stroke="#ff9ba5" stroke-width="1.5"/></g>
  <circle r="2.5" fill="#fff" filter="url(#glow)"></circle>
 </g>
 <!-- Static banner: all animated reflections and motion effects removed. -->
 <!-- Removed footer label that collided with the lower perimeter stroke. --><path d="M35 152H1165" stroke="#f02134" stroke-opacity=".2" stroke-width="1"></path>
-<!-- Floating ruby cube: restrained 3D levitation, consistent with the later section banners -->
-<g transform="translate(805 22)" filter="url(#shadow)">
- <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -5;0 0;0 4;0 0" keyTimes="0;.25;.5;.75;1" dur="4.6s" repeatCount="indefinite" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1"/>
- <g transform="translate(18 22)">
-  <animateTransform attributeName="transform" type="scale" values="1 1;0.78 1;1 1" dur="6.2s" repeatCount="indefinite" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
-  <g transform="translate(-18 -22)">
-   <path d="M0 9L18 0L36 9L18 18Z" fill="#b51b31" stroke="#ff7c8c" stroke-width="1.2"/>
-   <path d="M18 18L36 9V35L18 44Z" fill="#4b0a15" stroke="#bd263c" stroke-width="1.2"/>
-   <path d="M0 9V35L18 44V18Z" fill="#18080d" stroke="#922034" stroke-width="1.2"/>
-   <path d="M5 13L17 19" stroke="#ffb2bb" stroke-opacity=".78" stroke-width="1.2"/>
-   <path d="M21 4L32 10" stroke="#fff" stroke-opacity=".38" stroke-width=".9"/>
-  </g>
- </g>
-</g>
-/<rect x="5" y="5" width="1190" height="166" rx="12" fill="none" stroke="#ff5365" stroke-opacity="\.12"\/>/
+<rect x="5" y="5" width="1190" height="166" rx="12" fill="none" stroke="#ff5365" stroke-opacity=".12"/>
 
-
-<!-- Animated horizontal data telemetry: restrained, clipped to the existing banner frame. -->
-<g clip-path="url(#bannerClip)" pointer-events="none">
- <path d="M204 111H700" fill="none" stroke="#ff8291" stroke-width="1.1" stroke-opacity=".72" stroke-dasharray="26 470">
-  <animate attributeName="stroke-dashoffset" values="496;0" dur="6.8s" repeatCount="indefinite"/>
- </path>
- <circle r="1.7" fill="#ff6b80" opacity=".8">
-  <animateMotion path="M250 30H760" dur="9.5s" repeatCount="indefinite"/>
-  <animate attributeName="opacity" values=".15;.8;.15" dur="3.1s" repeatCount="indefinite"/>
- </circle>
- <circle r="1.2" fill="#e72b45" opacity=".65">
-  <animateMotion path="M740 145H310" dur="12s" repeatCount="indefinite"/>
- </circle>
-</g>
 </svg>
