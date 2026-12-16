@@ -76,7 +76,7 @@
   <path d="M1088 190H1515" stroke="#ff536b" stroke-opacity=".45" stroke-width="1"/>
  </g>
  <!-- Floating dimensional crimson cube, matching the TOOLS banner -->
- <g transform="translate(1018 25)" filter="url(#shadow)">
+ <g transform="translate(1042 25)" filter="url(#shadow)">
   <animateTransform attributeName="transform" type="translate" additive="sum"
    values="0 0;0 -8;0 0;0 6;0 0" keyTimes="0;.25;.5;.75;1"
    dur="3.8s" repeatCount="indefinite" calcMode="spline"
