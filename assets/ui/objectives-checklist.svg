@@ -50,10 +50,10 @@
  </g>
 </defs>
 <rect width="1200" height="500" fill="#020204"/>
-<rect x="5" y="5" width="1190" height="490" rx="24" fill="url(#bgGlow)" stroke="#270710" stroke-width="4"/>
-<rect x="12" y="12" width="1176" height="476" rx="20" fill="none" stroke="url(#frame)" stroke-width="2.2"/>
-<rect x="20" y="20" width="1160" height="460" rx="15" fill="none" stroke="#e52b49" stroke-opacity=".5" stroke-width="1"/>
-<rect x="28" y="28" width="1144" height="444" rx="11" fill="none" stroke="#ff8c9c" stroke-opacity=".16" stroke-width=".8"/>
+<path d="M30 5H1170L1195 30V470L1170 495H30L5 470V30Z" fill="url(#bgGlow)" stroke="#270710" stroke-width="4"/>
+<path d="M37 12H1163L1188 37V463L1163 488H37L12 463V37Z" fill="none" stroke="url(#frame)" stroke-width="2.2"/>
+<path d="M43 20H1157L1180 43V457L1157 480H43L20 457V43Z" fill="none" stroke="#e52b49" stroke-opacity=".5" stroke-width="1"/>
+<path d="M49 28H1151L1172 49V451L1151 472H49L28 451V49Z" fill="none" stroke="#ff8c9c" stroke-opacity=".16" stroke-width=".8"/>
 <g clip-path="url(#inside)">
  <ellipse cx="600" cy="245" rx="650" ry="280" fill="#a10b2b" opacity=".12"/>
  <path d="M-150 0H-80L270 500H200Z" fill="url(#sweep)" opacity=".85"><animateTransform attributeName="transform" type="translate" values="-250 0;1450 0" dur="12s" repeatCount="indefinite"/></path>
@@ -146,5 +146,5 @@
  <path d="M42 451H1158" stroke="#a51d36" stroke-opacity=".5"/>
  <path d="M42 459V470Q42 478 51 478H1149Q1158 478 1158 470V459" fill="none" stroke="#d52b47" stroke-opacity=".5"/>
 </g>
-<rect x="16" y="16" width="1168" height="468" rx="17" fill="none" stroke="#ff9aa8" stroke-opacity=".12"/>
+<path d="M39 16H1161L1184 39V461L1161 484H39L16 461V39Z" fill="none" stroke="#ff9aa8" stroke-opacity=".12"/>
 </svg>
