@@ -123,7 +123,7 @@ For the expanded technical walkthrough, see **[`docs/methodology.md`](./docs/met
 <div align="center">
 
   <a href="https://tryhackme.com/room/mrrobot">
-    <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/ctf-completion.svg?v=a3d2020081b2" alt="Initial access obtained. Privilege escalation: root. Three CTF keys recovered. Room completed. CTF completed: root-level access obtained in the lab. Open lab: TryHackMe Mr Robot." width="100%">
+    <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/ctf-completion.svg?v=0462af049db7" alt="Initial access obtained. Privilege escalation: root. Three CTF keys recovered. Room completed. CTF completed: root-level access obtained in the lab. Open lab: TryHackMe Mr Robot." width="100%">
   </a>
 
 </div>
