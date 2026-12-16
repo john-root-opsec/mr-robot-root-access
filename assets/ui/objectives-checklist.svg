@@ -48,7 +48,7 @@
   <circle cx="32" cy="35" r="20.1" fill="none" stroke="#ff3158" stroke-width=".8" opacity=".55"><animate attributeName="opacity" values=".35;.85;.35" dur="4.8s" repeatCount="indefinite"/></circle>
   <path d="M16 26A18 18 0 0 1 27 18" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".75" stroke-linecap="round"/>
  </g>
-  <clipPath id="inside"><rect x="18" y="18" width="1164" height="464" rx="30"/></clipPath>
+  <clipPath id="inside"><rect x="2" y="2" width="1196" height="496" rx="32"/></clipPath>
 </defs>
 <rect x="1" y="1" width="1198" height="498" rx="34" fill="#020204"/>
 <rect x="5" y="5" width="1190" height="490" rx="30" fill="url(#bgGlow)" stroke="#270710" stroke-width="4"/>
