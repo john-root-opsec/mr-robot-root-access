@@ -71,7 +71,7 @@
       <rect x="26" y="4" width="11" height="9" rx="2"/>
       <path d="M14 8h6a6 6 0 0 1 6 6v13M20 14v7a6 6 0 0 0 6 6m-4-4 4 4 4-4"/>
     </g>
-    <g stroke="#ff4058" stroke-width="2.1" filter="url(#glow)">
+    <g stroke="#ff4058" stroke-width="2.1" filter="url(#iconGlow)">
       <rect x="3" y="4" width="11" height="9" rx="2"/>
       <rect x="26" y="27" width="11" height="9" rx="2"/>
       <rect x="26" y="4" width="11" height="9" rx="2"/>
