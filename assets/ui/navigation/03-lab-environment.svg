@@ -3,22 +3,22 @@
 <title id="title">03 LAB ENVIRONMENT</title>
 <desc id="desc">Crimson cinematic MR. ROBOT navigation strip with restrained diagonal glass reflection.</desc>
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#21090e"/><stop offset=".38" stop-color="#19070c"/><stop offset=".76" stop-color="#110509"/><stop offset="1" stop-color="#0a0407"/></linearGradient>
-<linearGradient id="redLine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6e0a1b" stop-opacity=".2"/><stop offset=".5" stop-color="#f02b45" stop-opacity=".92"/><stop offset="1" stop-color="#7d0a19" stop-opacity=".22"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16070c"/><stop offset=".38" stop-color="#10050a"/><stop offset=".76" stop-color="#090407"/><stop offset="1" stop-color="#050306"/></linearGradient>
+<linearGradient id="redLine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#3d0813" stop-opacity=".2"/><stop offset=".5" stop-color="#a91d35" stop-opacity=".92"/><stop offset="1" stop-color="#520b1a" stop-opacity=".22"/></linearGradient>
 <linearGradient id="glassSweep" x1="0" y1="0" x2="1" y2="0">
-  <stop offset="0" stop-color="#7b1022" stop-opacity="0"/>
-  <stop offset=".20" stop-color="#9d1b30" stop-opacity=".10"/>
-  <stop offset=".38" stop-color="#c64a5e" stop-opacity=".24"/>
-  <stop offset=".49" stop-color="#f4dce0" stop-opacity=".42"/>
-  <stop offset=".56" stop-color="#e7aeb7" stop-opacity=".30"/>
-  <stop offset=".72" stop-color="#a51d34" stop-opacity=".16"/>
-  <stop offset="1" stop-color="#650817" stop-opacity="0"/>
+  <stop offset="0" stop-color="#4b0a18" stop-opacity="0"/>
+  <stop offset=".20" stop-color="#681126" stop-opacity=".10"/>
+  <stop offset=".38" stop-color="#8d263b" stop-opacity=".12"/>
+  <stop offset=".49" stop-color="#d9c1c6" stop-opacity=".27"/>
+  <stop offset=".56" stop-color="#c18b96" stop-opacity=".20"/>
+  <stop offset=".72" stop-color="#681126" stop-opacity=".16"/>
+  <stop offset="1" stop-color="#3a0712" stop-opacity="0"/>
  </linearGradient>
 
-<linearGradient id="badgeSide" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff8491"/><stop offset=".12" stop-color="#a91b32"/><stop offset=".72" stop-color="#5b0717"/><stop offset="1" stop-color="#21040b"/></linearGradient>
-<linearGradient id="badgeFace" x1="0" y1="0" x2=".18" y2="1"><stop stop-color="#ff536b"/><stop offset=".16" stop-color="#e51d3d"/><stop offset=".52" stop-color="#a90c29"/><stop offset=".86" stop-color="#650817"/><stop offset="1" stop-color="#30040d"/></linearGradient>
-<linearGradient id="badgeGlint" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0f2" stop-opacity=".85"/><stop offset=".28" stop-color="#ffb6c0" stop-opacity=".18"/><stop offset="1" stop-color="#ffb6c0" stop-opacity="0"/></linearGradient>
-<linearGradient id="iconMetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3b101a"/><stop offset=".45" stop-color="#0a080d"/><stop offset="1" stop-color="#260711"/></linearGradient>
+<linearGradient id="badgeSide" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b84a5d"/><stop offset=".12" stop-color="#741329"/><stop offset=".72" stop-color="#3b0712"/><stop offset="1" stop-color="#16050a"/></linearGradient>
+<linearGradient id="badgeFace" x1="0" y1="0" x2=".18" y2="1"><stop stop-color="#c51d3a"/><stop offset=".16" stop-color="#9f102b"/><stop offset=".52" stop-color="#710b21"/><stop offset=".86" stop-color="#3a0712"/><stop offset="1" stop-color="#22040b"/></linearGradient>
+<linearGradient id="badgeGlint" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f0dfe2" stop-opacity=".85"/><stop offset=".28" stop-color="#c88b96" stop-opacity=".18"/><stop offset="1" stop-color="#c88b96" stop-opacity="0"/></linearGradient>
+<linearGradient id="iconMetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#260a12"/><stop offset=".45" stop-color="#0a080d"/><stop offset="1" stop-color="#19060d"/></linearGradient>
 <filter id="badgeShadow" x="-30%" y="-25%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="2.1" result="blur"/><feOffset dy="2.2" result="off"/><feComponentTransfer in="off" result="shadow"><feFuncA type="linear" slope=".72"/></feComponentTransfer><feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <linearGradient id="type" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#e8dfe1"/><stop offset="1" stop-color="#a99da1"/></linearGradient>
 <filter id="softShadow" x="-20%" y="-40%" width="140%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="2.4" result="b"/><feOffset dy="2" result="o"/><feComponentTransfer><feFuncA type="linear" slope=".7"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -30,46 +30,51 @@
  <rect x="1.5" y="2.5" width="427" height="73" rx="4.5" fill="#020104" opacity=".78"/>
  <rect width="430" height="76" fill="url(#bg)"/>
  <rect width="430" height="76" fill="#6d1727" opacity=".075"/>
- <rect x="1.2" y="1.2" width="427.6" height="73.6" rx="4.2" fill="none" stroke="#9d1830" stroke-opacity=".82" stroke-width="1.25"/>
- <rect x="3.1" y="3.1" width="423.8" height="69.8" rx="3.4" fill="none" stroke="#f26a7c" stroke-opacity=".17" stroke-width=".65"/>
- <path d="M7 4.5H423" stroke="#ffd0d5" stroke-opacity=".28" stroke-width=".65"/>
+ <rect x="1.2" y="1.2" width="427.6" height="73.6" rx="4.2" fill="none" stroke="#6d1225" stroke-opacity=".82" stroke-width="1.25"/>
+ <rect x="3.1" y="3.1" width="423.8" height="69.8" rx="3.4" fill="none" stroke="#b64b60" stroke-opacity=".17" stroke-width=".65"/>
+ <path d="M7 4.5H423" stroke="#d8aeb5" stroke-opacity=".28" stroke-width=".65"/>
  <path d="M7 70.5H423" stroke="#030205" stroke-opacity=".82" stroke-width="1.2"/>
- <rect x="3.2" y="3.2" width="423.6" height="69.6" rx="3.2" fill="none" stroke="#f04a60" stroke-opacity=".20" stroke-width=".55"/>
+ <rect x="3.2" y="3.2" width="423.6" height="69.6" rx="3.2" fill="none" stroke="#a92740" stroke-opacity=".20" stroke-width=".55"/>
  <path d="M7 5H423" stroke="#d56b7b" stroke-opacity=".17" stroke-width=".65"/>
  <path d="M7 71H423" stroke="#050205" stroke-opacity=".56" stroke-width="1.3"/>
- <path d="M8 72.2H422" stroke="#a8172d" stroke-opacity=".38" stroke-width=".55"/>
- <path d="M0 0H430V76H0Z" fill="#7d0a19" opacity=".08"/>
+ <path d="M8 72.2H422" stroke="#650d21" stroke-opacity=".38" stroke-width=".55"/>
+ <path d="M0 0H430V76H0Z" fill="#520b1a" opacity=".08"/>
  <path d="M0 3H430M0 7H430M0 68H430M0 72H430" stroke="url(#redLine)" stroke-width=".8"/>
  <path d="M0 12H430M0 64H430" stroke="#a92b40" stroke-opacity=".19" stroke-width=".6"/>
- <path d="M218 -18H264L350 94H304Z" fill="url(#glassSweep)" opacity=".82">
-  <animateTransform attributeName="transform" type="translate" values="-330 0;330 0" dur="19s" repeatCount="indefinite"/>
+ <path d="M218 -18H264L350 94H304Z" fill="url(#glassSweep)" opacity=".66">
+  <animateTransform attributeName="transform" type="translate" values="-330 0;330 0" dur="23s" repeatCount="indefinite"/>
  </path>
  <path d="M0 37H430" stroke="#761c2b" stroke-opacity=".26" stroke-width=".7"/>
- <path d="M10 13H420" stroke="#ff536b" stroke-opacity=".075" stroke-width=".55"/>
+ <path d="M10 13H420" stroke="#c51d3a" stroke-opacity=".075" stroke-width=".55"/>
  <path d="M10 63H420" stroke="#020104" stroke-opacity=".72" stroke-width="1.1"/>
  <path d="M0 38H430" stroke="#f6b1ba" stroke-opacity=".045" stroke-width=".5"/>
  <path d="M8 16V60" stroke="#b7354b" stroke-opacity=".56" stroke-width="1.1"/>
+ <rect x="4.6" y="4.6" width="420.8" height="66.8" rx="3.6" fill="none" stroke="#d45a70" stroke-opacity=".16" stroke-width=".55"/>
+ <path d="M9 6.5H421" stroke="#f1c5cc" stroke-opacity=".10" stroke-width=".55"/>
+ <path d="M9 69.5H421" stroke="#020104" stroke-opacity=".72" stroke-width="1.25"/>
+ <path d="M5 12L5 64" stroke="#a91b35" stroke-opacity=".22" stroke-width=".7"/>
+ <path d="M425 12L425 64" stroke="#d94b62" stroke-opacity=".14" stroke-width=".65"/>
  <g filter="url(#softShadow)">
   <g filter="url(#badgeShadow)">
  <rect x="7" y="7" width="59" height="62" rx="7.5" fill="#090408" stroke="#4b0a18" stroke-width="1.2"/>
- <rect x="8.2" y="6.2" width="56.5" height="61" rx="7" fill="url(#badgeSide)" stroke="#f04a60" stroke-width="1"/>
+ <rect x="8.2" y="6.2" width="56.5" height="61" rx="7" fill="url(#badgeSide)" stroke="#a92740" stroke-width="1"/>
  <rect x="10.5" y="8.4" width="51.8" height="56.2" rx="5.5" fill="url(#badgeFace)" stroke="#ff8492" stroke-opacity=".76" stroke-width=".8"/>
  <rect x="12.5" y="10.2" width="47.8" height="52.8" rx="4.2" fill="none" stroke="#4b0614" stroke-width="1.15"/>
- <path d="M14 12H58" stroke="#fff0f2" stroke-opacity=".78" stroke-width=".8"/>
+ <path d="M14 12H58" stroke="#f0dfe2" stroke-opacity=".78" stroke-width=".8"/>
  <path d="M12.8 13Q12.8 10.8 15 10.8H58Q60.5 10.8 60.5 13V25H12.8Z" fill="url(#badgeGlint)" opacity=".62"/>
- <path d="M12 58H60" stroke="#ff7a8b" stroke-opacity=".22" stroke-width=".65"/>
+ <path d="M12 58H60" stroke="#c35b6c" stroke-opacity=".22" stroke-width=".65"/>
  <text x="36.5" y="44.5" text-anchor="middle" fill="#fff5f6" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="800" letter-spacing="1.1" style="paint-order:stroke;stroke:#4b0714;stroke-width:1.1px">03</text>
  <text x="36.5" y="44" text-anchor="middle" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="800" letter-spacing="1.1">03</text>
  </g>
-  <g transform="translate(58 0)"><rect x="16" y="16" width="44" height="44" rx="10" fill="url(#iconMetal)" stroke="#d12b46" stroke-width="1.35"/>
-<rect x="19" y="19" width="38" height="38" rx="8" fill="url(#iconMetal)" stroke="#8d2639" stroke-width=".85"/>
-<g transform="translate(22 22)" fill="none" stroke="#ff4058" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" filter="url(#iconGlow)"><path d="M13 4h14M16 4v10L7 31a3 3 0 0 0 2.7 4h20.6a3 3 0 0 0 2.7-4L24 14V4M12 27h16M15 21h10"/></g>
-<g transform="translate(22 22)" fill="none" stroke="#ffadb8" stroke-width=".55" stroke-linecap="round" stroke-linejoin="round" opacity=".65"><path d="M13 4h14M16 4v10L7 31a3 3 0 0 0 2.7 4h20.6a3 3 0 0 0 2.7-4L24 14V4M12 27h16M15 21h10"/></g></g>
+  <g transform="translate(58 0)"><rect x="16" y="16" width="44" height="44" rx="10" fill="url(#iconMetal)" stroke="#8e1a30" stroke-width="1.35"/>
+<rect x="19" y="19" width="38" height="38" rx="8" fill="url(#iconMetal)" stroke="#581124" stroke-width=".85"/>
+<g transform="translate(22 22)" fill="none" stroke="#d52b46" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" filter="url(#iconGlow)"><path d="M13 4h14M16 4v10L7 31a3 3 0 0 0 2.7 4h20.6a3 3 0 0 0 2.7-4L24 14V4M12 27h16M15 21h10"/></g>
+<g transform="translate(22 22)" fill="none" stroke="#e3a0aa" stroke-width=".55" stroke-linecap="round" stroke-linejoin="round" opacity=".65"><path d="M13 4h14M16 4v10L7 31a3 3 0 0 0 2.7 4h20.6a3 3 0 0 0 2.7-4L24 14V4M12 27h16M15 21h10"/></g></g>
  </g>
  
  <text x="130" y="51" fill="url(#type)" font-family="Arial,Helvetica,sans-serif" font-size="17.2" font-weight="900" letter-spacing="1.25" filter="url(#softShadow)">LAB ENVIRONMENT</text>
  <path d="M399 29l7 8-7 8" fill="none" stroke="#d8aab2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M400 30l6 7-6 7" fill="none" stroke="#ff4058" stroke-opacity=".42" stroke-width=".7"/>
+ <path d="M400 30l6 7-6 7" fill="none" stroke="#d52b46" stroke-opacity=".42" stroke-width=".7"/>
  <path d="M16 75H414" stroke="#9b2a3c" stroke-opacity=".19" stroke-width=".6"/>
 </g>
 </svg>
