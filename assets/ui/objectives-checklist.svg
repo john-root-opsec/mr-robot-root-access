@@ -50,7 +50,7 @@
  </g>
   <clipPath id="inside"><rect x="18" y="18" width="1164" height="464" rx="30"/></clipPath>
 </defs>
-<rect width="1200" height="500" fill="#020204"/>
+<rect x="1" y="1" width="1198" height="498" rx="34" fill="#020204"/>
 <rect x="5" y="5" width="1190" height="490" rx="30" fill="url(#bgGlow)" stroke="#270710" stroke-width="4"/>
 <rect x="12" y="12" width="1176" height="476" rx="26" fill="none" stroke="url(#frame)" stroke-width="2.2"/>
 <rect x="20" y="20" width="1160" height="460" rx="22" fill="none" stroke="#e52b49" stroke-opacity=".72" stroke-width="1.15" filter="url(#glow)"/>
