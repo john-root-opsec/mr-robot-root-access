@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-labelledby="title desc">
 <title id="title">03 / LAB ENVIRONMENT</title><desc id="desc">Cinematic Mr. Robot inspired cybersecurity banner in black and crimson with dimensional metallic typography and static technical artwork.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020203"/><stop offset=".52" stop-color="#120509"/><stop offset="1" stop-color="#030304"/></linearGradient>
- <linearGradient id="redmetal" x1="0" y1="0" x2=".15" y2="1"><stop stop-color="#ff9aa1"/><stop offset=".16" stop-color="#ff354b"/><stop offset=".48" stop-color="#c10e26"/><stop offset=".72" stop-color="#680714"/><stop offset="1" stop-color="#210308"/></linearGradient>
- <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".25" stop-color="#c7c8cb"/><stop offset=".55" stop-color="#f1e8e9"/><stop offset=".82" stop-color="#77777d"/><stop offset="1" stop-color="#27282d"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#030303"/><stop offset=".42" stop-color="#100306"/><stop offset="1" stop-color="#020202"/></linearGradient>
+ <linearGradient id="redmetal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9aa3"/><stop offset=".18" stop-color="#ff4357"/><stop offset=".48" stop-color="#d10f29"/><stop offset=".72" stop-color="#9a071a"/><stop offset="1" stop-color="#51040d"/></linearGradient>
+ <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".42" stop-color="#d8d5d6"/><stop offset=".75" stop-color="#a7a3a5"/><stop offset="1" stop-color="#656164"/></linearGradient>
  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#34343a"/><stop offset=".2" stop-color="#111216"/><stop offset=".75" stop-color="#050608"/><stop offset="1" stop-color="#1b0b10"/></linearGradient>
- <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5364"/><stop offset=".5" stop-color="#80101d"/><stop offset="1" stop-color="#24050a"/></linearGradient>
- <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7180"/><stop offset=".24" stop-color="#a5142a"/><stop offset=".58" stop-color="#4c0915"/><stop offset="1" stop-color="#e52b43"/></linearGradient>
- <radialGradient id="atmosphere"><stop stop-color="#8f1026" stop-opacity=".38"/><stop offset=".58" stop-color="#450914" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1263d"/><stop offset=".4" stop-color="#6c0917"/><stop offset="1" stop-color="#c51028"/></linearGradient>
+ <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1263d"/><stop offset=".4" stop-color="#6c0917"/><stop offset="1" stop-color="#c51028"/></linearGradient>
+ <radialGradient id="atmosphere"><stop offset="0" stop-color="#7d0a19" stop-opacity=".42"/><stop offset=".48" stop-color="#3b050d" stop-opacity=".18"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient>
  <clipPath id="bannerClip"><rect x="2" y="2" width="1196" height="172" rx="13"/></clipPath>
  <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#fff" stroke-opacity=".055"/></pattern>
  <pattern id="microgrid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#9d1728" stroke-opacity=".15" stroke-width=".65"/></pattern>
