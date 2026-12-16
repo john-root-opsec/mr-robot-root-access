@@ -44,7 +44,7 @@
  
  <!-- preserve exact original title and subtitle -->
  <text x="246" y="112" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.4" fill="#160308" stroke="#080205" stroke-width="8" paint-order="stroke" filter="url(#shadow)">ROOT ACCESS // RESULTS</text>
- <text x="242" y="105" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.4" fill="url(#redmetal)" stroke="#fff" stroke-opacity=".28" stroke-width="1" paint-order="stroke">ROOT ACCESS // RESULTS</text>
+ <text x="242" y="105" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.4" fill="url(#ruby)" stroke="#fff" stroke-opacity=".28" stroke-width="1" paint-order="stroke">ROOT ACCESS // RESULTS</text>
  <path d="M244 126H920" stroke="#350810" stroke-width="4" opacity=".8"/>
  <path d="M244 124H920" stroke="#e72b45" stroke-width="2.4" filter="url(#glow)"/>
  <path d="M244 128H920" stroke="#ff9aa6" stroke-opacity=".28" stroke-width=".7"/>
