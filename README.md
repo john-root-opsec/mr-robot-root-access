@@ -57,7 +57,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/ui/objectives-checklist.svg?v=09e316a9e3133b8e8ec6e6ca442343f3fa73eb64" alt="Mission objectives — all eight objectives completed" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/ui/objectives-checklist.svg?v=28a736f9d6289d845c0d54cd4eda85de9b776f09" alt="Mission objectives — all eight objectives completed" width="100%">
 </div>
 
 ---
