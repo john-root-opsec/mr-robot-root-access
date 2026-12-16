@@ -49,7 +49,7 @@
 <path d="M42 56V34Q42 21 55 21H1545Q1558 21 1558 34V56" fill="none" stroke="#b5122a" stroke-opacity=".72" stroke-width="2"/>
 <path d="M42 134V156Q42 169 55 169H1545Q1558 169 1558 156V134" fill="none" stroke="#b5122a" stroke-opacity=".72" stroke-width="2"/>
 <g clip-path="url(#insideFrame)">
-  <rect x="16" y="8" width="1568" height="174" fill="url(#ambient)"/>
+  <rect x="16" y="8" width="1568" height="174" fill="url(#centerGlow)"/>
   <rect x="16" y="8" width="1568" height="174" fill="url(#scanlines)"/>
   <path d="M40 58V43Q40 34 51 34H1549Q1560 34 1560 43V58" fill="none" stroke="#ff3d5b" stroke-opacity=".58" stroke-width="1.8"/>
   <path d="M52 137H1548M52 145H1548" stroke="#a9253d" stroke-opacity=".42" stroke-width="1"/>
