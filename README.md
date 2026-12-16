@@ -53,7 +53,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="objectives"></a>
 <div align="center">
-  <img src="./assets/readme-banners/02-objectives.svg?v=a9773101d12e258efcc362b54a79ddd951d73821" alt="02 / Objectives" width="100%">
+  <img src="./assets/readme-banners/02-objectives.svg?v=260fcdc89aa3284450e56cc5c18a775badeefb9d" alt="02 / Objectives" width="100%">
 </div>
 
 <div align="center">
