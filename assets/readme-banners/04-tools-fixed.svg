@@ -73,7 +73,7 @@
   <path d="M1151 51H1498" stroke="#6a202b" stroke-width="1"/>
   <g clip-path="url(#screen)">
    <path d="M1080 70H1530V194H1080Z" fill="#07090d"/>
-   <path d="M1080 82H1530M1080 112H1530M1080 142H1530M1080 172H1530" stroke="#7b1827" stroke-opacity=".22" stroke-width=".7"/>
+   <path d="M1080 82H1530M1080 112H1530M1080 142H1530M1080 172H1530" stroke="#7b1827" stroke-opacity=".22" stroke-width=".7"/><rect x="1082" y="72" width="446" height="2" fill="#ff536b" opacity=".12"><animate attributeName="y" values="72;188;72" dur="8.5s" repeatCount="indefinite"/></rect>
    <text x="1100" y="91" fill="#ff6475" font-family="monospace" font-size="16" font-weight="bold">root@mr-robot:~# nmap</text>
    <text x="1100" y="116" fill="#d7cdd0" font-family="monospace" font-size="14">Nmap service discovery</text>
    <text x="1100" y="139" fill="#9e9298" font-family="monospace" font-size="13">PORT       STATE     SERVICE</text>
@@ -114,4 +114,18 @@
 <path d="M20 63V40Q20 17 44 17H110M1580 63V40Q1580 17 1556 17H1490" fill="none" stroke="#ff8b99" stroke-opacity=".42" stroke-width="1.2"/>
 <path d="M20 172V195Q20 218 44 218H110M1580 172V195Q1580 218 1556 218H1490" fill="none" stroke="#8b1428" stroke-opacity=".75" stroke-width="1.2"/>
 
+
+<!-- Animated horizontal data telemetry: restrained, clipped to the existing banner frame. -->
+<g clip-path="url(#inside)" pointer-events="none">
+ <path d="M244 164H920" fill="none" stroke="#ff8291" stroke-width="1.1" stroke-opacity=".72" stroke-dasharray="26 650">
+  <animate attributeName="stroke-dashoffset" values="676;0" dur="6.8s" repeatCount="indefinite"/>
+ </path>
+ <circle r="1.7" fill="#ff6b80" opacity=".8">
+  <animateMotion path="M250 30H760" dur="9.5s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".15;.8;.15" dur="3.1s" repeatCount="indefinite"/>
+ </circle>
+ <circle r="1.2" fill="#e72b45" opacity=".65">
+  <animateMotion path="M740 145H310" dur="12s" repeatCount="indefinite"/>
+ </circle>
+</g>
 </svg>
