@@ -7,7 +7,7 @@
  <linearGradient id="redmetal" x1="0" y1="0" x2=".18" y2="1"><stop stop-color="#ffc0c5"/><stop offset=".12" stop-color="#ff5268"/><stop offset=".3" stop-color="#e51d39"/><stop offset=".58" stop-color="#a20b22"/><stop offset=".82" stop-color="#5b0715"/><stop offset="1" stop-color="#1c0308"/></linearGradient>
  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#45434a"/><stop offset=".14" stop-color="#1b1b21"/><stop offset=".52" stop-color="#08090d"/><stop offset=".86" stop-color="#111015"/><stop offset="1" stop-color="#310812"/></linearGradient>
  <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7180"/><stop offset=".24" stop-color="#a5142a"/><stop offset=".58" stop-color="#4c0915"/><stop offset="1" stop-color="#e52b43"/></linearGradient>
- <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a050d" stop-opacity="0"/><stop offset=".12" stop-color="#74101f" stop-opacity=".22"/><stop offset=".30" stop-color="#a91d31" stop-opacity=".34"/><stop offset=".43" stop-color="#d18b96" stop-opacity=".32"/><stop offset=".50" stop-color="#f4e8e9" stop-opacity=".48"/><stop offset=".57" stop-color="#c66a78" stop-opacity=".35"/><stop offset=".73" stop-color="#7b1022" stop-opacity=".25"/><stop offset="1" stop-color="#30040b" stop-opacity="0"/></linearGradient>
+ <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#30040b" stop-opacity="0"/><stop offset=".13" stop-color="#6b0b1a" stop-opacity=".16"/><stop offset=".31" stop-color="#9e172b" stop-opacity=".25"/><stop offset=".43" stop-color="#c98590" stop-opacity=".24"/><stop offset=".50" stop-color="#f1e5e7" stop-opacity=".36"/><stop offset=".58" stop-color="#b34b5b" stop-opacity=".25"/><stop offset=".76" stop-color="#650b19" stop-opacity=".17"/><stop offset="1" stop-color="#260309" stop-opacity="0"/></linearGradient>
  <radialGradient id="atmosphere"><stop stop-color="#8f1026" stop-opacity=".32"/><stop offset=".58" stop-color="#450914" stop-opacity=".16"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
  <radialGradient id="nodeCore"><stop stop-color="#ffb6bd"/><stop offset=".28" stop-color="#f13a51"/><stop offset=".7" stop-color="#8c0c20"/><stop offset="1" stop-color="#21050b"/></radialGradient>
  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9b1424" stroke-opacity=".12" stroke-width=".7"/></pattern>
@@ -91,10 +91,10 @@
 <path d="M1040 25H1168M1070 32H1168" stroke="#68121c" stroke-width="1"/>
 
 
-<!-- Hero-matched diagonal smoked-glass reflection: broad ruby shadow, soft pale specular core -->
+<!-- Single wide smoked-glass diagonal reflection with a soft pale specular core -->
 <g clip-path="url(#bannerClip)" pointer-events="none">
- <path d="M-250 0H-115L85 176H-50Z" fill="url(#reflection)" opacity=".9">
-  <animateTransform attributeName="transform" type="translate" values="-360 0;1560 0" dur="16s" repeatCount="indefinite"/>
+ <path d="M-330 0H-105L155 176H-70Z" fill="url(#reflection)" opacity=".92">
+  <animateTransform attributeName="transform" type="translate" values="-430 0;1600 0" dur="19s" repeatCount="indefinite"/>
  </path>
 </g>
 <rect x="5" y="5" width="1190" height="166" rx="12" fill="none" stroke="#ff5365" stroke-opacity=".12"/>
