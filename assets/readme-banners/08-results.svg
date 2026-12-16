@@ -1,46 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-labelledby="title desc">
-<title id="title">08 / ROOT ACCESS // RESULTS</title><desc id="desc">Cinematic Mr. Robot inspired cybersecurity banner in black and crimson with dimensional metallic typography and animated technical artwork.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="235" viewBox="0 0 1600 235" role="img" aria-labelledby="t d">
+<title id="t">08 / ROOT ACCESS // RESULTS</title><desc id="d">Premium crimson and obsidian results banner with sculpted metallic badge, dimensional typography, animated smoked-glass reflection, floating ruby cube and dimensional completion shield.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020203"/><stop offset=".52" stop-color="#120509"/><stop offset="1" stop-color="#030304"/></linearGradient>
- <linearGradient id="redmetal" x1="0" y1="0" x2=".15" y2="1"><stop stop-color="#ff9aa1"/><stop offset=".16" stop-color="#ff354b"/><stop offset=".48" stop-color="#c10e26"/><stop offset=".72" stop-color="#680714"/><stop offset="1" stop-color="#210308"/></linearGradient>
- <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".25" stop-color="#c7c8cb"/><stop offset=".55" stop-color="#f1e8e9"/><stop offset=".82" stop-color="#77777d"/><stop offset="1" stop-color="#27282d"/></linearGradient>
- <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#34343a"/><stop offset=".2" stop-color="#111216"/><stop offset=".75" stop-color="#050608"/><stop offset="1" stop-color="#1b0b10"/></linearGradient>
- <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5364"/><stop offset=".5" stop-color="#80101d"/><stop offset="1" stop-color="#24050a"/></linearGradient>
- <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#fff" stroke-opacity=".055"/></pattern>
- <pattern id="microgrid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#9d1728" stroke-opacity=".15" stroke-width=".65"/></pattern>
- <filter id="shadow" x="-30%" y="-40%" width="170%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dx="5" dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".9"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="glow" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <radialGradient id="vignette"><stop offset="0" stop-color="#4a0b18" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".8"/></radialGradient>
+<linearGradient id="b" x2="1" y2="1"><stop stop-color="#020203"/><stop offset=".48" stop-color="#16050a"/><stop offset="1" stop-color="#030304"/></linearGradient>
+<linearGradient id="red" x2="0" y2="1"><stop stop-color="#ffb0b8"/><stop offset=".13" stop-color="#ff5268"/><stop offset=".42" stop-color="#e51c3c"/><stop offset=".72" stop-color="#85091d"/><stop offset="1" stop-color="#26040b"/></linearGradient>
+<linearGradient id="edge" x2="1" y2="1"><stop stop-color="#ff9ba7"/><stop offset=".38" stop-color="#b91b32"/><stop offset="1" stop-color="#31050c"/></linearGradient>
+<linearGradient id="steel" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#d8d5d8"/><stop offset=".52" stop-color="#f4e9eb"/><stop offset=".78" stop-color="#99949a"/><stop offset="1" stop-color="#4b4248"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#34343b"/><stop offset=".18" stop-color="#111217"/><stop offset=".72" stop-color="#050609"/><stop offset="1" stop-color="#260910"/></linearGradient>
+<linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff314b" stop-opacity="0"/><stop offset=".34" stop-color="#ff5368" stop-opacity=".12"/><stop offset=".5" stop-color="#ffe5e7" stop-opacity=".48"/><stop offset=".62" stop-color="#f12a45" stop-opacity=".16"/><stop offset="1" stop-color="#ff314b" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b21b34" stroke-opacity=".10" stroke-width=".7"/><circle cx="1" cy="1" r=".7" fill="#ff687a" opacity=".18"/></pattern>
+<pattern id="scan" width="3" height="6" patternUnits="userSpaceOnUse"><path d="M0 .5H3" stroke="#fff" stroke-opacity=".035" stroke-width=".7"/></pattern>
+<filter id="shadow" x="-30%" y="-35%" width="170%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/><feOffset in="blur" dx="5" dy="8" result="off"/><feColorMatrix in="off" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0" result="shade"/><feMerge><feMergeNode in="shade"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="inside"><rect x="12" y="10" width="1576" height="215" rx="19"/></clipPath>
 </defs>
-<rect width="1200" height="176" rx="12" fill="#000"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#bg)"/>
-<rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#microgrid)"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#scan)"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#vignette)"/>
-<path d="M20 30V20Q20 10 32 10H1168Q1180 10 1180 22V154Q1180 166 1168 166H32Q20 166 20 154V144" fill="none" stroke="#d21b31" stroke-width="1.7"/>
-<path d="M34 32H1166M34 145H1166" stroke="#6f101d" stroke-width="1"/>
-<path d="M0 0H54L0 54Z" fill="#df1830"/><path d="M11 15H38M11 22H31" stroke="#080808" stroke-width="2"/>
-<path d="M42 67L67 47H94L111 30H690" fill="none" stroke="#c91b30" stroke-width="1.3"/>
-<circle cx="111" cy="30" r="3" fill="#ff4054" filter="url(#glow)"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>
+<rect x="4" y="4" width="1592" height="227" rx="23" fill="#010102" stroke="#24070e" stroke-width="3"/>
+<rect x="10" y="8" width="1580" height="219" rx="21" fill="url(#b)" stroke="url(#edge)" stroke-width="2.5" filter="url(#shadow)"/>
+<rect x="19" y="17" width="1562" height="201" rx="17" fill="none" stroke="#9e172d" stroke-opacity=".72" stroke-width="1.5"/>
+<rect x="27" y="25" width="1546" height="185" rx="13" fill="none" stroke="#ed334d" stroke-opacity=".34"/>
+<g clip-path="url(#inside)">
+<ellipse cx="790" cy="112" rx="730" ry="150" fill="#761020" opacity=".18"/>
+<rect x="12" y="10" width="1576" height="215" fill="url(#grid)"/><rect x="12" y="10" width="1576" height="215" fill="url(#scan)"/>
+<path d="M42 58V42Q42 30 56 30H1544Q1558 30 1558 44V62M42 177V193Q42 205 56 205H1544Q1558 205 1558 191V175" fill="none" stroke="#ff536b" stroke-opacity=".56" stroke-width="1.6"/>
+<path d="M50 73L81 49H126L145 35H870M1245 35H1515" fill="none" stroke="#a81a31" stroke-opacity=".7" stroke-width="1.3"/>
+<path d="M54 190H91M1508 190H1546" stroke="#ff536b" stroke-opacity=".42"/>
+<circle cx="836" cy="35" r="2.5" fill="#ff4058" filter="url(#glow)"><animate attributeName="opacity" values=".3;1;.3" dur="2.7s" repeatCount="indefinite"/></circle>
 <g filter="url(#shadow)">
- <path d="M96 37L112 23H157L173 37V132L157 147H112L96 132Z" fill="#21060b" stroke="#fa3045" stroke-width="2.2"/>
- <path d="M102 39L116 29H153L167 39V129L153 141H116L102 129Z" fill="url(#redmetal)" stroke="#ff9299" stroke-width="1"/>
- <path d="M107 43L119 34H150L162 43V125L150 136H119L107 125Z" fill="none" stroke="#5c0813" stroke-width="1.5"/>
- <path d="M110 45L120 38H149" fill="none" stroke="#ffc0c4" stroke-opacity=".6" stroke-width="1.2"/>
- <text x="134" y="105" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="900" fill="#fff" stroke="#5c0710" stroke-width="1.2">08</text>
+<path d="M96 37L112 23H157L173 37V198L157 212H112L96 198Z" fill="#21060b" stroke="#fa3045" stroke-width="2.2"/>
+<path d="M102 39L116 29H153L167 39V194L153 206H116L102 194Z" fill="url(#red)" stroke="#ff9299"/>
+<path d="M107 43L119 34H150L162 43V190L150 201H119L107 190Z" fill="none" stroke="#5c0813" stroke-width="1.5"/>
+<path d="M110 45L120 38H149M111 191L120 198H149L158 191" fill="none" stroke="#ffc0c4" stroke-opacity=".6"/>
+<text x="134" y="137" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="900" fill="#fff" stroke="#5c0710" stroke-width="1.2">08</text>
 </g>
-<path d="M192 36L208 25H706" stroke="#9f1526" stroke-width="1.2"/>
-<text x="204" y="101" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="900" letter-spacing="1.5" fill="#160307" stroke="#190307" stroke-width="8" filter="url(#shadow)">ROOT ACCESS // RESULTS</text>
-<text x="200" y="94" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="900" letter-spacing="1.5" fill="url(#steel)" stroke="#fff" stroke-opacity=".22" stroke-width=".7">ROOT ACCESS // RESULTS</text>
-<path d="M204 111H700" stroke="#e51c34" stroke-width="2" filter="url(#glow)"/>
-<text x="204" y="132" font-family="monospace" font-size="12" letter-spacing="1.6" fill="#c18b91">FSOCIETY  //  CTF COMPLETION  //  08</text>
-<g transform="translate(870 8)" filter="url(#shadow)">
- <path d="M130 0L255 27V111L130 157L5 111V27Z" fill="#10080b" stroke="#9b1627" stroke-width="3"/>
- <path d="M130 12L240 35V104L130 144L20 104V35Z" fill="#080a0c" stroke="#d41d33" stroke-width="2"/>
- <path d="M130 25L225 44V97L130 130L35 97V44Z" fill="url(#glass)" stroke="#4f111a"/>
- <circle cx="130" cy="77" r="36" fill="#090d0b" stroke="#147a3b" stroke-width="3"><animate attributeName="stroke-opacity" values=".4;1;.4" dur="2.2s" repeatCount="indefinite"/></circle>
- <path d="M110 77L125 92L153 60" fill="none" stroke="#20d66a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M75 22L130 9L185 22" fill="none" stroke="#ff6471" stroke-width="2"/>
- <g fill="#d8d8dc"><circle cx="48" cy="112" r="3"/><circle cx="212" cy="112" r="3"/></g>
- </g>
-<path d="M1040 25H1170M1070 32H1170" stroke="#68121c" stroke-width="1"/>
-
-<rect x="6" y="6" width="1188" height="164" rx="9" fill="none" stroke="#ff2638" stroke-opacity=".12"/>
+<path d="M192 36L208 25H930" stroke="#9f1526" stroke-width="1.2"/>
+<text x="204" y="112" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.4" fill="#160307" stroke="#190307" stroke-width="9" filter="url(#shadow)">ROOT ACCESS // RESULTS</text>
+<text x="200" y="105" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.4" fill="url(#steel)" stroke="#fff" stroke-opacity=".22" stroke-width=".7">ROOT ACCESS // RESULTS</text>
+<path d="M204 126H925" stroke="#e51c34" stroke-width="2" filter="url(#glow)"/>
+<text x="204" y="153" font-family="monospace" font-size="13" letter-spacing="1.7" fill="#c7a2a8">FSOCIETY  //  CTF COMPLETION  //  08</text>
+<!-- dimensional completion shield -->
+<g transform="translate(1115 23)" filter="url(#shadow)">
+<path d="M145 0L292 32V143L145 190L0 143V32Z" fill="#080609" stroke="#9b1627" stroke-width="3"/>
+<path d="M145 11L279 41V137L145 178L13 137V41Z" fill="#10080d" stroke="#e52a42" stroke-width="2.2"/>
+<path d="M145 24L264 49V129L145 165L28 129V49Z" fill="url(#glass)" stroke="#54101b" stroke-width="1.5"/>
+<path d="M34 51L145 29L256 51M46 132L145 163L244 132" fill="none" stroke="#ff8795" stroke-opacity=".65" stroke-width="2"/>
+<circle cx="145" cy="94" r="45" fill="#07100b" stroke="#15733b" stroke-width="3.5"><animate attributeName="stroke-opacity" values=".45;1;.45" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="145" cy="94" r="37" fill="none" stroke="#20b95a" stroke-opacity=".28" stroke-width="1.2"/>
+<path d="M122 94L139 111L171 75" fill="none" stroke="#24e078" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+<circle cx="54" cy="145" r="3.5" fill="#e8dce0"/><circle cx="236" cy="145" r="3.5" fill="#e8dce0"/>
+</g>
+<!-- floating ruby cube -->
+<g transform="translate(1082 48)" filter="url(#shadow)">
+<animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -8;0 0;0 6;0 0" keyTimes="0;.25;.5;.75;1" dur="3.8s" repeatCount="indefinite"/>
+<path d="M0 12L26 0L51 13L25 26Z" fill="#b51b31" stroke="#ff7c8c" stroke-width="1.4"/>
+<path d="M25 26L51 13V48L25 62Z" fill="#4b0a15" stroke="#bd263c" stroke-width="1.3"/>
+<path d="M0 12V47L25 62V26Z" fill="#18080d" stroke="#922034" stroke-width="1.3"/>
+<path d="M7 17L24 27M29 5L45 13" fill="none" stroke="#ffb2bb" stroke-opacity=".8" stroke-width="1.5"/>
+</g>
+<path d="M1552 81H1568M1552 88H1568M1552 95H1562" stroke="#9e2637"/>
+<circle cx="1562" cy="108" r="3" fill="#ff4058" filter="url(#glow)"><animate attributeName="opacity" values=".3;1;.3" dur="2.8s" repeatCount="indefinite"/></circle>
+<!-- animated smoked-glass reflection -->
+<g pointer-events="none"><path d="M-280 0H-160L106 235H-14Z" fill="url(#sweep)" opacity="0"><animateTransform attributeName="transform" type="translate" values="-347 0;2013 0" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.62;.62;0" keyTimes="0;.18;.78;1" dur="8s" repeatCount="indefinite"/></path></g>
+</g>
+<path d="M20 63V40Q20 17 44 17H110M1580 63V40Q1580 17 1556 17H1490" fill="none" stroke="#ff8b99" stroke-opacity=".42" stroke-width="1.2"/>
+<path d="M20 172V195Q20 218 44 218H110M1580 172V195Q1580 218 1556 218H1490" fill="none" stroke="#8b1428" stroke-opacity=".75" stroke-width="1.2"/>
 </svg>
