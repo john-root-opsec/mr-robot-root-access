@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="438" viewBox="0 0 1200 438" role="img" aria-labelledby="title desc">
+<title id="title">Lab Environment — Technical Profile</title>
+<desc id="desc">Six-row technical profile table for the authorized Mr. Robot TryHackMe lab, styled in obsidian black and deep crimson with dimensional metallic panels.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#100409"/><stop offset=".48" stop-color="#08070b"/><stop offset="1" stop-color="#030407"/></linearGradient>
+ <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff697e"/><stop offset=".18" stop-color="#9e1730"/><stop offset=".52" stop-color="#350812"/><stop offset=".82" stop-color="#b31b37"/><stop offset="1" stop-color="#ff8290"/></linearGradient>
+ <linearGradient id="cell" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#211017"/><stop offset=".28" stop-color="#100b11"/><stop offset=".72" stop-color="#09090e"/><stop offset="1" stop-color="#190910"/></linearGradient>
+ <linearGradient id="labelCell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#35101b"/><stop offset=".42" stop-color="#1a0b12"/><stop offset="1" stop-color="#09080d"/></linearGradient>
+ <linearGradient id="head" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8d1a31"/><stop offset=".22" stop-color="#3b0d19"/><stop offset=".7" stop-color="#170910"/><stop offset="1" stop-color="#08070b"/></linearGradient>
+ <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff4f5"/><stop offset=".42" stop-color="#e8dce0"/><stop offset="1" stop-color="#9b8991"/></linearGradient>
+ <linearGradient id="rubyLine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5c0a1b"/><stop offset=".48" stop-color="#f02d4d"/><stop offset="1" stop-color="#5c0a1b"/></linearGradient>
+ <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8b1028" stop-opacity="0"/><stop offset=".42" stop-color="#b91b39" stop-opacity=".12"/><stop offset=".52" stop-color="#ffe7eb" stop-opacity=".28"/><stop offset=".62" stop-color="#a31632" stop-opacity=".13"/><stop offset="1" stop-color="#8b1028" stop-opacity="0"/></linearGradient>
+ <radialGradient id="ambient"><stop stop-color="#8f1029" stop-opacity=".28"/><stop offset="1" stop-color="#050407" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-15%" y="-25%" width="130%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/><feOffset dy="4" result="o"/><feComponentTransfer in="o"><feFuncA type="linear" slope=".7"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="glow" x="-60%" y="-100%" width="220%" height="300%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <clipPath id="clip"><rect x="3" y="3" width="1194" height="432" rx="18"/></clipPath>
+</defs>
+<rect width="1200" height="438" rx="20" fill="#020204"/>
+<rect x="3" y="3" width="1194" height="432" rx="18" fill="url(#bg)" stroke="#310914" stroke-width="3"/>
+<rect x="9" y="9" width="1182" height="420" rx="15" fill="none" stroke="url(#frame)" stroke-width="1.8"/>
+<rect x="16" y="16" width="1168" height="406" rx="11" fill="none" stroke="#7b1429" stroke-opacity=".75" stroke-width="1"/>
+<g clip-path="url(#clip)">
+ <ellipse cx="570" cy="220" rx="650" ry="270" fill="url(#ambient)"/>
+ <path d="M28 70H1172M28 421H1172" stroke="#e32a48" stroke-opacity=".35" stroke-width="1"/>
+ <path d="M34 28H1166" stroke="#ff9aa8" stroke-opacity=".22"/>
+ <path d="M-130 0H-65L245 438H180Z" fill="url(#reflection)" opacity=".7"><animateTransform attributeName="transform" type="translate" values="-280 0;1500 0" dur="14s" repeatCount="indefinite"/></path>
+ <!-- Header plate -->
+ <rect x="26" y="25" width="1148" height="54" rx="8" fill="#050509" stroke="#510d20" stroke-width="2" filter="url(#shadow)"/>
+ <rect x="28" y="25" width="1144" height="50" rx="7" fill="url(#head)" stroke="url(#frame)" stroke-width="1.2"/>
+ <path d="M38 29H1162" stroke="#ffb3be" stroke-opacity=".32" stroke-width="1"/>
+ <path d="M38 69H1162" stroke="#e52a48" stroke-opacity=".48" stroke-width="1"/>
+ <path d="M44 35H240" stroke="#ff526b" stroke-opacity=".52" stroke-width="1.3" filter="url(#glow)"/>
+ <text x="50" y="59" fill="url(#steel)" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="800" letter-spacing="2.2">ITEM</text>
+ <text x="376" y="59" fill="url(#steel)" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="800" letter-spacing="2.2">DETAILS</text>
+ <!-- Table body -->
+ <g font-family="Arial,Helvetica,sans-serif">
+  <g transform="translate(26 87)">
+   <rect width="1148" height="51" rx="5" fill="#050509" stroke="#4c0d1d" stroke-width="2"/>
+   <rect x="1" y="1" width="1146" height="48" rx="4" fill="url(#cell)" stroke="#a01a34" stroke-opacity=".8"/>
+   <rect x="2" y="2" width="324" height="46" rx="3" fill="url(#labelCell)"/>
+   <path d="M326 2V48" stroke="#9b1b35" stroke-opacity=".7"/>
+   <path d="M10 3H1138" stroke="#ff9eaa" stroke-opacity=".16"/>
+   <text x="24" y="33" fill="#f4e9ec" font-size="19" font-weight="700">Platform</text><text x="350" y="33" fill="#e9dfe3" font-size="19">TryHackMe</text>
+  </g>
+  <g transform="translate(26 140)">
+   <rect width="1148" height="51" rx="5" fill="#050509" stroke="#4c0d1d" stroke-width="2"/>
+   <rect x="1" y="1" width="1146" height="48" rx="4" fill="url(#cell)" stroke="#a01a34" stroke-opacity=".8"/>
+   <rect x="2" y="2" width="324" height="46" rx="3" fill="url(#labelCell)"/>
+   <path d="M326 2V48" stroke="#9b1b35" stroke-opacity=".7"/><path d="M10 3H1138" stroke="#ff9eaa" stroke-opacity=".16"/>
+   <text x="24" y="33" fill="#f4e9ec" font-size="19" font-weight="700">Room</text><text x="350" y="33" fill="#e9dfe3" font-size="19">Mr. Robot CTF</text>
+  </g>
+  <g transform="translate(26 193)">
+   <rect width="1148" height="51" rx="5" fill="#050509" stroke="#4c0d1d" stroke-width="2"/>
+   <rect x="1" y="1" width="1146" height="48" rx="4" fill="url(#cell)" stroke="#a01a34" stroke-opacity=".8"/>
+   <rect x="2" y="2" width="324" height="46" rx="3" fill="url(#labelCell)"/>
+   <path d="M326 2V48" stroke="#9b1b35" stroke-opacity=".7"/><path d="M10 3H1138" stroke="#ff9eaa" stroke-opacity=".16"/>
+   <text x="24" y="33" fill="#f4e9ec" font-size="19" font-weight="700">Attacker environment</text><text x="350" y="33" fill="#e9dfe3" font-size="19">Kali Linux</text>
+  </g>
+  <g transform="translate(26 246)">
+   <rect width="1148" height="51" rx="5" fill="#050509" stroke="#4c0d1d" stroke-width="2"/>
+   <rect x="1" y="1" width="1146" height="48" rx="4" fill="url(#cell)" stroke="#a01a34" stroke-opacity=".8"/>
+   <rect x="2" y="2" width="324" height="46" rx="3" fill="url(#labelCell)"/>
+   <path d="M326 2V48" stroke="#9b1b35" stroke-opacity=".7"/><path d="M10 3H1138" stroke="#ff9eaa" stroke-opacity=".16"/>
+   <text x="24" y="33" fill="#f4e9ec" font-size="19" font-weight="700">Target environment</text><text x="350" y="33" fill="#e9dfe3" font-size="19">TryHackMe lab machine</text>
+  </g>
+  <g transform="translate(26 299)">
+   <rect width="1148" height="51" rx="5" fill="#050509" stroke="#4c0d1d" stroke-width="2"/>
+   <rect x="1" y="1" width="1146" height="48" rx="4" fill="url(#cell)" stroke="#a01a34" stroke-opacity=".8"/>
+   <rect x="2" y="2" width="324" height="46" rx="3" fill="url(#labelCell)"/>
+   <path d="M326 2V48" stroke="#9b1b35" stroke-opacity=".7"/><path d="M10 3H1138" stroke="#ff9eaa" stroke-opacity=".16"/>
+   <text x="24" y="33" fill="#f4e9ec" font-size="19" font-weight="700">Assessment type</text><text x="350" y="33" fill="#e9dfe3" font-size="19">Network and web enumeration, Linux post-exploitation</text>
+  </g>
+  <g transform="translate(26 352)">
+   <rect width="1148" height="51" rx="5" fill="#050509" stroke="#4c0d1d" stroke-width="2"/>
+   <rect x="1" y="1" width="1146" height="48" rx="4" fill="url(#cell)" stroke="#a01a34" stroke-opacity=".8"/>
+   <rect x="2" y="2" width="324" height="46" rx="3" fill="url(#labelCell)"/>
+   <path d="M326 2V48" stroke="#9b1b35" stroke-opacity=".7"/><path d="M10 3H1138" stroke="#ff9eaa" stroke-opacity=".16"/>
+   <text x="24" y="33" fill="#f4e9ec" font-size="19" font-weight="700">Scope</text><text x="350" y="33" fill="#e9dfe3" font-size="19">Authorized, intentionally vulnerable CTF environment</text>
+  </g>
+ </g>
+ <path d="M26 414H1174" stroke="url(#rubyLine)" stroke-width="1.2" opacity=".8"/>
+</g>
+<rect x="21" y="21" width="1158" height="396" rx="9" fill="none" stroke="#ff8c9d" stroke-opacity=".12" stroke-width=".8"/>
+</svg>
