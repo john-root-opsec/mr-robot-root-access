@@ -121,19 +121,19 @@
         <use href="#leftMaskArtwork" xlink:href="#leftMaskArtwork" filter="url(#maskSignalCyan)" opacity=".68"/>
         <g clip-path="url(#leftTearA)">
           <use href="#leftMaskArtwork" xlink:href="#leftMaskArtwork">
-            <animateTransform attributeName="transform" type="translate" values="0 0;18 0;-13 0;0 0" keyTimes="0;.25;.7;1" dur=".22s" begin="0s+5.12s" repeatCount="indefinite"/>
+            <animateTransform attributeName="transform" type="translate" values="0 0;18 0;-13 0;0 0" keyTimes="0;.25;.7;1" dur=".22s" begin="5.12s" repeatCount="indefinite"/>
           </use>
           <rect x="70" y="151" width="225" height="2" fill="#ff315b" opacity=".95"/>
         </g>
         <g clip-path="url(#leftTearB)">
           <use href="#leftMaskArtwork" xlink:href="#leftMaskArtwork">
-            <animateTransform attributeName="transform" type="translate" values="0 0;-22 0;16 0;0 0" keyTimes="0;.3;.72;1" dur=".19s" begin="0s+5.16s" repeatCount="indefinite"/>
+            <animateTransform attributeName="transform" type="translate" values="0 0;-22 0;16 0;0 0" keyTimes="0;.3;.72;1" dur=".19s" begin="5.16s" repeatCount="indefinite"/>
           </use>
           <rect x="70" y="221" width="225" height="2" fill="#20eaff" opacity=".95"/>
         </g>
         <g clip-path="url(#leftTearC)">
           <use href="#leftMaskArtwork" xlink:href="#leftMaskArtwork">
-            <animateTransform attributeName="transform" type="translate" values="0 0;13 0;-19 0;0 0" keyTimes="0;.2;.68;1" dur=".2s" begin="0s+5.19s" repeatCount="indefinite"/>
+            <animateTransform attributeName="transform" type="translate" values="0 0;13 0;-19 0;0 0" keyTimes="0;.2;.68;1" dur=".2s" begin="5.19s" repeatCount="indefinite"/>
           </use>
           <rect x="70" y="300" width="225" height="2" fill="#ff315b" opacity=".9"/>
         </g>
@@ -189,19 +189,19 @@
         <use href="#rightMaskArtwork" xlink:href="#rightMaskArtwork" filter="url(#maskSignalCyan)" opacity=".68"/>
         <g clip-path="url(#rightTearA)">
           <use href="#rightMaskArtwork" xlink:href="#rightMaskArtwork">
-            <animateTransform attributeName="transform" type="translate" values="0 0;18 0;-13 0;0 0" keyTimes="0;.25;.7;1" dur=".22s" begin=".05s+5.12s" repeatCount="indefinite"/>
+            <animateTransform attributeName="transform" type="translate" values="0 0;18 0;-13 0;0 0" keyTimes="0;.25;.7;1" dur=".22s" begin="5.17s" repeatCount="indefinite"/>
           </use>
           <rect x="1305" y="151" width="225" height="2" fill="#ff315b" opacity=".95"/>
         </g>
         <g clip-path="url(#rightTearB)">
           <use href="#rightMaskArtwork" xlink:href="#rightMaskArtwork">
-            <animateTransform attributeName="transform" type="translate" values="0 0;-22 0;16 0;0 0" keyTimes="0;.3;.72;1" dur=".19s" begin=".05s+5.16s" repeatCount="indefinite"/>
+            <animateTransform attributeName="transform" type="translate" values="0 0;-22 0;16 0;0 0" keyTimes="0;.3;.72;1" dur=".19s" begin="5.21s" repeatCount="indefinite"/>
           </use>
           <rect x="1305" y="221" width="225" height="2" fill="#20eaff" opacity=".95"/>
         </g>
         <g clip-path="url(#rightTearC)">
           <use href="#rightMaskArtwork" xlink:href="#rightMaskArtwork">
-            <animateTransform attributeName="transform" type="translate" values="0 0;13 0;-19 0;0 0" keyTimes="0;.2;.68;1" dur=".2s" begin=".05s+5.19s" repeatCount="indefinite"/>
+            <animateTransform attributeName="transform" type="translate" values="0 0;13 0;-19 0;0 0" keyTimes="0;.2;.68;1" dur=".2s" begin="5.24s" repeatCount="indefinite"/>
           </use>
           <rect x="1305" y="300" width="225" height="2" fill="#ff315b" opacity=".9"/>
         </g>
