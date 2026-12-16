@@ -2,10 +2,9 @@
 <title id="title">04 / TOOLS — MR. ROBOT ROOT ACCESS</title>
 <desc id="desc">Premium crimson and obsidian cybersecurity section banner with a dimensional metallic 04 badge, polished TOOLS typography, static visual detailing and a glass Nmap terminal.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#020203"/><stop offset=".48" stop-color="#16050a"/><stop offset="1" stop-color="#030304"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#020203"/><stop offset=".48" stop-color="#100408"/><stop offset="1" stop-color="#030304"/></linearGradient>
  <radialGradient id="amb"><stop stop-color="#761020" stop-opacity=".38"/><stop offset="1" stop-color="#160308" stop-opacity="0"/></radialGradient>
  <linearGradient id="ruby" x2="0" y2="1"><stop stop-color="#ffb0b8"/><stop offset=".13" stop-color="#ff5268"/><stop offset=".42" stop-color="#e51c3c"/><stop offset=".72" stop-color="#85091d"/><stop offset="1" stop-color="#26040b"/></linearGradient>
- <linearGradient id="rubyEdge" x2="1" y2="1"><stop stop-color="#ff9ba7"/><stop offset=".38" stop-color="#b91b32"/><stop offset="1" stop-color="#31050c"/></linearGradient>
  <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#d8d5d8"/><stop offset=".52" stop-color="#f4e9eb"/><stop offset=".78" stop-color="#99949a"/><stop offset="1" stop-color="#4b4248"/></linearGradient>
  <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#34343b"/><stop offset=".18" stop-color="#111217"/><stop offset=".72" stop-color="#050609"/><stop offset="1" stop-color="#260910"/></linearGradient>
  <linearGradient id="chrome" x2="1" y2="1"><stop stop-color="#ff8795"/><stop offset=".2" stop-color="#6f1725"/><stop offset=".5" stop-color="#19070c"/><stop offset=".8" stop-color="#d12a43"/><stop offset="1" stop-color="#3c0710"/></linearGradient>
