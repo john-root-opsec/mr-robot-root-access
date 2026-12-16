@@ -8,6 +8,23 @@
   <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#55565b"/><stop offset="1" stop-color="#292a2e"/></linearGradient>
   <linearGradient id="green" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#24a75a"/><stop offset="1" stop-color="#09602f"/></linearGradient>
   <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b8aeb3"/></linearGradient>
+  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ff183f" stop-opacity="0"/>
+    <stop offset=".28" stop-color="#ff3158" stop-opacity=".12"/>
+    <stop offset=".48" stop-color="#ff8b9d" stop-opacity=".34"/>
+    <stop offset=".52" stop-color="#fff1f4" stop-opacity=".58"/>
+    <stop offset=".57" stop-color="#ff365b" stop-opacity=".25"/>
+    <stop offset="1" stop-color="#b30d2d" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sweepEdge" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".46" stop-color="#ffdbe2" stop-opacity=".72"/>
+    <stop offset=".54" stop-color="#ff3458" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#5a0718" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="sweepGlow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="9"/>
+  </filter>
   <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/><feOffset dy="7" result="off"/><feComponentTransfer><feFuncA type="linear" slope=".65"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <filter id="glow" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feColorMatrix in="b" type="matrix" values="1 0 0 0 .5 0 0 0 0 0 0 0 0 0 .08 0 0 0 .8 0" result="r"/><feMerge><feMergeNode in="r"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <pattern id="scan" width="4" height="6" patternUnits="userSpaceOnUse"><path d="M0 1H4" stroke="#fff" stroke-opacity=".035"/></pattern>
@@ -25,6 +42,17 @@
  <path d="M42 66V45Q42 32 56 32H1544Q1558 32 1558 45V66M42 324V345Q42 358 56 358H1544Q1558 358 1558 345V324" fill="none" stroke="#d51a3b" stroke-opacity=".6" stroke-width="2"/>
  <path d="M60 110H1540M60 302H1540" stroke="#8d1025" stroke-opacity=".35"/>
  <path d="M1240 18L1440 18L1545 370L1345 370Z" fill="#ff526b" opacity=".035"/>
+</g>
+<!-- Animated 3D reflective red scan ribbon: stays behind all copy -->
+<g clip-path="url(#clip)" pointer-events="none" opacity=".92">
+ <g>
+  <animateTransform attributeName="transform" type="translate" values="-900 0;1900 0" dur="5.8s" repeatCount="indefinite"/>
+  <path d="M-180 38L-48 38L250 370L118 370Z" fill="#e51a42" opacity=".18" filter="url(#sweepGlow)"/>
+  <path d="M-180 38L-48 38L250 370L118 370Z" fill="url(#sweep)"/>
+  <path d="M-164 38L-151 38L147 370L134 370Z" fill="url(#sweepEdge)" opacity=".7"/>
+  <path d="M-48 38L-42 38L256 370L250 370Z" fill="#fff" opacity=".22"/>
+  <path d="M-180 38L-48 38L250 370L118 370Z" fill="none" stroke="#ff7890" stroke-opacity=".3" stroke-width="1.2"/>
+ </g>
 </g>
 <!-- Status tiles -->
 <g font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing="3.5" filter="url(#shadow)">
