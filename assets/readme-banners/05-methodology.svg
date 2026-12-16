@@ -89,7 +89,7 @@
 <circle cx="850" cy="87" r="17" fill="none" stroke="#ff334c" stroke-opacity=".28" stroke-width="1"><animate attributeName="r" values="14;19;14" dur="3.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;.12;.5" dur="3.8s" repeatCount="indefinite"/></circle>
 
 <path d="M1040 25H1168M1070 32H1168" stroke="#68121c" stroke-width="1"/>
-<text x="1168" y="157" text-anchor="end" font-family="monospace" font-size="9" letter-spacing="1.2" fill="#9d2633">MR_ROBOT // ROOT_ACCESS</text>
+
 
 <!-- Single restrained smoked-glass diagonal reflection, moving across the full banner -->
 <g clip-path="url(#bannerClip)" pointer-events="none">
