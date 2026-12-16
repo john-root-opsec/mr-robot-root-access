@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">MR. ROBOT — Mission Objectives Checklist</title>
+<desc id="desc">Eight completed mission objectives displayed in a futuristic obsidian and crimson interface.</desc>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#101014"/><stop offset=".52" stop-color="#08090d"/><stop offset="1" stop-color="#12060b"/></linearGradient>
+ <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#211017"/><stop offset=".45" stop-color="#0d0d12"/><stop offset="1" stop-color="#17080e"/></linearGradient>
+ <linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff8795"/><stop offset=".24" stop-color="#ed2945"/><stop offset=".7" stop-color="#8c1026"/><stop offset="1" stop-color="#3b0711"/></linearGradient>
+ <linearGradient id="silver" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#d6d0d4"/><stop offset="1" stop-color="#9b9299"/></linearGradient>
+ <linearGradient id="shine"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#ffdce1" stop-opacity=".38"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a91c32" stroke-opacity=".11" stroke-width=".7"/></pattern>
+ <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="4"/><feComponentTransfer><feFuncA type="linear" slope=".6"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <clipPath id="clip"><rect x="8" y="8" width="1184" height="484" rx="17"/></clipPath>
+</defs>
+<rect x="2" y="2" width="1196" height="496" rx="20" fill="#030305" stroke="#390914" stroke-width="3"/>
+<rect x="8" y="8" width="1184" height="484" rx="17" fill="url(#bg)" stroke="#bd2039" stroke-width="1.8"/>
+<g clip-path="url(#clip)">
+ <rect x="8" y="8" width="1184" height="484" fill="url(#grid)"/>
+ <ellipse cx="600" cy="250" rx="640" ry="300" fill="#a40e2b" opacity=".08"/>
+ <path d="M24 47V31Q24 19 38 19H1162Q1176 19 1176 33V47M24 453V469Q24 481 38 481H1162Q1176 481 1176 467V453" fill="none" stroke="#ef4057" stroke-opacity=".65" stroke-width="1.4"/>
+ <path d="M38 65H1162M38 435H1162" stroke="#7c1728" stroke-opacity=".7"/>
+ <!-- mission status header -->
+ <g>
+  <path d="M39 28H51L61 38L51 48H39L29 38Z" fill="url(#red)" stroke="#ff8a98" stroke-width="1"/>
+  <path d="M44 38L49 43L57 33" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="75" y="43" fill="#f0dce0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="2.5">MISSION OBJECTIVES</text>
+  <text x="1160" y="42" text-anchor="end" fill="#d44a5d" font-family="monospace" font-size="11" letter-spacing="1.5">8 / 8 VERIFIED</text>
+  <path d="M1035 28H1158" stroke="#e32b45" stroke-width="1.4" filter="url(#glow)"/>
+ </g>
+ <g transform="translate(34 78)" filter="url(#shadow)">
+ <path d="M0 7L9 0H538L548 8V67L540 76H8L0 68Z" fill="url(#panel)" stroke="#641323" stroke-width="1.1"/>
+ <path d="M1 8L9 2H538" fill="none" stroke="#ff6679" stroke-opacity=".45" stroke-width="1"/>
+ <path d="M0 17V61" stroke="#e52b46" stroke-width="2.5" opacity=".85"/>
+ <path d="M15 25L23 17L39 17L47 25V48L39 56H23L15 48Z" fill="#260710" stroke="#c7223d" stroke-width="1.2"/>
+ <path d="M19 26L25 21H37L43 26V46L37 52H25L19 46Z" fill="url(#red)" stroke="#ff8b98" stroke-width=".8"/>
+ <path d="M24 37L29 42L38 30" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+ <text x="61" y="43" fill="url(#silver)" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="500">Identify the target and enumerate exposed services.</text>
+ <text x="526" y="59" text-anchor="end" fill="#8c3341" font-family="monospace" font-size="8" letter-spacing="1">COMPLETE</text>
+ </g><g transform="translate(610 78)" filter="url(#shadow)">
+ <path d="M0 7L9 0H538L548 8V67L540 76H8L0 68Z" fill="url(#panel)" stroke="#641323" stroke-width="1.1"/>
+ <path d="M1 8L9 2H538" fill="none" stroke="#ff6679" stroke-opacity=".45" stroke-width="1"/>
+ <path d="M0 17V61" stroke="#e52b46" stroke-width="2.5" opacity=".85"/>
+ <path d="M15 25L23 17L39 17L47 25V48L39 56H23L15 48Z" fill="#260710" stroke="#c7223d" stroke-width="1.2"/>
+ <path d="M19 26L25 21H37L43 26V46L37 52H25L19 46Z" fill="url(#red)" stroke="#ff8b98" stroke-width=".8"/>
+ <path d="M24 37L29 42L38 30" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+ <text x="61" y="43" fill="url(#silver)" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="500">Discover web resources and application entry points.</text>
+ <text x="526" y="59" text-anchor="end" fill="#8c3341" font-family="monospace" font-size="8" letter-spacing="1">COMPLETE</text>
+ </g><g transform="translate(34 166)" filter="url(#shadow)">
+ <path d="M0 7L9 0H538L548 8V67L540 76H8L0 68Z" fill="url(#panel)" stroke="#641323" stroke-width="1.1"/>
+ <path d="M1 8L9 2H538" fill="none" stroke="#ff6679" stroke-opacity=".45" stroke-width="1"/>
+ <path d="M0 17V61" stroke="#e52b46" stroke-width="2.5" opacity=".85"/>
+ <path d="M15 25L23 17L39 17L47 25V48L39 56H23L15 48Z" fill="#260710" stroke="#c7223d" stroke-width="1.2"/>
+ <path d="M19 26L25 21H37L43 26V46L37 52H25L19 46Z" fill="url(#red)" stroke="#ff8b98" stroke-width=".8"/>
+ <path d="M24 37L29 42L38 30" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+ <text x="61" y="43" fill="url(#silver)" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="500">Inspect HTTP requests and responses with Burp Suite.</text>
+ <text x="526" y="59" text-anchor="end" fill="#8c3341" font-family="monospace" font-size="8" letter-spacing="1">COMPLETE</text>
+ </g><g transform="translate(610 166)" filter="url(#shadow)">
+ <path d="M0 7L9 0H538L548 8V67L540 76H8L0 68Z" fill="url(#panel)" stroke="#641323" stroke-width="1.1"/>
+ <path d="M1 8L9 2H538" fill="none" stroke="#ff6679" stroke-opacity=".45" stroke-width="1"/>
+ <path d="M0 17V61" stroke="#e52b46" stroke-width="2.5" opacity=".85"/>
+ <path d="M15 25L23 17L39 17L47 25V48L39 56H23L15 48Z" fill="#260710" stroke="#c7223d" stroke-width="1.2"/>
+ <path d="M19 26L25 21H37L43 26V46L37 52H25L19 46Z" fill="url(#red)" stroke="#ff8b98" stroke-width=".8"/>
+ <path d="M24 37L29 42L38 30" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+ <text x="61" y="43" fill="url(#silver)" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="500">Enumerate the WordPress installation with WPScan.</text>
+ <text x="526" y="59" text-anchor="end" fill="#8c3341" font-family="monospace" font-size="8" letter-spacing="1">COMPLETE</text>
+ </g><g transform="translate(34 254)" filter="url(#shadow)">
+ <path d="M0 7L9 0H538L548 8V67L540 76H8L0 68Z" fill="url(#panel)" stroke="#641323" stroke-width="1.1"/>
+ <path d="M1 8L9 2H538" fill="none" stroke="#ff6679" stroke-opacity=".45" stroke-width="1"/>
+ <path d="M0 17V61" stroke="#e52b46" stroke-width="2.5" opacity=".85"/>
+ <path d="M15 25L23 17L39 17L47 25V48L39 56H23L15 48Z" fill="#260710" stroke="#c7223d" stroke-width="1.2"/>
+ <path d="M19 26L25 21H37L43 26V46L37 52H25L19 46Z" fill="url(#red)" stroke="#ff8b98" stroke-width=".8"/>
+ <path d="M24 37L29 42L38 30" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+ <text x="61" y="43" fill="url(#silver)" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="500">Establish and inspect an initial shell session.</text>
+ <text x="526" y="59" text-anchor="end" fill="#8c3341" font-family="monospace" font-size="8" letter-spacing="1">COMPLETE</text>
+ </g><g transform="translate(610 254)" filter="url(#shadow)">
+ <path d="M0 7L9 0H538L548 8V67L540 76H8L0 68Z" fill="url(#panel)" stroke="#641323" stroke-width="1.1"/>
+ <path d="M1 8L9 2H538" fill="none" stroke="#ff6679" stroke-opacity=".45" stroke-width="1"/>
+ <path d="M0 17V61" stroke="#e52b46" stroke-width="2.5" opacity=".85"/>
+ <path d="M15 25L23 17L39 17L47 25V48L39 56H23L15 48Z" fill="#260710" stroke="#c7223d" stroke-width="1.2"/>
+ <path d="M19 26L25 21H37L43 26V46L37 52H25L19 46Z" fill="url(#red)" stroke="#ff8b98" stroke-width=".8"/>
+ <path d="M24 37L29 42L38 30" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+ <text x="61" y="43" fill="url(#silver)" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="500">Review Linux users, permissions, hashes, and binaries.</text>
+ <text x="526" y="59" text-anchor="end" fill="#8c3341" font-family="monospace" font-size="8" letter-spacing="1">COMPLETE</text>
+ </g><g transform="translate(34 342)" filter="url(#shadow)">
+ <path d="M0 7L9 0H538L548 8V67L540 76H8L0 68Z" fill="url(#panel)" stroke="#641323" stroke-width="1.1"/>
+ <path d="M1 8L9 2H538" fill="none" stroke="#ff6679" stroke-opacity=".45" stroke-width="1"/>
+ <path d="M0 17V61" stroke="#e52b46" stroke-width="2.5" opacity=".85"/>
+ <path d="M15 25L23 17L39 17L47 25V48L39 56H23L15 48Z" fill="#260710" stroke="#c7223d" stroke-width="1.2"/>
+ <path d="M19 26L25 21H37L43 26V46L37 52H25L19 46Z" fill="url(#red)" stroke="#ff8b98" stroke-width=".8"/>
+ <path d="M24 37L29 42L38 30" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+ <text x="61" y="43" fill="url(#silver)" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="500">Identify and validate a privilege-escalation path.</text>
+ <text x="526" y="59" text-anchor="end" fill="#8c3341" font-family="monospace" font-size="8" letter-spacing="1">COMPLETE</text>
+ </g><g transform="translate(610 342)" filter="url(#shadow)">
+ <path d="M0 7L9 0H538L548 8V67L540 76H8L0 68Z" fill="url(#panel)" stroke="#641323" stroke-width="1.1"/>
+ <path d="M1 8L9 2H538" fill="none" stroke="#ff6679" stroke-opacity=".45" stroke-width="1"/>
+ <path d="M0 17V61" stroke="#e52b46" stroke-width="2.5" opacity=".85"/>
+ <path d="M15 25L23 17L39 17L47 25V48L39 56H23L15 48Z" fill="#260710" stroke="#c7223d" stroke-width="1.2"/>
+ <path d="M19 26L25 21H37L43 26V46L37 52H25L19 46Z" fill="url(#red)" stroke="#ff8b98" stroke-width=".8"/>
+ <path d="M24 37L29 42L38 30" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+ <text x="61" y="43" fill="url(#silver)" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="500">Retrieve the three CTF keys and complete the room.</text>
+ <text x="526" y="59" text-anchor="end" fill="#8c3341" font-family="monospace" font-size="8" letter-spacing="1">COMPLETE</text>
+ </g>
+ <!-- subtle diagonal moving glass reflection -->
+ <path d="M-160 0H-95L250 500H185Z" fill="url(#shine)" opacity="0">
+  <animateTransform attributeName="transform" type="translate" values="-260 0;1500 0" dur="11s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;.48;.48;0" keyTimes="0;.18;.78;1" dur="11s" repeatCount="indefinite"/>
+ </path>
+</g>
+<rect x="14" y="14" width="1172" height="472" rx="13" fill="none" stroke="#ff7181" stroke-opacity=".16"/>
+</svg>
