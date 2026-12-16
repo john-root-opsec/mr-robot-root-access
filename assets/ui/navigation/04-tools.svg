@@ -63,7 +63,7 @@
  </g>
   <g transform="translate(58 0)"><rect x="16" y="16" width="44" height="44" rx="10" fill="url(#iconMetal)" stroke="#d12b46" stroke-width="1.35"/>
 <rect x="19" y="19" width="38" height="38" rx="8" fill="url(#iconMetal)" stroke="#8d2639" stroke-width=".85"/>
-<g transform="translate(22 22)" fill="none" stroke="#ff4058" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"><rect x="4" y="6" width="32" height="25" rx="3"/><path d="m11 15 5 4-5 4M19 24h9M8 35h24M30 11h.1"/></g>
+<g transform="translate(22 22)" fill="none" stroke="#ff4058" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" filter="url(#iconGlow)"><rect x="4" y="6" width="32" height="25" rx="3"/><path d="m11 15 5 4-5 4M19 24h9M8 35h24M30 11h.1"/></g>
 <g transform="translate(22 22)" fill="none" stroke="#ffadb8" stroke-width=".55" stroke-linecap="round" stroke-linejoin="round" opacity=".65"><rect x="4" y="6" width="32" height="25" rx="3"/><path d="m11 15 5 4-5 4M19 24h9M8 35h24M30 11h.1"/></g></g>
  </g>
  
