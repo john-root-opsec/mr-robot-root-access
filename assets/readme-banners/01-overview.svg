@@ -15,6 +15,10 @@
  <filter id="shadow" x="-30%" y="-40%" width="180%" height="210%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dx="5" dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".9"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <filter id="glow" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <radialGradient id="vignette"><stop offset="0" stop-color="#4a0b18" stop-opacity=".2"/><stop offset="1" stop-color="#000" stop-opacity=".82"/></radialGradient>
+
+ <radialGradient id="fsociety-halo"><stop offset="0" stop-color="#e51a32" stop-opacity=".34"/><stop offset=".58" stop-color="#9d071b" stop-opacity=".14"/><stop offset="1" stop-color="#4b030c" stop-opacity="0"/></radialGradient>
+ <linearGradient id="fsociety-ruby" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6475"/><stop offset=".38" stop-color="#d71932"/><stop offset="1" stop-color="#720817"/></linearGradient>
+ <filter id="fsociety-glow" x="-80%" y="-60%" width="260%" height="220%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <rect width="1200" height="176" rx="12" fill="#000"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#bg)"/>
 <rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#grid)"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#scan)"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#vignette)"/>
@@ -58,6 +62,30 @@
  <g><path d="M0 -31L5 -20L0 -15L-5 -20Z" fill="#e52b43" stroke="#ff9ba5" stroke-width=".8"/><path d="M0 -31V-12" stroke="#ff9ba5" stroke-width="1.5"/></g>
  <circle r="2.5" fill="#fff" filter="url(#glow)"></circle>
 </g>
+
+<!-- F SOCIETY SIGNATURE EMBLEM: compact, stationary, restrained ruby lighting -->
+<g id="fsociety-emblem" transform="translate(1138 54)" aria-label="F Society emblem">
+ <ellipse cx="22" cy="34" rx="33" ry="43" fill="url(#fsociety-halo)" opacity=".8">
+  <animate attributeName="opacity" values=".66;.88;.66" dur="5.2s" repeatCount="indefinite"/>
+ </ellipse>
+ <g filter="url(#fsociety-glow)">
+  <path d="M7 2L14 -2H34L42 4V63L35 68H7L1 62V8Z" fill="#080306" stroke="#9d1025" stroke-width="1.2"/>
+  <path d="M8 7L14 2H33L37 7V59L33 63H9L6 59V10Z" fill="#170309" stroke="#ef4055" stroke-width=".8"/>
+  <path d="M10 12L15 8H32L34 12V56L31 59H12L10 56Z" fill="url(#fsociety-ruby)" opacity=".9"/>
+  <!-- Mask silhouette and eye/brow cut-outs -->
+  <path d="M11 19Q15 12 22 12Q30 12 34 20L33 42Q32 54 22 57Q12 54 11 42Z" fill="#080307"/>
+  <path d="M12 27Q17 19 21 25Q23 28 19 30L13 29Z" fill="#d91a33"/>
+  <path d="M23 25Q28 19 33 27L32 29L25 30Q22 29 23 25Z" fill="#d91a33"/>
+  <path d="M11 25Q17 18 22 24L20 27Q16 24 12 29Z M22 24Q28 18 34 25L33 29Q28 24 24 27Z" fill="#050205"/>
+  <path d="M20 29L22 34L24 29L23 38L21 38Z" fill="#d91a33"/>
+  <path d="M11 37Q16 32 21 37Q22 39 22 41Q24 39 25 37Q30 32 34 37Q34 43 29 45Q26 47 22 44Q17 47 14 44Q10 42 11 37Z" fill="#d91a33"/>
+  <path d="M13 39Q17 36 21 39Q22 41 22 42Q24 40 25 39Q30 36 33 39Q31 45 26 44Q23 43 22 42Q19 45 15 43Z" fill="#080307"/>
+  <path d="M17 48Q22 51 28 48Q26 54 22 54Q18 53 17 48Z" fill="#d91a33"/>
+  <path d="M9 11H31" stroke="#ffb0b8" stroke-opacity=".42" stroke-width=".65"/>
+  <path d="M4 9L8 5M35 5L39 9" stroke="#ff8996" stroke-opacity=".5" stroke-width=".7"/>
+ </g>
+</g>
+
 <!-- Subtle cinematic motion: subtle terminal cursor blink, soft screen scan and restrained radar motion. -->
 <!-- Removed footer label that collided with the lower perimeter stroke. --><path d="M35 152H1165" stroke="#f02134" stroke-opacity=".2" stroke-width="1"></path>
 <rect x="5" y="5" width="1190" height="166" rx="12" fill="none" stroke="#ff5365" stroke-opacity=".12"/>
