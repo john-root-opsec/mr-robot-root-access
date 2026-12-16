@@ -13,7 +13,7 @@
  <pattern id="ev-micro" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b21b34" stroke-opacity=".10" stroke-width=".7"/><circle cx="1" cy="1" r=".7" fill="#ff687a" opacity=".18"/></pattern>
  <pattern id="ev-scan" width="3" height="6" patternUnits="userSpaceOnUse"><path d="M0 .5H3" stroke="#fff" stroke-opacity=".035" stroke-width=".7"/></pattern>
  <filter id="ev-shadow" x="-30%" y="-35%" width="170%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/><feOffset dx="5" dy="8" result="off"/><feColorMatrix in="off" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0" result="shade"/><feMerge><feMergeNode in="shade"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="ev-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feColorMatrix in="b" type="matrix" values="1 0 0 0 .2 0 .15 0 0 0 0 0 .2 0 0 0 0 0 .8 0" result="r"/><feMerge><feMergeNode in="r"/><feMergeNode in="SourceGraphic"/></filter>
+ <filter id="ev-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feColorMatrix in="b" type="matrix" values="1 0 0 0 .2 0 .15 0 0 0 0 0 .2 0 0 0 0 0 .8 0" result="r"/><feMerge><feMergeNode in="r"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <clipPath id="ev-inside"><rect x="12" y="10" width="1576" height="215" rx="19"/></clipPath>
  <clipPath id="ev-display"><path d="M1082 48L1100 34H1511L1530 49V179L1513 195H1082Z"/></clipPath>
 </defs>
