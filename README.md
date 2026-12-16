@@ -78,17 +78,9 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
   <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/04-tools-fixed.svg?v=abe7bd8db4e4c91a85c593455f89957043cb227b" alt="04 / Tools" width="100%">
 </div>
 
-| TOOL | PURPOSE |
-|:---|:---|
-| **OpenVPN** | Connection to the TryHackMe lab network |
-| **Nmap** | Host and service enumeration |
-| **Gobuster** | Web directory and resource discovery |
-| **Burp Suite Community** | HTTP request and response inspection |
-| **WPScan** | WordPress enumeration |
-| **Hydra** | Authentication testing within the lab |
-| **Netcat** | Shell connection handling |
-| **John the Ripper** | Password-hash auditing |
-| **Linux CLI** | System enumeration and privilege analysis |
+<div align="center">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/ui/tools-technology-table.svg?v=0256b263bf2a" alt="Tools and technologies with their purposes" width="100%">
+</div>
 
 ---
 
