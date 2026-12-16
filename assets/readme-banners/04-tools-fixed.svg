@@ -111,5 +111,5 @@
 <!-- outer precision highlights -->
 <path d="M20 63V40Q20 17 44 17H110M1580 63V40Q1580 17 1556 17H1490" fill="none" stroke="#ff8b99" stroke-opacity=".42" stroke-width="1.2"/>
 <path d="M20 172V195Q20 218 44 218H110M1580 172V195Q1580 218 1556 218H1490" fill="none" stroke="#8b1428" stroke-opacity=".75" stroke-width="1.2"/>
-<text x="1555" y="215" text-anchor="end" font-family="monospace" font-size="9" letter-spacing="1.6" fill="#8e3440">MR_ROBOT // ROOT_ACCESS</text>
+
 </svg>
