@@ -111,7 +111,7 @@
         </g>
       </g>    <!-- Brief RGB edge ghosts and horizontal signal tears; hidden for the clean 5-second interval. -->
     <g opacity="0" pointer-events="none">
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.5;.505;.545;.06;.1" dur="10s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.5;.505;.545;.55;1" dur="10s" begin="0s" repeatCount="indefinite"/>
       <use href="#leftMaskArtwork" xlink:href="#leftMaskArtwork" transform="translate(4 0)" opacity=".72" filter="url(#redFringe)"/>
       <use href="#leftMaskArtwork" xlink:href="#leftMaskArtwork" transform="translate(-4 0)" opacity=".48" filter="url(#cyanFringe)"/>
       <g clip-path="url(#leftTearA)">
@@ -152,7 +152,7 @@
         </g>
       </g>    <!-- Brief RGB edge ghosts and horizontal signal tears; hidden for the clean 5-second interval. -->
     <g opacity="0" pointer-events="none">
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.5;.505;.545;.06;.1" dur="10s" begin=".05s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.5;.505;.545;.55;1" dur="10s" begin=".05s" repeatCount="indefinite"/>
       <use href="#rightMaskArtwork" xlink:href="#rightMaskArtwork" transform="translate(4 0)" opacity=".72" filter="url(#redFringe)"/>
       <use href="#rightMaskArtwork" xlink:href="#rightMaskArtwork" transform="translate(-4 0)" opacity=".48" filter="url(#cyanFringe)"/>
       <g clip-path="url(#rightTearA)">
