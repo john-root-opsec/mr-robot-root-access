@@ -18,20 +18,20 @@
 
 <table>
   <tr>
-    <td width="50%" align="center"><a href="#overview"><img src="./assets/ui/navigation/01-overview.svg?v=f3e03cab438e419a24b45959be4845a488dd2e63" alt="01 Overview" width="100%"></a></td>
-    <td width="50%" align="center"><a href="#objectives"><img src="./assets/ui/navigation/02-objectives.svg?v=5110c558825f867d8de2da0ccf0d44a761cf3cce" alt="02 Objectives" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#overview"><img src="./assets/ui/navigation/01-overview.svg?v=e2985afde2c54f78e3e840109bfbdd181d157236" alt="01 Overview" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#objectives"><img src="./assets/ui/navigation/02-objectives.svg?v=3eb8982c14de20cbfc2834f1a5841a6cacb2d588" alt="02 Objectives" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="#lab-environment"><img src="./assets/ui/navigation/03-lab-environment.svg?v=06255b9472a6fcd12028f042e15ecf1f4dc2831e" alt="03 Lab Environment" width="100%"></a></td>
-    <td width="50%" align="center"><a href="#tools"><img src="./assets/ui/navigation/04-tools.svg?v=7bc154bc892aa6fbdb4cd1bb1e2771cf17ff1ab4" alt="04 Tools and Technologies" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#lab-environment"><img src="./assets/ui/navigation/03-lab-environment.svg?v=0d4e88ee2e390fb14b23417341a46b6b5a368a89" alt="03 Lab Environment" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#tools"><img src="./assets/ui/navigation/04-tools.svg?v=119e3ddd3ae70a9413e111978e4e857d8e012439" alt="04 Tools and Technologies" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="#methodology"><img src="./assets/ui/navigation/05-methodology.svg?v=4953c58c8ad149d6b980eb8206384bbac0ce06f8" alt="05 Methodology" width="100%"></a></td>
-    <td width="50%" align="center"><a href="#walkthrough"><img src="./assets/ui/navigation/06-walkthrough.svg?v=32737499befe79bcd7c38dbdbcbe724d2c7964ed" alt="06 Walkthrough" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#methodology"><img src="./assets/ui/navigation/05-methodology.svg?v=8f17683943d93b1517c50f9133564840098d3c64" alt="05 Methodology" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#walkthrough"><img src="./assets/ui/navigation/06-walkthrough.svg?v=6466fb2bf323471b93a2da2057811a805c170cd6" alt="06 Walkthrough" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="#evidence"><img src="./assets/ui/navigation/07-evidence.svg?v=595e148673d8b1e72b73dd594dfd0390dbca7418" alt="07 Practical Evidence" width="100%"></a></td>
-    <td width="50%" align="center"><a href="#results"><img src="./assets/ui/navigation/08-results.svg?v=92b99daa07cad1cb411f4631fce83a8cf5dffb5c" alt="08 Results" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#evidence"><img src="./assets/ui/navigation/07-evidence.svg?v=40803bb047abe7ab8a4d594b2ff8fac42a5ecdd9" alt="07 Practical Evidence" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#results"><img src="./assets/ui/navigation/08-results.svg?v=2ff9aa854c4739739132d949c6f2c2d52b03f032" alt="08 Results" width="100%"></a></td>
   </tr>
 </table>
 
@@ -39,7 +39,7 @@
 
 <a id="overview"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/01-overview.svg?v=b8e865e2fee46aae3b7720bcdf5e33e7f6dd549e" alt="01 / Overview" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/01-overview.svg?v=e2985afde2c54f78e3e840109bfbdd181d157236" alt="01 / Overview" width="100%">
 </div>
 
 This repository documents my hands-on completion of the **Mr. Robot CTF** room on TryHackMe. It presents the methodology, tools, observations, and selected evidence from an authorized, intentionally vulnerable lab environment.
@@ -53,7 +53,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="objectives"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/02-objectives.svg?v=312ac4720b0f9d91a409912013aa89eeb074f7fa" alt="02 / Objectives" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/02-objectives.svg?v=3eb8982c14de20cbfc2834f1a5841a6cacb2d588" alt="02 / Objectives" width="100%">
 </div>
 
 <div align="center">
@@ -64,7 +64,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="lab-environment"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/03-lab-environment.svg?v=0db65942636642a9caa1356e992318a7c0b8f80e" alt="03 / Lab Environment" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/03-lab-environment.svg?v=0d4e88ee2e390fb14b23417341a46b6b5a368a89" alt="03 / Lab Environment" width="100%">
 </div>
 
 | ITEM | DETAILS |
@@ -99,7 +99,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="methodology"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/05-methodology.svg?v=c2c87b95dd0d448456a99883ee5a650ca94e1a08" alt="05 / Methodology" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/05-methodology.svg?v=8f17683943d93b1517c50f9133564840098d3c64" alt="05 / Methodology" width="100%">
 </div>
 
 <div align="center">
@@ -134,7 +134,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="walkthrough"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/06-walkthrough.svg?v=96dfe2564d140e53075bc3876e91544142848c92" alt="06 / Walkthrough" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/06-walkthrough.svg?v=6466fb2bf323471b93a2da2057811a805c170cd6" alt="06 / Walkthrough" width="100%">
 </div>
 
 ### 01 — Network reconnaissance
@@ -207,7 +207,7 @@ The three keys were retrieved and submitted to TryHackMe. The room accepted the 
 
 <a id="evidence"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/07-evidence.svg?v=9d247c3a4c01cd0fa6a86626aa969b457c730bf9" alt="07 / Evidence Archive" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/07-evidence.svg?v=40803bb047abe7ab8a4d594b2ff8fac42a5ecdd9" alt="07 / Evidence Archive" width="100%">
 </div>
 
 Screenshots and supporting material are organized in the repository's **[`evidence/` directory](./evidence/)**.
@@ -220,7 +220,7 @@ For the expanded technical walkthrough, see **[`docs/methodology.md`](./docs/met
 
 <a id="results"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/08-results.svg?v=19eef070b629199493a107daf45d05b9467c28e6" alt="08 / Results" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/08-results.svg?v=2ff9aa854c4739739132d949c6f2c2d52b03f032" alt="08 / Results" width="100%">
 </div>
 
 <div align="center">
