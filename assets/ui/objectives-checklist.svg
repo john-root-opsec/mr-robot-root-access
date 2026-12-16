@@ -64,9 +64,9 @@
  <text x="1158" y="55" text-anchor="end" fill="#ed6479" font-family="monospace" font-size="11" letter-spacing="2">8 / 8 VERIFIED</text>
  <path d="M1018 34H1158" stroke="#ed2948" stroke-width="1.3" filter="url(#glow)"/>
  <g transform="translate(34 84)">
-  <path d="M0 19L19 0H529L548 19V55L529 74H19L0 55Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
-  <path d="M0 18L18 1H530L548 18V56L530 73H18L0 56Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
-  <path d="M2 19L19 3H529" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
+  <path d="M0 12L12 0H536L548 12V62L536 74H12L0 62Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
+  <path d="M0 10L10 1H538L548 10V63L538 73H10L0 63Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
+  <path d="M2 11L11 3H537" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
   <path d="M1 19V56" stroke="#ed2948" stroke-width="2.2" filter="url(#glow)"/>
   <path d="M535 16V57" stroke="#8c1830" stroke-opacity=".55" stroke-width=".7"/>
   <use href="#check" x="16" y="8"/>
@@ -74,9 +74,9 @@
   <text x="526" y="62" text-anchor="end" fill="#b63a50" font-family="monospace" font-size="7.5" letter-spacing="1.15">COMPLETE</text>
  </g>
 <g transform="translate(610 84)">
-  <path d="M0 19L19 0H529L548 19V55L529 74H19L0 55Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
-  <path d="M0 18L18 1H530L548 18V56L530 73H18L0 56Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
-  <path d="M2 19L19 3H529" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
+  <path d="M0 12L12 0H536L548 12V62L536 74H12L0 62Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
+  <path d="M0 10L10 1H538L548 10V63L538 73H10L0 63Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
+  <path d="M2 11L11 3H537" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
   <path d="M1 19V56" stroke="#ed2948" stroke-width="2.2" filter="url(#glow)"/>
   <path d="M535 16V57" stroke="#8c1830" stroke-opacity=".55" stroke-width=".7"/>
   <use href="#check" x="16" y="8"/>
@@ -84,9 +84,9 @@
   <text x="526" y="62" text-anchor="end" fill="#b63a50" font-family="monospace" font-size="7.5" letter-spacing="1.15">COMPLETE</text>
  </g>
 <g transform="translate(34 175)">
-  <path d="M0 19L19 0H529L548 19V55L529 74H19L0 55Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
-  <path d="M0 18L18 1H530L548 18V56L530 73H18L0 56Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
-  <path d="M2 19L19 3H529" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
+  <path d="M0 12L12 0H536L548 12V62L536 74H12L0 62Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
+  <path d="M0 10L10 1H538L548 10V63L538 73H10L0 63Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
+  <path d="M2 11L11 3H537" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
   <path d="M1 19V56" stroke="#ed2948" stroke-width="2.2" filter="url(#glow)"/>
   <path d="M535 16V57" stroke="#8c1830" stroke-opacity=".55" stroke-width=".7"/>
   <use href="#check" x="16" y="8"/>
@@ -94,9 +94,9 @@
   <text x="526" y="62" text-anchor="end" fill="#b63a50" font-family="monospace" font-size="7.5" letter-spacing="1.15">COMPLETE</text>
  </g>
 <g transform="translate(610 175)">
-  <path d="M0 19L19 0H529L548 19V55L529 74H19L0 55Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
-  <path d="M0 18L18 1H530L548 18V56L530 73H18L0 56Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
-  <path d="M2 19L19 3H529" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
+  <path d="M0 12L12 0H536L548 12V62L536 74H12L0 62Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
+  <path d="M0 10L10 1H538L548 10V63L538 73H10L0 63Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
+  <path d="M2 11L11 3H537" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
   <path d="M1 19V56" stroke="#ed2948" stroke-width="2.2" filter="url(#glow)"/>
   <path d="M535 16V57" stroke="#8c1830" stroke-opacity=".55" stroke-width=".7"/>
   <use href="#check" x="16" y="8"/>
@@ -104,9 +104,9 @@
   <text x="526" y="62" text-anchor="end" fill="#b63a50" font-family="monospace" font-size="7.5" letter-spacing="1.15">COMPLETE</text>
  </g>
 <g transform="translate(34 266)">
-  <path d="M0 19L19 0H529L548 19V55L529 74H19L0 55Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
-  <path d="M0 18L18 1H530L548 18V56L530 73H18L0 56Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
-  <path d="M2 19L19 3H529" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
+  <path d="M0 12L12 0H536L548 12V62L536 74H12L0 62Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
+  <path d="M0 10L10 1H538L548 10V63L538 73H10L0 63Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
+  <path d="M2 11L11 3H537" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
   <path d="M1 19V56" stroke="#ed2948" stroke-width="2.2" filter="url(#glow)"/>
   <path d="M535 16V57" stroke="#8c1830" stroke-opacity=".55" stroke-width=".7"/>
   <use href="#check" x="16" y="8"/>
@@ -114,9 +114,9 @@
   <text x="526" y="62" text-anchor="end" fill="#b63a50" font-family="monospace" font-size="7.5" letter-spacing="1.15">COMPLETE</text>
  </g>
 <g transform="translate(610 266)">
-  <path d="M0 19L19 0H529L548 19V55L529 74H19L0 55Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
-  <path d="M0 18L18 1H530L548 18V56L530 73H18L0 56Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
-  <path d="M2 19L19 3H529" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
+  <path d="M0 12L12 0H536L548 12V62L536 74H12L0 62Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
+  <path d="M0 10L10 1H538L548 10V63L538 73H10L0 63Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
+  <path d="M2 11L11 3H537" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
   <path d="M1 19V56" stroke="#ed2948" stroke-width="2.2" filter="url(#glow)"/>
   <path d="M535 16V57" stroke="#8c1830" stroke-opacity=".55" stroke-width=".7"/>
   <use href="#check" x="16" y="8"/>
@@ -124,9 +124,9 @@
   <text x="526" y="62" text-anchor="end" fill="#b63a50" font-family="monospace" font-size="7.5" letter-spacing="1.15">COMPLETE</text>
  </g>
 <g transform="translate(34 357)">
-  <path d="M0 19L19 0H529L548 19V55L529 74H19L0 55Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
-  <path d="M0 18L18 1H530L548 18V56L530 73H18L0 56Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
-  <path d="M2 19L19 3H529" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
+  <path d="M0 12L12 0H536L548 12V62L536 74H12L0 62Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
+  <path d="M0 10L10 1H538L548 10V63L538 73H10L0 63Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
+  <path d="M2 11L11 3H537" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
   <path d="M1 19V56" stroke="#ed2948" stroke-width="2.2" filter="url(#glow)"/>
   <path d="M535 16V57" stroke="#8c1830" stroke-opacity=".55" stroke-width=".7"/>
   <use href="#check" x="16" y="8"/>
@@ -134,9 +134,9 @@
   <text x="526" y="62" text-anchor="end" fill="#b63a50" font-family="monospace" font-size="7.5" letter-spacing="1.15">COMPLETE</text>
  </g>
 <g transform="translate(610 357)">
-  <path d="M0 19L19 0H529L548 19V55L529 74H19L0 55Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
-  <path d="M0 18L18 1H530L548 18V56L530 73H18L0 56Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
-  <path d="M2 19L19 3H529" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
+  <path d="M0 12L12 0H536L548 12V62L536 74H12L0 62Z" fill="#080509" opacity=".95" stroke="#4d0b1b" stroke-width="3" transform="translate(0 3)"/>
+  <path d="M0 10L10 1H538L548 10V63L538 73H10L0 63Z" fill="url(#card)" stroke="url(#cardEdge)" stroke-width="1.3"/>
+  <path d="M2 11L11 3H537" fill="none" stroke="#ff9aa8" stroke-opacity=".48" stroke-width=".9"/>
   <path d="M1 19V56" stroke="#ed2948" stroke-width="2.2" filter="url(#glow)"/>
   <path d="M535 16V57" stroke="#8c1830" stroke-opacity=".55" stroke-width=".7"/>
   <use href="#check" x="16" y="8"/>
