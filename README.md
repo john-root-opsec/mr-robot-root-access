@@ -39,7 +39,7 @@
 
 <a id="overview"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/01-overview.svg?v=d02cb09bd81e8843c8c0a3da0bb3b39da9a6e6be" alt="01 / Overview" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/01-overview.svg?v=ce6b8c2d2a98b557b9d56895365e11a1ec69c4a6" alt="01 / Overview" width="100%">
 </div>
 
 This repository documents my hands-on completion of the **Mr. Robot CTF** room on TryHackMe. It presents the methodology, tools, observations, and selected evidence from an authorized, intentionally vulnerable lab environment.
@@ -53,7 +53,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="objectives"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/02-objectives.svg?v=bfce9deccd4d51cecf4b33d05740d4bb9869e609" alt="02 / Objectives" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/02-objectives.svg?v=8c8d811c412d0ab2bcdc7ae390e62dded42b7b30" alt="02 / Objectives" width="100%">
 </div>
 
 <div align="center">
@@ -64,7 +64,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="lab-environment"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/03-lab-environment.svg?v=ff251feaa944c4491c2bea9cee902ec5191b0887" alt="03 / Lab Environment" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/03-lab-environment.svg?v=1374b815344717e7ce711113371103b47627b6a3" alt="03 / Lab Environment" width="100%">
 </div>
 
 <div align="center">
@@ -75,7 +75,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="tools"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/04-tools-fixed.svg?v=f5f1d9c8dc848ff2273524590dbfef982086b110" alt="04 / Tools" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/04-tools-fixed.svg?v=e954fe8590a308adaf1790497f33e6086cb30404" alt="04 / Tools" width="100%">
 </div>
 
 <div align="center">
@@ -86,7 +86,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="methodology"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/05-methodology.svg?v=9e75c0186cc4" alt="05 / Methodology" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/05-methodology.svg?v=3fb7ddd2c8c2b7424020b7ef46ea683ae80b2d86" alt="05 / Methodology" width="100%">
 </div>
 
 <div align="center">
@@ -97,14 +97,14 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="walkthrough"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/06-walkthrough.svg?v=d0103426b89e3282" alt="06 / Walkthrough" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/06-walkthrough.svg?v=9096f4682c6dfff50f2d72ad08bc3323f9e8f180" alt="06 / Walkthrough" width="100%">
 </div>
 
 ---
 
 <a id="evidence"></a>
 <div align="center">
-  <img src="./assets/readme-banners/07-evidence.svg?v=20261216-1735" alt="07 / Evidence Archive" width="100%">
+  <img src="./assets/readme-banners/07-evidence.svg?v=c64ec47554c27af087b45c0ae68a71932320126d" alt="07 / Evidence Archive" width="100%">
 </div>
 
 Screenshots and supporting material are organized in the repository's **[`evidence/` directory](./evidence/)**.
@@ -117,7 +117,7 @@ For the expanded technical walkthrough, see **[`docs/methodology.md`](./docs/met
 
 <a id="results"></a>
 <div align="center">
-  <img src="./assets/readme-banners/08-results.svg?v=20261216-results-gallery-3d" alt="08 / Results" width="100%">
+  <img src="./assets/readme-banners/08-results.svg?v=4fe40d7c9fc312fdd627cd40b597b4cd3cd31147" alt="08 / Results" width="100%">
 </div>
 
 <div align="center">
