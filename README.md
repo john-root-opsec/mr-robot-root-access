@@ -121,74 +121,8 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="walkthrough"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/06-walkthrough.svg?v=0a96ff10cdb048a158261449e4ef32567cf94214" alt="06 / Walkthrough" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/ui/methodology-workflow-table.svg?v=e026541fe950" alt="Methodology workflow: nine stages from reconnaissance to CTF completion" width="100%">
 </div>
-
-### 01 — Network reconnaissance
-
-**Objective:** Confirm connectivity and identify exposed services.
-
-**Tooling:** OpenVPN, ping, Nmap.
-
-Connected to the TryHackMe network and confirmed reachability of the lab target. Nmap identified accessible SSH and HTTP(S) services in the observed scan. The results guided the subsequent enumeration.
-
-### 02 — Web enumeration
-
-**Objective:** Identify accessible paths and application entry points.
-
-**Tooling:** Gobuster.
-
-Directory discovery identified WordPress-related paths and other web resources. Findings were treated as leads for manual validation, not as vulnerabilities by themselves.
-
-### 03 — HTTP traffic inspection
-
-**Objective:** Understand the login request and corresponding server response.
-
-**Tooling:** Burp Suite Community.
-
-The browser's HTTP traffic was inspected through Burp Suite. The captured history included a POST request to `/wp-login.php`, its submitted parameters, and the HTTP response.
-
-### 04 — WordPress assessment
-
-**Objective:** Collect security-relevant information about the WordPress application.
-
-**Tooling:** WPScan.
-
-WPScan was used to enumerate the installation and review information exposed by the application. Authentication testing was conducted within the authorized CTF scope.
-
-### 05 — Initial shell access
-
-**Objective:** Establish the initial system context.
-
-**Tooling:** Netcat and Linux command-line utilities.
-
-A shell session was established with the lab host. Basic system-identification commands were used to inspect the session context. The initial shell operated with restricted privileges.
-
-### 06 — Linux enumeration
-
-**Objective:** Understand local users, permissions, files, and privilege boundaries.
-
-Reviewed local users, home directories, file permissions, password-hash material, and available executables to identify potential privilege boundaries.
-
-### 07 — Password-hash auditing
-
-**Objective:** Audit recovered hash material as part of the CTF workflow.
-
-**Tooling:** John the Ripper.
-
-John the Ripper was used to test the recovered hash against candidate material. Sensitive credentials and reusable secrets are intentionally excluded from this repository.
-
-### 08 — Privilege escalation
-
-**Objective:** Identify and validate a path from the restricted account to root.
-
-**Finding:** An Nmap binary with SUID permissions.
-
-Enumeration revealed an Nmap executable with SUID permissions. Its interactive functionality was investigated and provided the privilege-escalation path used to obtain root-level access in the intentionally vulnerable machine.
-
-### 09 — CTF completion
-
-The three keys were retrieved and submitted to TryHackMe. The room accepted the keys and the exercise was completed.
 
 ---
 
