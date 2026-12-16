@@ -93,7 +93,7 @@
 
 <!-- Single wide smoked-glass diagonal reflection with a soft pale specular core -->
 <g clip-path="url(#bannerClip)" pointer-events="none">
- <path d="M-330 0H-105L155 176H-70Z" fill="url(#reflection)" opacity=".92">
+ <path d="M-305 0H-135L125 176H-45Z" fill="url(#reflection)" opacity=".92">
   <animateTransform attributeName="transform" type="translate" values="-430 0;1600 0" dur="19s" repeatCount="indefinite"/>
  </path>
 </g>
