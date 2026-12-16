@@ -117,7 +117,7 @@ For the expanded technical walkthrough, see **[`docs/methodology.md`](./docs/met
 
 <a id="results"></a>
 <div align="center">
-  <img src="./assets/readme-banners/08-results.svg?v=20261216-08-redesign" alt="08 / Results" width="100%">
+  <img src="./assets/readme-banners/08-results.svg?v=20261216-results-gallery-3d" alt="08 / Results" width="100%">
 </div>
 
 <div align="center">
