@@ -26,7 +26,7 @@
     <td width="50%" align="center"><a href="#tools"><img src="./assets/ui/navigation/04-tools.svg?v=795e80e04811836a2724f2811bdf080aaa84ecef" alt="04 Tools and Technologies" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="#methodology"><img src="./assets/ui/navigation/05-methodology.svg?v=fce71b754280148ea5bbb69fcdd8d5a1da5e3bf3" alt="05 Methodology" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#methodology"><img src="./assets/ui/navigation/05-methodology.svg?v=9e75c0186cc4" alt="05 Methodology" width="100%"></a></td>
     <td width="50%" align="center"><a href="#walkthrough"><img src="./assets/ui/navigation/06-walkthrough.svg?v=0a96ff10cdb048a158261449e4ef32567cf94214" alt="06 Walkthrough" width="100%"></a></td>
   </tr>
   <tr>
