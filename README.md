@@ -18,20 +18,20 @@
 
 <table>
   <tr>
-    <td width="50%" align="center"><a href="#overview"><img src="./assets/ui/navigation/01-overview.svg?v=16f4ba58335ad6336c19837ef2f5318e5af8eb84" alt="01 Overview" width="100%"></a></td>
-    <td width="50%" align="center"><a href="#objectives"><img src="./assets/ui/navigation/02-objectives.svg?v=1efb33c3aecbc886bde0156e2275c7a9e769d47b" alt="02 Objectives" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#overview"><img src="./assets/ui/navigation/01-overview.svg?v=f3e03cab438e419a24b45959be4845a488dd2e63" alt="01 Overview" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#objectives"><img src="./assets/ui/navigation/02-objectives.svg?v=5110c558825f867d8de2da0ccf0d44a761cf3cce" alt="02 Objectives" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="#lab-environment"><img src="./assets/ui/navigation/03-lab-environment.svg?v=db56746b8f55d6632540f06846799a42d08ac31e" alt="03 Lab Environment" width="100%"></a></td>
-    <td width="50%" align="center"><a href="#tools"><img src="./assets/ui/navigation/04-tools.svg?v=f13912a57a6700beedca8fff46047f31aa9b0480" alt="04 Tools and Technologies" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#lab-environment"><img src="./assets/ui/navigation/03-lab-environment.svg?v=06255b9472a6fcd12028f042e15ecf1f4dc2831e" alt="03 Lab Environment" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#tools"><img src="./assets/ui/navigation/04-tools.svg?v=7bc154bc892aa6fbdb4cd1bb1e2771cf17ff1ab4" alt="04 Tools and Technologies" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="#methodology"><img src="./assets/ui/navigation/05-methodology.svg?v=57a90a0737a19c1ca96639ed1484ba275fb3ccbe" alt="05 Methodology" width="100%"></a></td>
-    <td width="50%" align="center"><a href="#walkthrough"><img src="./assets/ui/navigation/06-walkthrough.svg?v=950d41a1c2dda5d1a9d1c7c0698bd05dffe0c1d6" alt="06 Walkthrough" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#methodology"><img src="./assets/ui/navigation/05-methodology.svg?v=238027447c486681f2b0568990885af4758de050" alt="05 Methodology" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#walkthrough"><img src="./assets/ui/navigation/06-walkthrough.svg?v=32737499befe79bcd7c38dbdbcbe724d2c7964ed" alt="06 Walkthrough" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="#evidence"><img src="./assets/ui/navigation/07-evidence.svg?v=d2e666e6eb43ceabbc64c9f92fbed08075af68b6" alt="07 Practical Evidence" width="100%"></a></td>
-    <td width="50%" align="center"><a href="#results"><img src="./assets/ui/navigation/08-results.svg?v=5304ca2075d0e3c1789adefab9c9eb3df7d87d5b" alt="08 Results" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#evidence"><img src="./assets/ui/navigation/07-evidence.svg?v=595e148673d8b1e72b73dd594dfd0390dbca7418" alt="07 Practical Evidence" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#results"><img src="./assets/ui/navigation/08-results.svg?v=92b99daa07cad1cb411f4631fce83a8cf5dffb5c" alt="08 Results" width="100%"></a></td>
   </tr>
 </table>
 
