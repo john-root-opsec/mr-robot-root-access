@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Methodology workflow — Mr. Robot Root Access</title>
+<desc id="desc">Nine methodology stages from reconnaissance through CTF completion, arranged in three rows with directional arrows, in a dimensional crimson and obsidian interface.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#100409"/><stop offset=".5" stop-color="#08070b"/><stop offset="1" stop-color="#030407"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff788a"/><stop offset=".2" stop-color="#a51a35"/><stop offset=".55" stop-color="#390a16"/><stop offset=".82" stop-color="#bd2440"/><stop offset="1" stop-color="#ff8798"/></linearGradient>
+ <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#35111d"/><stop offset=".16" stop-color="#1d0b13"/><stop offset=".55" stop-color="#10090f"/><stop offset="1" stop-color="#230a13"/></linearGradient>
+ <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff8f9"/><stop offset=".5" stop-color="#eadde1"/><stop offset="1" stop-color="#ad969e"/></linearGradient>
+ <linearGradient id="arrowMetal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6e1427"/><stop offset=".5" stop-color="#1c0911"/><stop offset="1" stop-color="#08070b"/></linearGradient>
+ <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9d142e" stop-opacity="0"/><stop offset=".42" stop-color="#bd2946" stop-opacity=".12"/><stop offset=".52" stop-color="#ffe8ec" stop-opacity=".27"/><stop offset=".62" stop-color="#a81935" stop-opacity=".12"/><stop offset="1" stop-color="#9d142e" stop-opacity="0"/></linearGradient>
+ <radialGradient id="ambient"><stop stop-color="#8d1028" stop-opacity=".27"/><stop offset="1" stop-color="#050407" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-15%" y="-25%" width="130%" height="165%"><feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feOffset dy="4" result="o"/><feComponentTransfer in="o"><feFuncA type="linear" slope=".72"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="textShadow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5" result="b"/><feOffset dy="1" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <clipPath id="clip"><rect x="3" y="3" width="1194" height="334" rx="17"/></clipPath>
+</defs>
+<rect width="1200" height="340" rx="19" fill="#020204"/>
+<rect x="3" y="3" width="1194" height="334" rx="17" fill="url(#bg)" stroke="#310914" stroke-width="3"/>
+<rect x="9" y="9" width="1182" height="322" rx="14" fill="none" stroke="url(#edge)" stroke-width="1.8"/>
+<rect x="16" y="16" width="1168" height="308" rx="10" fill="none" stroke="#7b1429" stroke-opacity=".72"/>
+<g clip-path="url(#clip)">
+ <ellipse cx="590" cy="170" rx="680" ry="240" fill="url(#ambient)"/>
+ <path d="M-150 0H-82L340 340H272Z" fill="url(#reflection)" opacity=".68"><animateTransform attributeName="transform" type="translate" values="-420 0;1560 0" dur="16s" repeatCount="indefinite"/></path>
+ <g transform="translate(22 22)">
+ <rect x="0" y="4" width="360" height="84" rx="9" fill="#010204" stroke="#260711" stroke-width="3" filter="url(#shadow)"/>
+ <rect x="2" y="1" width="356" height="82" rx="8" fill="url(#card)" stroke="url(#edge)" stroke-width="1.7"/>
+ <rect x="7" y="6" width="346" height="72" rx="6" fill="none" stroke="#a51a35" stroke-opacity=".65" stroke-width="1"/>
+ <path d="M14 9H345" stroke="#ffd5da" stroke-opacity=".22" stroke-width="1"/>
+ <path d="M14 73H345" stroke="#e42b49" stroke-opacity=".48" stroke-width="1"/>
+ <path d="M15 16H55" stroke="#ff6379" stroke-opacity=".65" stroke-width="1.2"/>
+ <text x="180" y="35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="800" letter-spacing="1.4" fill="url(#steel)" filter="url(#textShadow)">01</text>
+ <text x="180" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="1.05" fill="#f1e7ea">RECONNAISSANCE</text>
+ <path d="M338 12L346 20L338 28" fill="none" stroke="#ff8fa0" stroke-width="1.2" opacity=".55"/>
+ </g>
+<g transform="translate(410 22)">
+ <rect x="0" y="4" width="360" height="84" rx="9" fill="#010204" stroke="#260711" stroke-width="3" filter="url(#shadow)"/>
+ <rect x="2" y="1" width="356" height="82" rx="8" fill="url(#card)" stroke="url(#edge)" stroke-width="1.7"/>
+ <rect x="7" y="6" width="346" height="72" rx="6" fill="none" stroke="#a51a35" stroke-opacity=".65" stroke-width="1"/>
+ <path d="M14 9H345" stroke="#ffd5da" stroke-opacity=".22" stroke-width="1"/>
+ <path d="M14 73H345" stroke="#e42b49" stroke-opacity=".48" stroke-width="1"/>
+ <path d="M15 16H55" stroke="#ff6379" stroke-opacity=".65" stroke-width="1.2"/>
+ <text x="180" y="35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="800" letter-spacing="1.4" fill="url(#steel)" filter="url(#textShadow)">02</text>
+ <text x="180" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="1.05" fill="#f1e7ea">WEB ENUMERATION</text>
+ <path d="M338 12L346 20L338 28" fill="none" stroke="#ff8fa0" stroke-width="1.2" opacity=".55"/>
+ </g>
+<g transform="translate(798 22)">
+ <rect x="0" y="4" width="360" height="84" rx="9" fill="#010204" stroke="#260711" stroke-width="3" filter="url(#shadow)"/>
+ <rect x="2" y="1" width="356" height="82" rx="8" fill="url(#card)" stroke="url(#edge)" stroke-width="1.7"/>
+ <rect x="7" y="6" width="346" height="72" rx="6" fill="none" stroke="#a51a35" stroke-opacity=".65" stroke-width="1"/>
+ <path d="M14 9H345" stroke="#ffd5da" stroke-opacity=".22" stroke-width="1"/>
+ <path d="M14 73H345" stroke="#e42b49" stroke-opacity=".48" stroke-width="1"/>
+ <path d="M15 16H55" stroke="#ff6379" stroke-opacity=".65" stroke-width="1.2"/>
+ <text x="180" y="35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="800" letter-spacing="1.4" fill="url(#steel)" filter="url(#textShadow)">03</text>
+ <text x="180" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="1.05" fill="#f1e7ea">HTTP ANALYSIS</text>
+ <path d="M338 12L346 20L338 28" fill="none" stroke="#ff8fa0" stroke-width="1.2" opacity=".55"/>
+ </g>
+<g transform="translate(22 126)">
+ <rect x="0" y="4" width="360" height="84" rx="9" fill="#010204" stroke="#260711" stroke-width="3" filter="url(#shadow)"/>
+ <rect x="2" y="1" width="356" height="82" rx="8" fill="url(#card)" stroke="url(#edge)" stroke-width="1.7"/>
+ <rect x="7" y="6" width="346" height="72" rx="6" fill="none" stroke="#a51a35" stroke-opacity=".65" stroke-width="1"/>
+ <path d="M14 9H345" stroke="#ffd5da" stroke-opacity=".22" stroke-width="1"/>
+ <path d="M14 73H345" stroke="#e42b49" stroke-opacity=".48" stroke-width="1"/>
+ <path d="M15 16H55" stroke="#ff6379" stroke-opacity=".65" stroke-width="1.2"/>
+ <text x="180" y="35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="800" letter-spacing="1.4" fill="url(#steel)" filter="url(#textShadow)">04</text>
+ <text x="180" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="1.05" fill="#f1e7ea">WORDPRESS</text>
+ <path d="M338 12L346 20L338 28" fill="none" stroke="#ff8fa0" stroke-width="1.2" opacity=".55"/>
+ </g>
+<g transform="translate(410 126)">
+ <rect x="0" y="4" width="360" height="84" rx="9" fill="#010204" stroke="#260711" stroke-width="3" filter="url(#shadow)"/>
+ <rect x="2" y="1" width="356" height="82" rx="8" fill="url(#card)" stroke="url(#edge)" stroke-width="1.7"/>
+ <rect x="7" y="6" width="346" height="72" rx="6" fill="none" stroke="#a51a35" stroke-opacity=".65" stroke-width="1"/>
+ <path d="M14 9H345" stroke="#ffd5da" stroke-opacity=".22" stroke-width="1"/>
+ <path d="M14 73H345" stroke="#e42b49" stroke-opacity=".48" stroke-width="1"/>
+ <path d="M15 16H55" stroke="#ff6379" stroke-opacity=".65" stroke-width="1.2"/>
+ <text x="180" y="35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="800" letter-spacing="1.4" fill="url(#steel)" filter="url(#textShadow)">05</text>
+ <text x="180" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="1.05" fill="#f1e7ea">INITIAL ACCESS</text>
+ <path d="M338 12L346 20L338 28" fill="none" stroke="#ff8fa0" stroke-width="1.2" opacity=".55"/>
+ </g>
+<g transform="translate(798 126)">
+ <rect x="0" y="4" width="360" height="84" rx="9" fill="#010204" stroke="#260711" stroke-width="3" filter="url(#shadow)"/>
+ <rect x="2" y="1" width="356" height="82" rx="8" fill="url(#card)" stroke="url(#edge)" stroke-width="1.7"/>
+ <rect x="7" y="6" width="346" height="72" rx="6" fill="none" stroke="#a51a35" stroke-opacity=".65" stroke-width="1"/>
+ <path d="M14 9H345" stroke="#ffd5da" stroke-opacity=".22" stroke-width="1"/>
+ <path d="M14 73H345" stroke="#e42b49" stroke-opacity=".48" stroke-width="1"/>
+ <path d="M15 16H55" stroke="#ff6379" stroke-opacity=".65" stroke-width="1.2"/>
+ <text x="180" y="35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="800" letter-spacing="1.4" fill="url(#steel)" filter="url(#textShadow)">06</text>
+ <text x="180" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="1.05" fill="#f1e7ea">LINUX ENUMERATION</text>
+ <path d="M338 12L346 20L338 28" fill="none" stroke="#ff8fa0" stroke-width="1.2" opacity=".55"/>
+ </g>
+<g transform="translate(22 230)">
+ <rect x="0" y="4" width="360" height="84" rx="9" fill="#010204" stroke="#260711" stroke-width="3" filter="url(#shadow)"/>
+ <rect x="2" y="1" width="356" height="82" rx="8" fill="url(#card)" stroke="url(#edge)" stroke-width="1.7"/>
+ <rect x="7" y="6" width="346" height="72" rx="6" fill="none" stroke="#a51a35" stroke-opacity=".65" stroke-width="1"/>
+ <path d="M14 9H345" stroke="#ffd5da" stroke-opacity=".22" stroke-width="1"/>
+ <path d="M14 73H345" stroke="#e42b49" stroke-opacity=".48" stroke-width="1"/>
+ <path d="M15 16H55" stroke="#ff6379" stroke-opacity=".65" stroke-width="1.2"/>
+ <text x="180" y="35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="800" letter-spacing="1.4" fill="url(#steel)" filter="url(#textShadow)">07</text>
+ <text x="180" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="1.05" fill="#f1e7ea">HASH AUDITING</text>
+ <path d="M338 12L346 20L338 28" fill="none" stroke="#ff8fa0" stroke-width="1.2" opacity=".55"/>
+ </g>
+<g transform="translate(410 230)">
+ <rect x="0" y="4" width="360" height="84" rx="9" fill="#010204" stroke="#260711" stroke-width="3" filter="url(#shadow)"/>
+ <rect x="2" y="1" width="356" height="82" rx="8" fill="url(#card)" stroke="url(#edge)" stroke-width="1.7"/>
+ <rect x="7" y="6" width="346" height="72" rx="6" fill="none" stroke="#a51a35" stroke-opacity=".65" stroke-width="1"/>
+ <path d="M14 9H345" stroke="#ffd5da" stroke-opacity=".22" stroke-width="1"/>
+ <path d="M14 73H345" stroke="#e42b49" stroke-opacity=".48" stroke-width="1"/>
+ <path d="M15 16H55" stroke="#ff6379" stroke-opacity=".65" stroke-width="1.2"/>
+ <text x="180" y="35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="800" letter-spacing="1.4" fill="url(#steel)" filter="url(#textShadow)">08</text>
+ <text x="180" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="1.05" fill="#f1e7ea">PRIVILEGE ESCALATION</text>
+ <path d="M338 12L346 20L338 28" fill="none" stroke="#ff8fa0" stroke-width="1.2" opacity=".55"/>
+ </g>
+<g transform="translate(798 230)">
+ <rect x="0" y="4" width="360" height="84" rx="9" fill="#010204" stroke="#260711" stroke-width="3" filter="url(#shadow)"/>
+ <rect x="2" y="1" width="356" height="82" rx="8" fill="url(#card)" stroke="url(#edge)" stroke-width="1.7"/>
+ <rect x="7" y="6" width="346" height="72" rx="6" fill="none" stroke="#a51a35" stroke-opacity=".65" stroke-width="1"/>
+ <path d="M14 9H345" stroke="#ffd5da" stroke-opacity=".22" stroke-width="1"/>
+ <path d="M14 73H345" stroke="#e42b49" stroke-opacity=".48" stroke-width="1"/>
+ <path d="M15 16H55" stroke="#ff6379" stroke-opacity=".65" stroke-width="1.2"/>
+ <text x="180" y="35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="800" letter-spacing="1.4" fill="url(#steel)" filter="url(#textShadow)">09</text>
+ <text x="180" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="1.05" fill="#f1e7ea">CTF COMPLETION</text>
+ <path d="M338 12L346 20L338 28" fill="none" stroke="#ff8fa0" stroke-width="1.2" opacity=".55"/>
+ </g>
+ <g transform="translate(396 65)"><circle r="14" fill="#09070b" stroke="#701327" stroke-width="1.4"/><circle r="11" fill="url(#arrowMetal)" stroke="#c02b45" stroke-opacity=".7"/><path d="M-5 0H5M1 -4L6 0L1 4" fill="none" stroke="#f5dfe4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(784 65)"><circle r="14" fill="#09070b" stroke="#701327" stroke-width="1.4"/><circle r="11" fill="url(#arrowMetal)" stroke="#c02b45" stroke-opacity=".7"/><path d="M-5 0H5M1 -4L6 0L1 4" fill="none" stroke="#f5dfe4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(396 169)"><circle r="14" fill="#09070b" stroke="#701327" stroke-width="1.4"/><circle r="11" fill="url(#arrowMetal)" stroke="#c02b45" stroke-opacity=".7"/><path d="M-5 0H5M1 -4L6 0L1 4" fill="none" stroke="#f5dfe4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(784 169)"><circle r="14" fill="#09070b" stroke="#701327" stroke-width="1.4"/><circle r="11" fill="url(#arrowMetal)" stroke="#c02b45" stroke-opacity=".7"/><path d="M-5 0H5M1 -4L6 0L1 4" fill="none" stroke="#f5dfe4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(396 273)"><circle r="14" fill="#09070b" stroke="#701327" stroke-width="1.4"/><circle r="11" fill="url(#arrowMetal)" stroke="#c02b45" stroke-opacity=".7"/><path d="M-5 0H5M1 -4L6 0L1 4" fill="none" stroke="#f5dfe4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(784 273)"><circle r="14" fill="#09070b" stroke="#701327" stroke-width="1.4"/><circle r="11" fill="url(#arrowMetal)" stroke="#c02b45" stroke-opacity=".7"/><path d="M-5 0H5M1 -4L6 0L1 4" fill="none" stroke="#f5dfe4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+ <path d="M24 318H1176" stroke="#9d1932" stroke-opacity=".68"/>
+ <path d="M30 20H160M1040 20H1170" stroke="#ff8192" stroke-opacity=".26"/>
+</g>
+<rect x="21" y="21" width="1158" height="298" rx="8" fill="none" stroke="#ff9aa8" stroke-opacity=".1"/>
+</svg>
