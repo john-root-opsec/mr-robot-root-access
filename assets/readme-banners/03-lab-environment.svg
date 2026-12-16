@@ -51,9 +51,9 @@
 
 <g id="data-center-3d" filter="url(#shadow)">
  <!-- Left rack: a true angled side face, with six modules mapped to its plane. -->
- <path d="M846 57L927 36L943 47V143L927 153L846 128Z" fill="#08090d" stroke="#741626" stroke-width="1.4"/>
- <path d="M846 57L927 36V143L846 128Z" fill="#171a21" stroke="#b51b31" stroke-width="1.4"/>
- <path d="M853 64L920 46V135L853 119Z" fill="#080b10" stroke="#77727b" stroke-width="1"/>
+ <path d="M846 57L927 36L943 47V143L927 153L846 148Z" fill="#08090d" stroke="#741626" stroke-width="1.4"/>
+ <path d="M846 57L927 36V143L846 148Z" fill="#171a21" stroke="#b51b31" stroke-width="1.4"/>
+ <path d="M853 64L920 46V135L853 143Z" fill="#080b10" stroke="#77727b" stroke-width="1"/>
  <g>
  <g transform="matrix(.72,-.18,0,1,858,65)">
   <path d="M0 0H78V9H0Z" fill="#252832" stroke="#aaa5ad" stroke-width=".85"/>
@@ -116,8 +116,8 @@
  <path d="M940 48L1064 38V134L940 131Z" fill="#10131a" stroke="#55525c" stroke-width="1"/>
  <g>
  <g transform="matrix(1.27,-.105,0,1,938,49)">
-  <path d="M0 0H101V10.8H0Z" fill="#252832" stroke="#b5b0b8" stroke-width=".82"/>
-  <path d="M2.5 1.2H98.5V9.6H2.5Z" fill="#11151c" stroke="#55525c" stroke-width=".48"/>
+  <path d="M0 0H98V10.8H0Z" fill="#252832" stroke="#b5b0b8" stroke-width=".82"/>
+  <path d="M2.5 1.2H95.5V9.6H2.5Z" fill="#11151c" stroke="#55525c" stroke-width=".48"/>
   <path d="M7 3.2H55M7 5.2H55M7 7.2H55" stroke="#aeb0b9" stroke-opacity=".78" stroke-width=".72" stroke-dasharray=".75 1.9"/>
   <path d="M63 2.3H77V8.3H63Z" fill="#090b10" stroke="#454852" stroke-width=".42"/>
   <path d="M66 3.2H73" stroke="#717680" stroke-width=".55"/>
