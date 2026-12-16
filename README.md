@@ -39,7 +39,7 @@
 
 <a id="overview"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/01-overview.svg?v=7be979bfa46cb324465fdbf867cd182604e4f00f" alt="01 / Overview" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/01-overview.svg?v=ce6b8c2d2a98b557b9d56895365e11a1ec69c4a6" alt="01 / Overview" width="100%">
 </div>
 
 This repository documents my hands-on completion of the **Mr. Robot CTF** room on TryHackMe. It presents the methodology, tools, observations, and selected evidence from an authorized, intentionally vulnerable lab environment.
@@ -53,7 +53,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="objectives"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/02-objectives.svg?v=ab6dcb45b36b3ebbf784ed49c5c0e9404c7eb06b" alt="02 / Objectives" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/02-objectives.svg?v=8c8d811c412d0ab2bcdc7ae390e62dded42b7b30" alt="02 / Objectives" width="100%">
 </div>
 
 <div align="center">
@@ -64,7 +64,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="lab-environment"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/03-lab-environment.svg?v=04b6134dd7cfb6aa35608806591befb0d7c343b2" alt="03 / Lab Environment" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/03-lab-environment.svg?v=1374b815344717e7ce711113371103b47627b6a3" alt="03 / Lab Environment" width="100%">
 </div>
 
 <div align="center">
@@ -75,7 +75,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="tools"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/04-tools-fixed.svg?v=575c2aa3fd2a3115f446116f5052bc8462d578e2" alt="04 / Tools" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/04-tools-fixed.svg?v=e954fe8590a308adaf1790497f33e6086cb30404" alt="04 / Tools" width="100%">
 </div>
 
 <div align="center">
@@ -86,7 +86,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="methodology"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/05-methodology.svg?v=39e548ffed3cdd902aba4d524769d74a0d711e50" alt="05 / Methodology" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/05-methodology.svg?v=3fb7ddd2c8c2b7424020b7ef46ea683ae80b2d86" alt="05 / Methodology" width="100%">
 </div>
 
 <div align="center">
@@ -97,14 +97,14 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="walkthrough"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/06-walkthrough.svg?v=4d7afa1882608af6825f2a0c042c1732df425103" alt="06 / Walkthrough" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/06-walkthrough.svg?v=9096f4682c6dfff50f2d72ad08bc3323f9e8f180" alt="06 / Walkthrough" width="100%">
 </div>
 
 ---
 
 <a id="evidence"></a>
 <div align="center">
-  <img src="./assets/readme-banners/07-evidence.svg?v=f2dbbd467cb5ceac5ead5405eac862e1677ea16b" alt="07 / Evidence Archive" width="100%">
+  <img src="./assets/readme-banners/07-evidence.svg?v=c64ec47554c27af087b45c0ae68a71932320126d" alt="07 / Evidence Archive" width="100%">
 </div>
 
 Screenshots and supporting material are organized in the repository's **[`evidence/` directory](./evidence/)**.
@@ -117,7 +117,7 @@ For the expanded technical walkthrough, see **[`docs/methodology.md`](./docs/met
 
 <a id="results"></a>
 <div align="center">
-  <img src="./assets/readme-banners/08-results.svg?v=c3e6f8863851c3a9d5a9dc4e1f1c7dc5d17e92cd" alt="08 / Results" width="100%">
+  <img src="./assets/readme-banners/08-results.svg?v=4fe40d7c9fc312fdd627cd40b597b4cd3cd31147" alt="08 / Results" width="100%">
 </div>
 
 <div align="center">
