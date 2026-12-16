@@ -36,7 +36,7 @@
   </linearGradient>
   <pattern id="scanlines" width="4" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#fff" stroke-opacity=".035"/></pattern>
   <filter id="frameGlow" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <filter id="titleGlow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/><feColorMatrix in="blur" type="matrix" values="1 0 0 0 .45 0 0 0 0 .01 0 0 0 0 .08 0 0 0 .9 0" result="red"/><feMerge><feMergeNode in="red"/><feMergeNode in="SourceGraphic"/></filter>
+  <filter id="titleGlow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/><feColorMatrix in="blur" type="matrix" values="1 0 0 0 .45 0 0 0 0 .01 0 0 0 0 .08 0 0 0 .9 0" result="red"/><feMerge><feMergeNode in="red"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <clipPath id="insideFrame"><rect x="16" y="8" width="1568" height="174" rx="17"/></clipPath>
 </defs>
 <!-- Background and perimeter frame matched directly to hero.svg -->
