@@ -17,17 +17,17 @@
 <clipPath id="side-rack-module-1-clip"><path d="M862.68 63.61 L905.32 54.73 L905.32 66 L862.68 72.99Z"/></clipPath><clipPath id="side-rack-module-2-clip"><path d="M862.68 74.39 L905.32 67.69 L905.32 78.97 L862.68 83.76Z"/></clipPath><clipPath id="side-rack-module-3-clip"><path d="M862.68 85.16 L905.32 80.65 L905.32 91.93 L862.68 94.53Z"/></clipPath><clipPath id="side-rack-module-4-clip"><path d="M862.68 95.93 L905.32 93.61 L905.32 104.89 L862.68 105.3Z"/></clipPath><clipPath id="side-rack-module-5-clip"><path d="M862.68 106.7 L905.32 106.57 L905.32 117.85 L862.68 116.07Z"/></clipPath><clipPath id="side-rack-module-6-clip"><path d="M862.68 117.47 L905.32 119.54 L905.32 130.81 L862.68 126.85Z"/></clipPath><clipPath id="front-rack-module-1-clip"><path d="M951.26 46.11 L1068.74 37.43 L1068.74 49.46 L951.26 57.75Z"/></clipPath><clipPath id="front-rack-module-2-clip"><path d="M951.26 59.48 L1068.74 51.26 L1068.74 63.3 L951.26 71.12Z"/></clipPath><clipPath id="front-rack-module-3-clip"><path d="M951.26 72.86 L1068.74 65.09 L1068.74 77.13 L951.26 84.5Z"/></clipPath><clipPath id="front-rack-module-4-clip"><path d="M951.26 86.24 L1068.74 78.92 L1068.74 90.96 L951.26 97.88Z"/></clipPath><clipPath id="front-rack-module-5-clip"><path d="M951.26 99.62 L1068.74 92.75 L1068.74 104.79 L951.26 111.26Z"/></clipPath><clipPath id="front-rack-module-6-clip"><path d="M951.26 113 L1068.74 106.58 L1068.74 118.62 L951.26 124.64Z"/></clipPath><clipPath id="front-rack-module-7-clip"><path d="M951.26 126.37 L1068.74 120.42 L1068.74 132.45 L951.26 138.01Z"/></clipPath><clipPath id="sideRackFaceClip"><path d="M858 60L910 48L910 137L858 131Z"/></clipPath><clipPath id="frontRackFaceClip"><path d="M944 40L1076 30L1076 139L944 145Z"/></clipPath></defs>
 <rect width="1200" height="176" rx="14" fill="#000"/><rect x="3" y="3" width="1194" height="170" rx="13" fill="url(#bg)"/>
 <ellipse cx="620" cy="86" rx="560" ry="145" fill="url(#atmosphere)"></ellipse>
-<rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#microgrid)"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#scan)"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#vignette)"/>
+<rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#scan)"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#vignette)"/>
 <!-- Standardized machined perimeter: identical geometry and layered crimson bevels to 02 / OBJECTIVES -->
-<rect x="15" y="14" width="1170" height="148" rx="17" fill="none" stroke="#050507" stroke-width="9"/>
-<rect x="15" y="14" width="1170" height="148" rx="17" fill="none" stroke="url(#frame)" stroke-width="2.1"/>
-<rect x="22" y="21" width="1156" height="134" rx="13" fill="none" stroke="#6d101e" stroke-width="1.15"/>
-<path d="M31 43V35Q31 27 40 27H1160Q1169 27 1169 36V43M31 133V141Q31 149 40 149H1160Q1169 149 1169 140V133" fill="none" stroke="#e32940" stroke-opacity=".78" stroke-width="1.4"/>
+
+
+
+
 <!-- Removed the two diagonal corner strokes as requested. -->
-<path d="M32 49H455M755 49H1168" stroke="#71101d" stroke-width=".8" opacity=".72"/>
-<path d="M40 30H470" stroke="#ff8993" stroke-opacity=".24" stroke-width="1"/>
+
+
 <!-- Removed the upper-left red corner accent to match 02 / OBJECTIVES. -->
-<path d="M42 67L67 47H94L111 30H690" fill="none" stroke="#c91b30" stroke-width="1.3"/>
+
 <circle cx="111" cy="30" r="3" fill="#ff4054" filter="url(#glow)"></circle>
 <g filter="url(#shadow)">
  <path d="M96 37L112 23H157L173 37V132L157 147H112L96 132Z" fill="#21060b" stroke="#fa3045" stroke-width="2.2"/>
@@ -36,9 +36,9 @@
  <path d="M110 45L120 38H149" fill="none" stroke="#ffc0c4" stroke-opacity=".6" stroke-width="1.2"/>
  <text x="134" y="105" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="900" fill="#fff" stroke="#5c0710" stroke-width="1.2">03</text>
 </g>
-<path d="M192 36L208 25H706" stroke="#9f1526" stroke-width="1.2"/>
+
 <text x="204" y="101" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="#160307" stroke="#190307" stroke-width="8" filter="url(#shadow)">LAB ENVIRONMENT</text>
-<text x="200" y="94" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="url(#steel)" stroke="#fff" stroke-opacity=".22" stroke-width=".7">LAB ENVIRONMENT</text>
+<text x="200" y="94" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="url(#redmetal)" stroke="#fff" stroke-opacity=".22" stroke-width=".7">LAB ENVIRONMENT</text>
 <path d="M204 111H700" stroke="#e51c34" stroke-width="2" filter="url(#glow)"/>
 <text x="204" y="132" font-family="monospace" font-size="12" letter-spacing="1.6" fill="#c18b91">FSOCIETY  //  KALI LINUX / TRYHACKME LAB  //  03</text>
 
@@ -125,5 +125,9 @@
 <path d="M35 152H1165" stroke="#f02134" stroke-opacity=".2" stroke-width="1">
  
 </path>
-<rect x="5" y="5" width="1190" height="166" rx="12" fill="none" stroke="#ff5365" stroke-opacity=".12"/>
+
+
+<!-- HERO-MATCHED MINIMAL PERIMETER -->
+<rect x="15" y="8" width="1170" height="160" rx="14" fill="none" stroke="url(#frame)" stroke-width="1.7"/>
+<path d="M31 37V22Q31 12 42 12H1158Q1169 12 1169 22V37M31 139V154Q31 164 42 164H1158Q1169 164 1169 154V139" fill="none" stroke="#b5122a" stroke-opacity=".72" stroke-width="1.6"/>
 </svg>
