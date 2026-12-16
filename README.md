@@ -90,38 +90,14 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 </div>
 
 <div align="center">
-
-  <table>
-    <tr>
-      <td align="center"><strong>01</strong><br>RECONNAISSANCE</td>
-      <td align="center">→</td>
-      <td align="center"><strong>02</strong><br>WEB ENUMERATION</td>
-      <td align="center">→</td>
-      <td align="center"><strong>03</strong><br>HTTP ANALYSIS</td>
-    </tr>
-    <tr>
-      <td align="center"><strong>04</strong><br>WORDPRESS</td>
-      <td align="center">→</td>
-      <td align="center"><strong>05</strong><br>INITIAL ACCESS</td>
-      <td align="center">→</td>
-      <td align="center"><strong>06</strong><br>LINUX ENUMERATION</td>
-    </tr>
-    <tr>
-      <td align="center"><strong>07</strong><br>HASH AUDITING</td>
-      <td align="center">→</td>
-      <td align="center"><strong>08</strong><br>PRIVILEGE ESCALATION</td>
-      <td align="center">→</td>
-      <td align="center"><strong>09</strong><br>CTF COMPLETION</td>
-    </tr>
-  </table>
-
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/ui/methodology-workflow-table.svg?v=e026541fe950" alt="Methodology workflow: nine stages from reconnaissance to CTF completion" width="100%">
 </div>
 
 ---
 
 <a id="walkthrough"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/ui/methodology-workflow-table.svg?v=e026541fe950" alt="Methodology workflow: nine stages from reconnaissance to CTF completion" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/06-walkthrough.svg?v=0a96ff10cdb048a158261449e4ef32567cf94214" alt="06 / Walkthrough" width="100%">
 </div>
 
 ---
