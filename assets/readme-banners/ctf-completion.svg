@@ -122,7 +122,8 @@
  </g>
 </g>
 <!-- Completion statement and preserved TryHackMe action -->
-<text x="800" y="357" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="900" letter-spacing=".4" fill="url(#steel)" filter="url(#glow)">CTF COMPLETED // ROOT-LEVEL ACCESS OBTAINED IN THE LAB</text>
+<text x="800" y="361" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="900" letter-spacing=".4" fill="#3b0610" stroke="#21030a" stroke-width="4" paint-order="stroke" filter="url(#shadow)">CTF COMPLETED // ROOT-LEVEL ACCESS OBTAINED IN THE LAB</text>
+<text x="800" y="357" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="900" letter-spacing=".4" fill="url(#ruby)" stroke="#ff8b9b" stroke-opacity=".82" stroke-width=".85" paint-order="stroke" filter="url(#glow)">CTF COMPLETED // ROOT-LEVEL ACCESS OBTAINED IN THE LAB</text>
 <g transform="translate(484 366)" filter="url(#shadow)">
  <rect width="632" height="42" rx="4" fill="#26050d" stroke="#ed294b" stroke-width="1.6"/>
  <rect x="4" y="4" width="224" height="34" rx="3" fill="#44464b" stroke="#85868b" stroke-opacity=".35"/>
