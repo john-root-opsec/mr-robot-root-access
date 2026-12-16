@@ -36,9 +36,7 @@
   <path d="M160 -8H171L232 84H221Z" fill="url(#reflectionCore)" opacity=".72"/>
   <path d="M166 -8H169L230 84H227Z" fill="#ffd4d8" opacity=".11" filter="url(#reflectionBlur)"/>
  </g>
- <g opacity=".45"><animateTransform attributeName="transform" type="translate" values="0 0;12 0;0 0" dur="18s" repeatCount="indefinite">
-  <path d="M142 -8H190L251 84H203Z" fill="#d95d70" opacity=".1"/>
- </animateTransform></g>
+ <g opacity=".45"><path d="M142 -8H190L251 84H203Z" fill="#d95d70" opacity=".1"/><animateTransform attributeName="transform" type="translate" values="0 0;12 0;0 0" dur="18s" repeatCount="indefinite"/></g>
 </g>
 <circle cx="416" cy="9" r="1.1" fill="#ff5365" opacity=".75"><animate attributeName="opacity" values=".3;.85;.3" dur="4s" repeatCount="indefinite"/></circle>
 </g></svg>
