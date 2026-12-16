@@ -6,7 +6,7 @@
 
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/ui/mission-file-index-restored.svg?v=0a27dff8ba32" alt="Documentation System — Mission File Index" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/ui/mission-file-index-restored.svg?v=c04004394ae4" alt="Documentation System — Mission File Index" width="100%">
 
 </div>
 
