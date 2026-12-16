@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-labelledby="title desc">
 <title id="title">02 / OBJECTIVES</title>
-<desc id="desc">MR. ROBOT mission objectives banner with a raised crimson metal number plate, polished steel typography, a dimensional rotating targeting instrument, static telemetry and a precision targeting instrument.</desc>
+<desc id="desc">MR. ROBOT mission objectives banner with a raised crimson metal number plate, polished steel typography and a realistic 3D Linux terminal with an animated holographic cube core.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#030303"/><stop offset=".42" stop-color="#100306"/><stop offset="1" stop-color="#020202"/></linearGradient>
   <radialGradient id="atmosphere"><stop offset="0" stop-color="#7d0a19" stop-opacity=".42"/><stop offset=".48" stop-color="#3b050d" stop-opacity=".18"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient>
@@ -34,6 +34,32 @@
   </filter>
   <clipPath id="bannerClip"><rect x="2" y="2" width="1196" height="172" rx="13"/></clipPath>
   <clipPath id="targetClip"><path d="M884 31L906 18H1124L1147 31V143L1128 156H902L884 143Z"/></clipPath>
+
+  <linearGradient id="terminalBody" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#343039"/><stop offset=".12" stop-color="#17171d"/><stop offset=".58" stop-color="#07080c"/><stop offset="1" stop-color="#19070c"/>
+  </linearGradient>
+  <linearGradient id="terminalBar" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#49434b"/><stop offset=".48" stop-color="#24232a"/><stop offset="1" stop-color="#101116"/>
+  </linearGradient>
+  <linearGradient id="terminalEdge" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ff7887"/><stop offset=".28" stop-color="#d51c36"/><stop offset=".72" stop-color="#5b0a17"/><stop offset="1" stop-color="#f04459"/>
+  </linearGradient>
+  <linearGradient id="cubeFace" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff6478" stop-opacity=".28"/><stop offset="1" stop-color="#7c071a" stop-opacity=".08"/>
+  </linearGradient>
+  <radialGradient id="cubeAura">
+    <stop offset="0" stop-color="#ff344f" stop-opacity=".36"/><stop offset=".55" stop-color="#b10b25" stop-opacity=".14"/><stop offset="1" stop-color="#4a0610" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="terminalShadow" x="-25%" y="-30%" width="160%" height="180%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feOffset in="b" dx="2" dy="4" result="o"/>
+    <feComponentTransfer in="o"><feFuncA type="linear" slope=".8"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="cubeBloom" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="terminalWindowClip"><path d="M820 35Q820 19 838 19H1140Q1158 19 1158 37V139Q1158 155 1140 155H837Q820 155 820 139Z"/></clipPath>
+
 </defs>
 
 <!-- Obsidian base, burgundy atmosphere and fine surface texture -->
@@ -81,64 +107,100 @@
 <path d="M200 113H520" stroke="#ff9ca5" stroke-opacity=".25" stroke-width=".7"/>
 <text x="202" y="133" font-family="monospace" font-size="11.5" letter-spacing="1.8" fill="#c59a9f">FSOCIETY  //  MISSION PARAMETERS &amp; VALIDATION  //  02</text>
 
-<!-- 3D targeting instrument: recessed chassis, machined rings and rotating reticle -->
-<g filter="url(#depth)">
-  <path d="M884 31L906 18H1124L1147 31V143L1128 156H902L884 143Z" fill="#050609" stroke="#7d1020" stroke-width="2"/>
-  <path d="M891 34L909 23H1120L1140 35V139L1125 150H906L891 139Z" fill="url(#glass)" stroke="#d21b36" stroke-width="1.5"/>
-  <path d="M899 39L914 29H1116L1132 39V134L1120 143H911L899 134Z" fill="none" stroke="#51101a" stroke-width="1"/>
-  <path d="M899 42H1132" stroke="#ff8590" stroke-opacity=".34" stroke-width="1"/>
-  <path d="M899 47H1132" stroke="#08090c" stroke-width="1"/>
-  <circle cx="913" cy="36" r="3" fill="#ff4058"/><circle cx="925" cy="36" r="3" fill="#a9162c"/><circle cx="937" cy="36" r="3" fill="#5a5960"/>
-  <g clip-path="url(#targetClip)">
-    <path d="M884 31H1147V156H884Z" fill="url(#glassShine)" opacity=".45"/>
-    <path d="M892 52H1138M892 123H1138" stroke="#50101b" stroke-width=".8"/>
-    <g transform="translate(1015 87)">
-      <circle r="54" fill="#09090d" fill-opacity=".65" stroke="#65101d" stroke-width="5"/>
-      <circle r="48" fill="none" stroke="#e42a43" stroke-width="1.8"/>
-      <circle r="39" fill="none" stroke="#9c1a2d" stroke-width="1"/>
-      <circle r="28" fill="none" stroke="#e42a43" stroke-width="1.5"/>
-      <circle r="15" fill="none" stroke="#f14b60" stroke-width="1.5"/>
-      <circle r="6" fill="#d51b35" stroke="#ff9ba5" stroke-width="1.2"/>
-      <path d="M-64 0H64M0 -64V64M-45 -45L45 45M45 -45L-45 45" stroke="#e62a43" stroke-opacity=".34" stroke-width="1"/>
-      <path d="M-55 -55H-39M55 55H39M55 -55H39M-55 55H-39" stroke="#ff6a79" stroke-width="2.4"/>
-      <g fill="none" stroke="#ff8b96" stroke-width="2.2" filter="url(#redGlow)">
-        <path d="M0 -48V-27M0 48V27M-48 0H-27M48 0H27"/>
-      </g>
-      <g transform="rotate(0)">
-        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="18s" repeatCount="indefinite"/>
-        <path d="M0 -52L7 -37L0 -31L-7 -37Z" fill="url(#redmetal)" stroke="#ffc0c6" stroke-width=".8"/>
-        <path d="M0 0L0 -52" stroke="#ff9ba5" stroke-opacity=".7" stroke-width="1"/>
-      </g>
-      <circle r="2.2" fill="#fff" filter="url(#redGlow)"/>
-    </g>
-    <!-- A slow, restrained scanning arc moves independently of the reticle -->
-    <g transform="rotate(0 1015 87)">
-      <animateTransform attributeName="transform" type="rotate" values="0 1015 87;360 1015 87" dur="12s" repeatCount="indefinite"/>
-      <path d="M1015 87L1015 34A53 53 0 0 1 1068 87Z" fill="#f02b45" opacity=".08">
-        <animate attributeName="opacity" values=".04;.13;.04" dur="3.6s" repeatCount="indefinite"/>
-      </path>
-      <path d="M1015 87L1015 34" stroke="#ff6678" stroke-width="1.5" opacity=".7" filter="url(#redGlow)"/>
-    </g>
-    <circle cx="1015" cy="87" r="63" fill="none" stroke="#e82c45" stroke-opacity=".16" stroke-dasharray="2 7">
-      
-    </circle>
+
+<!-- Realistic 3D Linux terminal with a holographic cube core -->
+<g filter="url(#terminalShadow)">
+  <!-- chassis shadow and machined outer shell -->
+  <path d="M811 39Q811 16 834 16H1142Q1167 16 1167 40V139Q1167 163 1142 163H834Q811 163 811 139Z"
+        fill="#030305" stroke="#390812" stroke-width="3"/>
+  <path d="M816 38Q816 21 836 21H1139Q1162 21 1162 41V138Q1162 158 1140 158H836Q816 158 816 138Z"
+        fill="url(#terminalBody)" stroke="url(#terminalEdge)" stroke-width="1.8"/>
+  <path d="M821 38Q821 26 837 26H1138Q1157 26 1157 42V47H821Z"
+        fill="url(#terminalBar)" stroke="#8d2635" stroke-width=".7"/>
+  <path d="M822 47H1156" stroke="#ff9aa4" stroke-opacity=".28" stroke-width=".8"/>
+  <!-- glass reflections -->
+  <path d="M829 28H1128L1147 35H842Z" fill="#fff" opacity=".035"/>
+  <path d="M823 51H1155V151H823Z" fill="url(#scanlines)" opacity=".7"/>
+  <g clip-path="url(#terminalWindowClip)">
+    <path d="M823 49H1156V152H823Z" fill="url(#grid)" opacity=".28"/>
+    <path d="M824 121H1156" stroke="#8c1528" stroke-opacity=".32" stroke-width=".7"/>
+    <path d="M824 145H1156" stroke="#ed334b" stroke-opacity=".14" stroke-width=".7"/>
+    <!-- faint glass highlight -->
+    <path d="M824 49H1154" stroke="#fff" stroke-opacity=".08" stroke-width="1"/>
   </g>
-  <path d="M896 48H934" stroke="#ff5267" stroke-width="1" opacity=".65"/>
-  <path d="M1090 144L1124 144L1138 133" fill="none" stroke="#d21b36" stroke-width="1.2"/>
-  <text x="904" y="62" font-family="monospace" font-size="7.5" letter-spacing="1" fill="#d17b86">TARGET LOCK</text>
-  <text x="904" y="72" font-family="monospace" font-size="7.5" letter-spacing="1" fill="#f0c1c6">ACTIVE / 02</text>
-  <text x="1128" y="62" text-anchor="end" font-family="monospace" font-size="7" fill="#9e6570">SYS 02.CTF</text>
-  <text x="1128" y="137" text-anchor="end" font-family="monospace" font-size="7" fill="#a66b75">OBJECTIVE MATRIX</text>
-  <circle cx="903" cy="61" r="2.2" fill="#ff3c54" filter="url(#redGlow)">
-    <animate attributeName="opacity" values=".45;1;.45" dur="1.8s" repeatCount="indefinite"/>
-    <animate attributeName="r" values="1.8;2.5;1.8" dur="1.8s" repeatCount="indefinite"/>
-  </circle>
-  <path d="M905 78H905" stroke="#ff5368" stroke-width="1.5">
-    
-  </path>
+  <!-- window controls and title -->
+  <circle cx="838" cy="34" r="3.4" fill="#ff4058"><animate attributeName="opacity" values=".75;1;.75" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="850" cy="34" r="3.1" fill="#a91a30"/>
+  <circle cx="862" cy="34" r="3.1" fill="#5c5961"/>
+  <path d="M1094 34H1106M1116 29V39M1125 29L1133 39M1133 29L1125 39" stroke="#c7bfc3" stroke-opacity=".72" stroke-width="1.1" fill="none"/>
+  <text x="878" y="37" font-family="monospace" font-size="8.4" font-weight="bold" fill="#e8e2e4">root@mr-robot:~</text>
+  <!-- command prompt and live cursor -->
+  <text x="835" y="63" font-family="monospace" font-size="8.6" font-weight="bold" fill="#ff4058">root@mr-robot:~#</text>
+  <text x="930" y="63" font-family="monospace" font-size="8.6" fill="#e8dfe2">objectives --list</text>
+  <rect x="1026" y="55" width="4.2" height="9" rx=".5" fill="#f12b45">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+  <!-- mission checklist -->
+  <g font-family="monospace" font-size="8.1">
+    <text x="835" y="82" fill="#ff5368">[✓]</text><text x="853" y="82" fill="#d9d1d4">Reconnaissance</text>
+    <text x="835" y="96" fill="#ff5368">[✓]</text><text x="853" y="96" fill="#d9d1d4">Exploitation</text>
+    <text x="835" y="110" fill="#b74a5b">[ ]</text><text x="853" y="110" fill="#b9aeb2">Privilege Escalation</text>
+    <text x="835" y="124" fill="#b74a5b">[ ]</text><text x="853" y="124" fill="#b9aeb2">Post-Exploitation</text>
+  </g>
+  <!-- compact activity waveform -->
+  <g fill="#ed2944" filter="url(#cubeBloom)">
+    <rect x="1082" y="53" width="2.2" height="8"><animate attributeName="height" values="5;10;5" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="56;51;56" dur="1.3s" repeatCount="indefinite"/></rect>
+    <rect x="1087" y="49" width="2.2" height="12"><animate attributeName="height" values="12;6;12" dur="1.7s" repeatCount="indefinite"/><animate attributeName="y" values="49;55;49" dur="1.7s" repeatCount="indefinite"/></rect>
+    <rect x="1092" y="52" width="2.2" height="9"><animate attributeName="height" values="7;12;7" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="54;49;54" dur="1.1s" repeatCount="indefinite"/></rect>
+    <rect x="1097" y="46" width="2.2" height="15"><animate attributeName="height" values="15;9;15" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="46;52;46" dur="1.5s" repeatCount="indefinite"/></rect>
+    <rect x="1102" y="51" width="2.2" height="10"><animate attributeName="height" values="8;13;8" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="53;48;53" dur="1.2s" repeatCount="indefinite"/></rect>
+    <rect x="1107" y="48" width="2.2" height="13"><animate attributeName="height" values="13;7;13" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y" values="48;54;48" dur="1.6s" repeatCount="indefinite"/></rect>
+    <rect x="1112" y="53" width="2.2" height="8"><animate attributeName="height" values="5;10;5" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="56;51;56" dur="1.4s" repeatCount="indefinite"/></rect>
+    <rect x="1117" y="47" width="2.2" height="14"><animate attributeName="height" values="14;8;14" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="47;53;47" dur="1.8s" repeatCount="indefinite"/></rect>
+    <rect x="1122" y="51" width="2.2" height="10"><animate attributeName="height" values="7;12;7" dur="1.25s" repeatCount="indefinite"/><animate attributeName="y" values="54;49;54" dur="1.25s" repeatCount="indefinite"/></rect>
+    <rect x="1127" y="49" width="2.2" height="12"><animate attributeName="height" values="12;6;12" dur="1.55s" repeatCount="indefinite"/><animate attributeName="y" values="49;55;49" dur="1.55s" repeatCount="indefinite"/></rect>
+    <rect x="1132" y="54" width="2.2" height="7"><animate attributeName="height" values="5;9;5" dur="1.35s" repeatCount="indefinite"/><animate attributeName="y" values="56;52;56" dur="1.35s" repeatCount="indefinite"/></rect>
+  </g>
+  <!-- holographic cube core: layered isometric wireframe, replacing the radar -->
+  <g>
+    <ellipse cx="1101" cy="113" rx="49" ry="30" fill="url(#cubeAura)">
+      <animate attributeName="opacity" values=".65;1;.65" dur="3.8s" repeatCount="indefinite"/>
+    </ellipse>
+    <path d="M1059 137H1148M1068 131L1102 144L1138 131" fill="none" stroke="#a51a30" stroke-opacity=".42" stroke-width=".7"/>
+    <g fill="url(#cubeFace)" stroke="#f13b55" stroke-width="1.05" stroke-linejoin="round" filter="url(#cubeBloom)">
+      <!-- rear elevated cube -->
+      <path d="M1101 79L1118 88L1101 98L1084 88Z"/>
+      <path d="M1084 88L1101 98V117L1084 107Z"/>
+      <path d="M1118 88L1101 98V117L1118 107Z"/>
+      <!-- left lower cube -->
+      <path d="M1081 103L1098 112L1081 122L1064 112Z"/>
+      <path d="M1064 112L1081 122V140L1064 130Z"/>
+      <path d="M1098 112L1081 122V140L1098 130Z"/>
+      <!-- right lower cube -->
+      <path d="M1121 103L1138 112L1121 122L1104 112Z"/>
+      <path d="M1104 112L1121 122V140L1104 130Z"/>
+      <path d="M1138 112L1121 122V140L1138 130Z"/>
+      <!-- central front cube -->
+      <path d="M1101 96L1118 105L1101 115L1084 105Z"/>
+      <path d="M1084 105L1101 115V134L1084 124Z"/>
+      <path d="M1118 105L1101 115V134L1118 124Z"/>
+    </g>
+    <path d="M1101 79V98M1101 115V134" stroke="#ff9ba7" stroke-opacity=".68" stroke-width=".8" filter="url(#cubeBloom)"/>
+    <circle cx="1101" cy="98" r="2" fill="#fff" filter="url(#cubeBloom)">
+      <animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <!-- soft holographic scan passing over the geometry -->
+    <path d="M1062 119H1140" stroke="#ff7183" stroke-opacity=".42" stroke-width=".8">
+      <animate attributeName="stroke-opacity" values=".08;.5;.08" dur="3.2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <!-- lower terminal status -->
+  <circle cx="837" cy="143" r="2.1" fill="#ff344d"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></circle>
+  <text x="846" y="146" font-family="monospace" font-size="6.5" letter-spacing=".7" fill="#b66c78">MISSION OBJECTIVES // 02</text>
+  <path d="M1120 146H1144" stroke="#ff5267" stroke-opacity=".55" stroke-width=".8"/>
 </g>
 
-<!-- Restrained motion: rotating target pointer, scanning radar ray and pulsing status indicators. -->
+<!-- Restrained motion: blinking terminal cursor, live activity waveform and pulsing holographic cube core. -->
 <!-- Fine perimeter glint and lower edge illumination -->
 <path d="M35 24H250" stroke="#ff8b96" stroke-width="1" opacity=".18"/>
 <path d="M35 152H1165" stroke="#f02134" stroke-opacity=".2" stroke-width="1">
