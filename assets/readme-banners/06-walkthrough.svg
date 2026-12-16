@@ -47,7 +47,7 @@
  <!-- Title and subtitle: typography scale copied from TOOLS system -->
  
  <text x="246" y="126" font-family="Arial,Helvetica,sans-serif" font-size="67" font-weight="900" letter-spacing="2.2" fill="#160308" stroke="#080205" stroke-width="8" paint-order="stroke" filter="url(#shadow)">WALKTHROUGH</text>
- <text x="242" y="119" font-family="Arial,Helvetica,sans-serif" font-size="67" font-weight="900" letter-spacing="2.2" fill="url(#redmetal)" stroke="#fff" stroke-opacity=".28" stroke-width="1" paint-order="stroke">WALKTHROUGH</text>
+ <text x="242" y="119" font-family="Arial,Helvetica,sans-serif" font-size="67" font-weight="900" letter-spacing="2.2" fill="url(#ruby)" stroke="#fff" stroke-opacity=".28" stroke-width="1" paint-order="stroke">WALKTHROUGH</text>
  <text x="245" y="153" font-family="monospace" font-size="15" letter-spacing="2.1" fill="#c7a2a8">FSOCIETY // ENUMERATION TO ROOT CONTEXT // 06</text>
  <path d="M244 166H920" stroke="#350810" stroke-width="4" opacity=".8"/>
  <path d="M244 164H920" stroke="#e72b45" stroke-width="2.4" filter="url(#redGlow)"/>
