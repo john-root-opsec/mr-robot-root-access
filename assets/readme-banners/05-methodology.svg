@@ -98,11 +98,4 @@
  </path>
 </g>
 <rect x="5" y="5" width="1190" height="166" rx="12" fill="none" stroke="#ff5365" stroke-opacity=".12"/>
-</svg<!-- Wide diagonal smoked-glass reflection, with a visible but soft ivory-pink specular core -->
-<g clip-path="url(#bannerClip)" pointer-events="none">
- <path d="M-300 0H-105L155 176H-40Z" fill="url(#reflection)" opacity=".96">
-  <animateTransform attributeName="transform" type="translate" values="-420 0;1580 0" dur="17s" repeatCount="indefinite"/>
- </path>
-</g>
-<rect x="5" y="5" width="1190" height="166" rx="12" fill="none" stroke="#ff5365" stroke-opacity=".12"/>
 </svg>
