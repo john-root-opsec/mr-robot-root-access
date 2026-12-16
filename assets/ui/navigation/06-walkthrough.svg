@@ -6,14 +6,14 @@
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#390711"/><stop offset=".42" stop-color="#21040b"/><stop offset="1" stop-color="#090306"/></linearGradient>
 <linearGradient id="redLine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6e0a1b" stop-opacity=".2"/><stop offset=".5" stop-color="#f02b45" stop-opacity=".92"/><stop offset="1" stop-color="#7d0a19" stop-opacity=".22"/></linearGradient>
 <linearGradient id="glassSweep" x1="0" y1="0" x2="1" y2="0">
- <stop offset="0" stop-color="#8d1428" stop-opacity="0"/>
- <stop offset=".18" stop-color="#a91b32" stop-opacity=".08"/>
- <stop offset=".43" stop-color="#c94a60" stop-opacity=".19"/>
- <stop offset=".53" stop-color="#e7a0aa" stop-opacity=".24"/>
- <stop offset=".63" stop-color="#b92b43" stop-opacity=".16"/>
- <stop offset=".84" stop-color="#7d0a19" stop-opacity=".07"/>
- <stop offset="1" stop-color="#7d0a19" stop-opacity="0"/>
-</linearGradient>
+  <stop offset="0" stop-color="#7b1022" stop-opacity="0"/>
+  <stop offset=".20" stop-color="#9d1b30" stop-opacity=".10"/>
+  <stop offset=".38" stop-color="#c64a5e" stop-opacity=".24"/>
+  <stop offset=".49" stop-color="#f4dce0" stop-opacity=".42"/>
+  <stop offset=".56" stop-color="#e7aeb7" stop-opacity=".30"/>
+  <stop offset=".72" stop-color="#a51d34" stop-opacity=".16"/>
+  <stop offset="1" stop-color="#650817" stop-opacity="0"/>
+ </linearGradient>
 <linearGradient id="type" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#e8dfe1"/><stop offset="1" stop-color="#a99da1"/></linearGradient>
 <filter id="softShadow" x="-20%" y="-40%" width="140%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="2.4" result="b"/><feOffset dy="2" result="o"/><feComponentTransfer><feFuncA type="linear" slope=".7"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <filter id="iconGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="1.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -24,9 +24,8 @@
  <path d="M0 0H430V76H0Z" fill="#7d0a19" opacity=".08"/>
  <path d="M0 3H430M0 7H430M0 68H430M0 72H430" stroke="url(#redLine)" stroke-width=".8"/>
  <path d="M0 12H430M0 64H430" stroke="#e52b43" stroke-opacity=".24" stroke-width=".6"/>
- <path d="M-25 -14H34L130 90H71Z" fill="url(#glassSweep)" opacity=".88">
-  <animateTransform attributeName="transform" type="translate" values="0 0;12 0;0 0" dur="13s" repeatCount="indefinite"/>
-  <animate attributeName="opacity" values=".72;.9;.72" dur="13s" repeatCount="indefinite"/>
+ <path d="M218 -18H264L350 94H304Z" fill="url(#glassSweep)" opacity=".82">
+  <animateTransform attributeName="transform" type="translate" values="-330 0;330 0" dur="19s" repeatCount="indefinite"/>
  </path>
  <path d="M0 37H430" stroke="#ff334d" stroke-opacity=".2" stroke-width=".7"/>
  <path d="M0 38H430" stroke="#f6b1ba" stroke-opacity=".045" stroke-width=".5"/>
