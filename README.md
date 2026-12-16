@@ -122,17 +122,8 @@ For the expanded technical walkthrough, see **[`docs/methodology.md`](./docs/met
 
 <div align="center">
 
-  <p>
-    <img src="https://img.shields.io/badge/INITIAL_ACCESS-OBTAINED-167C3A?style=for-the-badge" alt="Initial access obtained">
-    <img src="https://img.shields.io/badge/PRIVILEGE_ESCALATION-ROOT-167C3A?style=for-the-badge" alt="Root access">
-    <img src="https://img.shields.io/badge/CTF_KEYS-3_RECOVERED-167C3A?style=for-the-badge" alt="Three keys recovered">
-    <img src="https://img.shields.io/badge/ROOM-COMPLETED-167C3A?style=for-the-badge" alt="Room completed">
-  </p>
-
-  **CTF COMPLETED // ROOT-LEVEL ACCESS OBTAINED IN THE LAB**
-
   <a href="https://tryhackme.com/room/mrrobot">
-    <img src="https://img.shields.io/badge/OPEN_LAB-TRYHACKME_MR_ROBOT-B5121B?style=for-the-badge&logo=tryhackme&logoColor=white" alt="Open TryHackMe Mr Robot room">
+    <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/ctf-completion.svg?v=40c1e0e8f099" alt="Initial access obtained. Privilege escalation: root. Three CTF keys recovered. Room completed. CTF completed: root-level access obtained in the lab. Open lab: TryHackMe Mr Robot." width="100%">
   </a>
 
 </div>
