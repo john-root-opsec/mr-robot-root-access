@@ -77,6 +77,7 @@
  </g>
  <!-- Floating dimensional crimson cube, matching the TOOLS banner -->
  <g transform="translate(1042 25)" filter="url(#shadow)">
+  <g transform="scale(.8)">
   <animateTransform attributeName="transform" type="translate" additive="sum"
    values="0 0;0 -8;0 0;0 6;0 0" keyTimes="0;.25;.5;.75;1"
    dur="3.8s" repeatCount="indefinite" calcMode="spline"
@@ -90,6 +91,7 @@
   <path d="M7 17L24 27" stroke="#ffb2bb" stroke-opacity=".8" stroke-width="1.5"/>
   <path d="M29 5L45 13" stroke="#fff" stroke-opacity=".45" stroke-width="1.1"/>
   <path d="M29 31V55" stroke="#ff687b" stroke-opacity=".22" stroke-width="1"/>
+  </g>
  </g>
  <!-- Terminal side telemetry -->
  <path d="M1552 81H1568M1552 88H1568M1552 95H1562" stroke="#9e2637" stroke-width="1"/>
