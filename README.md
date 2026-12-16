@@ -56,14 +56,9 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
   <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/02-objectives.svg?v=312ac4720b0f9d91a409912013aa89eeb074f7fa" alt="02 / Objectives" width="100%">
 </div>
 
-- [x] Identify the target and enumerate exposed services.
-- [x] Discover web resources and application entry points.
-- [x] Inspect HTTP requests and responses with Burp Suite.
-- [x] Enumerate the WordPress installation with WPScan.
-- [x] Establish and inspect an initial shell session.
-- [x] Review Linux users, permissions, hashes, and binaries.
-- [x] Identify and validate a privilege-escalation path.
-- [x] Retrieve the three CTF keys and complete the room.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/ui/objectives-checklist.svg?v=bd397b077834c5a069eba9e7ce3b786b09226926" alt="Mission objectives — all eight objectives completed" width="100%">
+</div>
 
 ---
 
