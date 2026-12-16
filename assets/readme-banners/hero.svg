@@ -90,7 +90,6 @@
 <g clip-path="url(#centerArea)">
   <text x="800" y="231" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="116" font-weight="900" letter-spacing="2" fill="#3b030b" stroke="#3b030b" stroke-width="15" filter="url(#titleShadow)">MR. ROBOT</text>
   <text x="800" y="219" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="116" font-weight="900" letter-spacing="2" fill="url(#metalRed)" stroke="#ff7a86" stroke-width="1.8" filter="url(#softGlow)">MR. ROBOT</text>
-  <path d="M505 252H1095" stroke="#a90d22" stroke-width="2" opacity=".78"/>
   <text x="800" y="329" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800" letter-spacing="8" fill="url(#metalSilver)" filter="url(#titleShadow)">ROOT ACCESS</text>
   <text x="800" y="383" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" letter-spacing="2.2" fill="#e5dfe1">PENETRATION TESTING  /  LINUX PRIVILEGE ESCALATION</text>
 </g>
