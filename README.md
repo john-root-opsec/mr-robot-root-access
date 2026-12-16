@@ -67,14 +67,9 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
   <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/03-lab-environment.svg?v=da563fecdc0ec5fae538c90216a9e6d5b1ad8978" alt="03 / Lab Environment" width="100%">
 </div>
 
-| ITEM | DETAILS |
-|:---|:---|
-| **Platform** | TryHackMe |
-| **Room** | Mr. Robot CTF |
-| **Attacker environment** | Kali Linux |
-| **Target environment** | TryHackMe lab machine |
-| **Assessment type** | Network and web enumeration, Linux post-exploitation |
-| **Scope** | Authorized, intentionally vulnerable CTF environment |
+<div align="center">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/ui/lab-environment-specs.svg?v=5db01851bcfc" alt="Lab environment technical profile — TryHackMe, Mr. Robot CTF, Kali Linux, assessment type and authorized scope" width="100%">
+</div>
 
 ---
 
