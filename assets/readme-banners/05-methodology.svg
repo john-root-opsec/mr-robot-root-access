@@ -11,7 +11,7 @@
  <radialGradient id="atmosphere"><stop stop-color="#8f1026" stop-opacity=".32"/><stop offset=".58" stop-color="#450914" stop-opacity=".16"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
  <radialGradient id="nodeCore"><stop stop-color="#ffb6bd"/><stop offset=".28" stop-color="#f13a51"/><stop offset=".7" stop-color="#8c0c20"/><stop offset="1" stop-color="#21050b"/></radialGradient>
  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#9d1728" stroke-opacity=".15" stroke-width=".65"/></pattern>
- <radialGradient id="vignette"><stop offset="0" stop-color="#4a0b18" stop-opacity=".2"/><stop offset="1" stop-color="#000" stop-opacity=".82"/></radialGradient>
+ <radialGradient id="vignette"><stop offset="0" stop-color="#4a0b18" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".8"/></radialGradient>
  <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#fff" stroke-opacity=".035"/></pattern>
  <clipPath id="bannerClip"><rect x="3" y="3" width="1194" height="170" rx="13"/></clipPath>
  <clipPath id="networkClip"><rect x="824" y="17" width="326" height="126" rx="8"/></clipPath>
@@ -43,7 +43,6 @@
  <path d="M97 37L112 25H150L165 38V134L151 147H111L97 134Z" fill="url(#redmetal)" stroke="#ffabb2" stroke-width="1.2"/>
  <path d="M103 41L115 30H147L159 41V131L149 141H113L103 131Z" fill="none" stroke="#5b0714" stroke-width="1.6"/>
  <path d="M106 43L116 35H146" fill="none" stroke="#ffe1e4" stroke-opacity=".72" stroke-width="1.2"/>
- <path d="M97 37L112 25H150L165 38" fill="none" stroke="#fff" stroke-opacity=".34" stroke-width=".7"/>
  <path d="M103 129L113 139H149L159 129" fill="none" stroke="#ff7180" stroke-opacity=".35" stroke-width="1"/>
  <text x="134" y="105" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="900" fill="#fff" stroke="#5c0710" stroke-width="1.2">05</text>
 </g>
@@ -53,7 +52,7 @@
 <text x="204" y="101" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="#160307" stroke="#190307" stroke-width="8" filter="url(#shadow)">METHODOLOGY</text>
 <text x="200" y="94" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="url(#steel)" stroke="#fff" stroke-opacity=".22" stroke-width=".7">METHODOLOGY</text>
 <path d="M204 111H700" stroke="#e51c34" stroke-width="2" filter="url(#glow)"/>
-<path d="M204 113H700" stroke="#ff9aa4" stroke-opacity=".24" stroke-width=".65"/>
+<path d="M204 114H700" stroke="#ff9aa4" stroke-opacity=".2" stroke-width=".65"/>
 <text x="204" y="132" font-family="monospace" font-size="11" letter-spacing="1.8" fill="#c18b91">FSOCIETY  //  CONTROLLED ASSESSMENT FLOW  //  05</text>
 
 <!-- Recessed glass technical bay housing the original six-node methodology flow -->
@@ -99,10 +98,9 @@
 <!-- Single wide smoked-glass diagonal reflection with a soft pale specular core -->
 <g clip-path="url(#bannerClip)" pointer-events="none">
  <path d="M-280 0H-185L75 176H-20Z" fill="url(#reflection)" opacity=".92">
-  <animateTransform attributeName="transform" type="translate" values="-430 0;1600 0" dur="10s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate" values="-430 0;1600 0" dur="8s" repeatCount="indefinite"/>
  </path>
 </g>
 <rect x="5" y="5" width="1190" height="166" rx="12" fill="none" stroke="#ff5365" stroke-opacity=".12"/>
-<text x="1168" y="154" text-anchor="end" font-family="monospace" font-size="7" letter-spacing="1.1" fill="#8f3542" opacity=".82">MR_ROBOT // ROOT_ACCESS</text>
 <!-- XML validation marker: complete standalone SVG -->
 </svg>
