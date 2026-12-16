@@ -35,8 +35,6 @@
     <stop offset="1" stop-color="#ff8b9d" stop-opacity="0"/>
   </linearGradient>
   <pattern id="scanlines" width="4" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#fff" stroke-opacity=".035"/></pattern>
-  <filter id="frameGlow" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <filter id="titleGlow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/><feColorMatrix in="blur" type="matrix" values="1 0 0 0 .45 0 0 0 0 .01 0 0 0 0 .08 0 0 0 .9 0" result="red"/><feMerge><feMergeNode in="red"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <clipPath id="insideFrame"><rect x="16" y="8" width="1568" height="174" rx="17"/></clipPath>
 </defs>
 <!-- Background and perimeter frame matched directly to hero.svg -->
@@ -54,10 +52,10 @@
   <path d="M40 58V43Q40 34 51 34H1549Q1560 34 1560 43V58" fill="none" stroke="#ff3d5b" stroke-opacity=".58" stroke-width="1.8"/>
   <path d="M52 137H1548M52 145H1548" stroke="#a9253d" stroke-opacity=".42" stroke-width="1"/>
   <path d="M72 94H420M1180 94H1528" stroke="#b91635" stroke-opacity=".55" stroke-width="1.5"/>
-  <circle cx="66" cy="94" r="3.2" fill="#ff405e" filter="url(#titleGlow)"/><circle cx="1534" cy="94" r="3.2" fill="#ff405e" filter="url(#titleGlow)"/>
+  <circle cx="66" cy="94" r="3.2" fill="#ff405e"/><circle cx="1534" cy="94" r="3.2" fill="#ff405e"/>
   <text x="800" y="119" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="3.2" fill="#27030a" stroke="#5f0718" stroke-width="2.2" paint-order="stroke">MISSION FILE INDEX</text>
   <text x="800" y="116" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="3.2" fill="#690817" opacity=".95">MISSION FILE INDEX</text>
-  <text x="800" y="113" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="3.2" fill="url(#rubyFace)" stroke="url(#rubyEdge)" stroke-width="1.25" paint-order="stroke" filter="url(#titleGlow)">MISSION FILE INDEX</text>
+  <text x="800" y="113" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="3.2" fill="url(#rubyFace)" stroke="url(#rubyEdge)" stroke-width="1.25" paint-order="stroke">MISSION FILE INDEX</text>
   <text x="800" y="109" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="3.2" fill="none" stroke="#ffd1d8" stroke-opacity=".58" stroke-width=".55">MISSION FILE INDEX</text>
   <text x="800" y="77" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="800" letter-spacing="5.4" fill="url(#silverText)">DOCUMENTATION SYSTEM</text>
   <!-- Divider between the two title lines removed as requested. -->
