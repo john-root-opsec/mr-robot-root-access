@@ -30,8 +30,6 @@
   <rect x="16" y="8" width="1568" height="174" fill="url(#ambient)"/>
   <rect x="16" y="8" width="1568" height="174" fill="url(#scanlines)"/>
   <path d="M40 58V43Q40 34 51 34H1549Q1560 34 1560 43V58" fill="none" stroke="#ff3d5b" stroke-opacity=".58" stroke-width="1.8"/>
-  <path d="M42 38H510" stroke="#ff3655" stroke-opacity=".68" stroke-width="2.2"/>
-  <path d="M42 40H510" stroke="#ffb4be" stroke-opacity=".32" stroke-width=".7"/>
   <path d="M52 137H1548M52 145H1548" stroke="#a9253d" stroke-opacity=".42" stroke-width="1"/>
   <path d="M72 94H420M1180 94H1528" stroke="#b91635" stroke-opacity=".55" stroke-width="1.5"/>
   <circle cx="66" cy="94" r="3.2" fill="#ff405e" filter="url(#titleGlow)"/><circle cx="1534" cy="94" r="3.2" fill="#ff405e" filter="url(#titleGlow)"/>
