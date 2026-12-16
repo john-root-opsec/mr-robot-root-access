@@ -15,21 +15,21 @@
  <radialGradient id="vignette"><stop offset="0" stop-color="#4a0b18" stop-opacity=".2"/><stop offset="1" stop-color="#000" stop-opacity=".82"/></radialGradient>
 </defs>
 <rect width="1200" height="176" rx="12" fill="#000"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#bg)"/>
-<rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#scan)"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#vignette)"/>
+<rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#grid)"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#scan)"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#vignette)"/>
 <ellipse cx="620" cy="86" rx="560" ry="145" fill="url(#atmosphere)"></ellipse>
 <!-- Matching precision-machined perimeter used by the Objectives banner -->
-
-
-
-
+<rect x="15" y="14" width="1170" height="148" rx="17" fill="none" stroke="#050507" stroke-width="9"/>
+<rect x="15" y="14" width="1170" height="148" rx="17" fill="none" stroke="url(#frame)" stroke-width="2.1"/>
+<rect x="22" y="21" width="1156" height="134" rx="13" fill="none" stroke="#6d101e" stroke-width="1.15"/>
+<path d="M31 43V35Q31 27 40 27H1160Q1169 27 1169 36V43M31 133V141Q31 149 40 149H1160Q1169 149 1169 140V133" fill="none" stroke="#e32940" stroke-opacity=".78" stroke-width="1.4"/>
 <!-- Removed only the two diagonal corner strokes as requested. -->
-
-
+<path d="M32 49H455M755 49H1168" stroke="#71101d" stroke-width=".8" opacity=".72"/>
+<path d="M40 30H470" stroke="#ff8993" stroke-opacity=".24" stroke-width="1"/>
 
 <path d="M111 30H705" fill="none" stroke="#c91b30" stroke-width="1.3"/><circle cx="111" cy="30" r="3" fill="#ff4054" filter="url(#glow)"></circle>
 <g filter="url(#shadow)"><path d="M91 34L108 20H153L172 35V137L154 153H108L91 137Z" fill="#070609" stroke="#f13a50" stroke-width="2.4"/><path d="M97 37L112 25H150L165 38V134L151 147H111L97 134Z" fill="url(#redmetal)" stroke="#ffabb2" stroke-width="1.2"/><path d="M103 41L115 30H147L159 41V131L149 141H113L103 131Z" fill="none" stroke="#5b0714" stroke-width="1.6"/><path d="M106 43L116 35H146" fill="none" stroke="#ffe1e4" stroke-opacity=".72" stroke-width="1.2"/><text x="134" y="105" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="900" fill="#fff" stroke="#5c0710" stroke-width="1.2">01</text></g>
 <path d="M208 25H706" stroke="#9f1526" stroke-width="1.2"/>
-<text x="204" y="101" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="#160307" stroke="#190307" stroke-width="8" filter="url(#shadow)">OVERVIEW</text><text x="200" y="94" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="url(#redmetal)" stroke="#fff" stroke-opacity=".22" stroke-width=".7">OVERVIEW</text>
+<text x="204" y="101" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="#160307" stroke="#190307" stroke-width="8" filter="url(#shadow)">OVERVIEW</text><text x="200" y="94" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="url(#steel)" stroke="#fff" stroke-opacity=".22" stroke-width=".7">OVERVIEW</text>
 <path d="M204 111H700" stroke="#e51c34" stroke-width="2" filter="url(#glow)"/><text x="204" y="132" font-family="monospace" font-size="11" letter-spacing="1.8" fill="#c18b91">FSOCIETY  //  SECURITY OPERATIONS  //  01</text>
 <g transform="translate(826 14) scale(1 .92)" filter="url(#shadow)">
  <path d="M12 7L270 0L286 10V139L273 150H0V18Z" fill="#050609" stroke="#6e101d" stroke-width="2"/><path d="M0 18L12 7L270 0L286 10V137L273 148H0Z" fill="#101116" stroke="#e52b43" stroke-width="2"/>
@@ -47,10 +47,6 @@
 </g>
 <!-- Static banner: all animated reflections and motion effects removed. -->
 <!-- Removed footer label that collided with the lower perimeter stroke. --><path d="M35 152H1165" stroke="#f02134" stroke-opacity=".2" stroke-width="1"></path>
+<rect x="5" y="5" width="1190" height="166" rx="12" fill="none" stroke="#ff5365" stroke-opacity=".12"/>
 
-
-
-<!-- HERO-MATCHED MINIMAL PERIMETER -->
-<rect x="15" y="8" width="1170" height="160" rx="14" fill="none" stroke="url(#frame)" stroke-width="1.7"/>
-<path d="M31 37V22Q31 12 42 12H1158Q1169 12 1169 22V37M31 139V154Q31 164 42 164H1158Q1169 164 1169 154V139" fill="none" stroke="#b5122a" stroke-opacity=".72" stroke-width="1.6"/>
 </svg>
