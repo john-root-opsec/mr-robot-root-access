@@ -1,125 +1,153 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="470" viewBox="0 0 1600 470" role="img" aria-labelledby="title desc">
-<title id="title">08 — Root Access Results</title>
-<desc id="desc">Initial access obtained, privilege escalation to root, three CTF keys recovered, room completed, root-level access obtained in the lab, and a link to the TryHackMe Mr Robot room.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="390" viewBox="0 0 1600 390" role="img" aria-labelledby="title desc">
+<title id="title">CTF COMPLETED — MR. ROBOT ROOT ACCESS RESULTS</title>
+<desc id="desc">Final results: initial access obtained, privilege escalation to root, three CTF keys recovered, room completed, and root-level access obtained in the authorized lab. Open the TryHackMe Mr Robot room.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#16040a"/><stop offset=".48" stop-color="#26050d"/><stop offset="1" stop-color="#080407"/></linearGradient>
- <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff8799"/><stop offset=".28" stop-color="#ed2447"/><stop offset=".72" stop-color="#a40d2b"/><stop offset="1" stop-color="#39050e"/></linearGradient>
- <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff9cac"/><stop offset=".22" stop-color="#f52b50"/><stop offset=".58" stop-color="#a60928"/><stop offset="1" stop-color="#3a0612"/></linearGradient>
- <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#25272d"/><stop offset=".16" stop-color="#080a0e"/><stop offset=".55" stop-color="#17191f"/><stop offset="1" stop-color="#030406"/></linearGradient>
- <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#e5dce0"/><stop offset="1" stop-color="#8f858b"/></linearGradient>
- <linearGradient id="redText" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff9aaa"/><stop offset=".35" stop-color="#ff3157"/><stop offset="1" stop-color="#8b0924"/></linearGradient>
- <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff2349" stop-opacity="0"/><stop offset=".38" stop-color="#ff3158" stop-opacity=".13"/><stop offset=".49" stop-color="#ff9eae" stop-opacity=".48"/><stop offset=".52" stop-color="#fff" stop-opacity=".68"/><stop offset=".57" stop-color="#ff3158" stop-opacity=".2"/><stop offset="1" stop-color="#ff2349" stop-opacity="0"/></linearGradient>
- <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/><feOffset in="b" dy="6" result="o"/><feComponentTransfer in="o"><feFuncA type="linear" slope=".72"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="redGlow" x="-50%" y="-70%" width="200%" height="240%"><feGaussianBlur stdDeviation="7" result="b"/><feColorMatrix in="b" type="matrix" values="1 0 0 0 .45 0 0 0 0 0 0 0 0 .08 0 0 0 0 .8 0" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#020203"/><stop offset=".48" stop-color="#16050a"/><stop offset="1" stop-color="#030304"/></linearGradient>
+ <radialGradient id="amb"><stop stop-color="#761020" stop-opacity=".38"/><stop offset="1" stop-color="#160308" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ruby" x2="0" y2="1"><stop stop-color="#ffb0b8"/><stop offset=".13" stop-color="#ff5268"/><stop offset=".42" stop-color="#e51c3c"/><stop offset=".72" stop-color="#85091d"/><stop offset="1" stop-color="#26040b"/></linearGradient>
+ <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#ff9ba7"/><stop offset=".38" stop-color="#b91b32"/><stop offset="1" stop-color="#31050c"/></linearGradient>
+ <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#d8d5d8"/><stop offset=".52" stop-color="#f4e9eb"/><stop offset=".78" stop-color="#99949a"/><stop offset="1" stop-color="#4b4248"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#34343b"/><stop offset=".18" stop-color="#111217"/><stop offset=".72" stop-color="#050609"/><stop offset="1" stop-color="#260910"/></linearGradient>
+ <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff314b" stop-opacity="0"/><stop offset=".34" stop-color="#ff5368" stop-opacity=".12"/><stop offset=".5" stop-color="#ffe5e7" stop-opacity=".5"/><stop offset=".62" stop-color="#f12a45" stop-opacity=".16"/><stop offset="1" stop-color="#ff314b" stop-opacity="0"/></linearGradient>
+ <linearGradient id="tile" x2="0" y2="1"><stop stop-color="#30101a"/><stop offset=".55" stop-color="#101116"/><stop offset="1" stop-color="#050609"/></linearGradient>
+ <linearGradient id="green" x2="0" y2="1"><stop stop-color="#baffd1"/><stop offset=".35" stop-color="#36ed88"/><stop offset="1" stop-color="#087b43"/></linearGradient>
+ <pattern id="micro" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b21b34" stroke-opacity=".10" stroke-width=".7"/><circle cx="1" cy="1" r=".7" fill="#ff687a" opacity=".18"/></pattern>
+ <pattern id="scan" width="3" height="6" patternUnits="userSpaceOnUse"><path d="M0 .5H3" stroke="#fff" stroke-opacity=".035" stroke-width=".7"/></pattern>
+ <filter id="shadow" x="-30%" y="-35%" width="170%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/><feOffset in="blur" dx="5" dy="8" result="off"/><feColorMatrix in="off" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0" result="shade"/><feMerge><feMergeNode in="shade"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <filter id="beamGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
- <pattern id="scan" width="4" height="6" patternUnits="userSpaceOnUse"><path d="M0 1H4" stroke="#fff" stroke-opacity=".035"/></pattern>
- <clipPath id="frame"><rect x="12" y="12" width="1576" height="446" rx="24"/></clipPath>
+ <clipPath id="inside"><rect x="12" y="10" width="1576" height="370" rx="19"/></clipPath>
 </defs>
-<!-- Deep red chassis and layered illuminated frame -->
-<rect width="1600" height="470" rx="28" fill="#050407"/>
-<rect x="10" y="10" width="1580" height="450" rx="25" fill="url(#bg)" stroke="#5b0a1c" stroke-width="4"/>
-<rect x="17" y="17" width="1566" height="436" rx="22" fill="none" stroke="#f12b4d" stroke-opacity=".72" stroke-width="2"/>
-<rect x="25" y="25" width="1550" height="420" rx="18" fill="none" stroke="#ff7187" stroke-opacity=".25" stroke-width="1.5"/>
-<g clip-path="url(#frame)">
- <rect width="1600" height="470" fill="url(#scan)"/>
- <path d="M42 70V48Q42 34 58 34H1542Q1558 34 1558 48V70M42 400V422Q42 438 58 438H1542Q1558 438 1558 422V400" fill="none" stroke="#e52a4b" stroke-width="2" stroke-opacity=".65"/>
- <path d="M60 210H1540M60 220H1540" stroke="#7e1025" stroke-opacity=".22"/>
- <path d="M210 34H880M210 39H870" stroke="#fa3b5c" stroke-opacity=".5"/>
- <path d="M690 10L860 10L1180 460L1010 460Z" fill="#ff4d6b" opacity=".035"/>
+<!-- Obsidian chassis and illuminated multi-layer frame -->
+<rect x="4" y="4" width="1592" height="382" rx="23" fill="#010102" stroke="#24070e" stroke-width="3"/>
+<rect x="10" y="8" width="1580" height="374" rx="21" fill="url(#bg)" stroke="url(#edge)" stroke-width="2.5" filter="url(#shadow)"/>
+<rect x="19" y="17" width="1562" height="356" rx="17" fill="none" stroke="#9e172d" stroke-opacity=".72" stroke-width="1.5"/>
+<rect x="27" y="25" width="1546" height="340" rx="13" fill="none" stroke="#ed334d" stroke-opacity=".34"/>
+<g clip-path="url(#inside)">
+ <ellipse cx="790" cy="170" rx="730" ry="210" fill="url(#amb)"/>
+ <rect x="12" y="10" width="1576" height="370" fill="url(#micro)"/>
+ <rect x="12" y="10" width="1576" height="370" fill="url(#scan)"/>
+ <path d="M42 58V42Q42 30 56 30H1544Q1558 30 1558 44V62M42 326V344Q42 358 56 358H1544Q1558 358 1558 344V326" fill="none" stroke="#ff536b" stroke-opacity=".56" stroke-width="1.6"/>
+ <path d="M50 73L81 49H126L145 35H870M1245 35H1515" fill="none" stroke="#a81a31" stroke-opacity=".7" stroke-width="1.3"/>
+ <path d="M54 320H91M1508 320H1546" stroke="#ff536b" stroke-opacity=".42"/>
+ <path d="M690 10L860 10L1180 380L1010 380Z" fill="#ff4d6b" opacity=".035"/>
+ <circle cx="870" cy="35" r="2.2" fill="#ff536b" filter="url(#glow)"><animate attributeName="opacity" values=".35;1;.35" dur="2.8s" repeatCount="indefinite"/></circle>
 </g>
-<!-- Moving glass-like 3D reflection, behind all information -->
-<g clip-path="url(#frame)" pointer-events="none" opacity=".95">
- <g>
-  <animateTransform attributeName="transform" type="translate" values="-1100 0;1900 0" dur="6.2s" repeatCount="indefinite"/>
-  <path d="M-220 18L-80 18L300 458L160 458Z" fill="#ff2148" opacity=".24" filter="url(#beamGlow)"/>
-  <path d="M-220 18L-80 18L300 458L160 458Z" fill="url(#sweep)"/>
-  <path d="M-188 18L-174 18L206 458L192 458Z" fill="#fff" opacity=".22"/>
-  <path d="M-80 18L-73 18L307 458L300 458Z" fill="#ff91a2" opacity=".32"/>
- </g>
-</g>
-<!-- 08 dimensional badge -->
+<!-- 08 sculpted metallic badge -->
 <g filter="url(#shadow)">
- <path d="M106 48L132 25H174L200 48V178L174 202H132L106 178Z" fill="#050407" stroke="#f13a5a" stroke-width="3"/>
- <path d="M114 51L136 32H170L192 51V175L170 195H136L114 175Z" fill="url(#badge)" stroke="#ff8b9c" stroke-width="2"/>
- <path d="M122 56L140 40H166L184 56V170L166 187H140L122 170Z" fill="none" stroke="#ffb5c0" stroke-opacity=".72" stroke-width="1.5"/>
- <path d="M130 61L144 48H162L176 61V166L162 180H144L130 166Z" fill="none" stroke="#5c0618" stroke-width="2"/>
- <text x="153" y="132" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="900" fill="#fff" filter="url(#redGlow)">08</text>
+ <path d="M98 47L121 25H178L201 47V184L178 207H121L98 184Z" fill="#080306" stroke="#26060d" stroke-width="5"/>
+ <path d="M103 47L124 29H175L196 47V181L175 202H124L103 181Z" fill="url(#edge)" stroke="#ff687b" stroke-width="2.4"/>
+ <path d="M110 51L128 36H171L189 51V177L171 195H128L110 177Z" fill="url(#ruby)" stroke="#ffb0b9" stroke-width="1.2"/>
+ <path d="M116 55L132 42H167L183 55V173L167 189H132L116 173Z" fill="none" stroke="#4e0712" stroke-width="2"/>
+ <path d="M121 57L134 47H165L178 57" fill="none" stroke="#fff0f2" stroke-opacity=".72" stroke-width="1.2"/>
+ <text x="150" y="132" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700" fill="#fff" stroke="#6b0b1b" stroke-width="1.4" paint-order="stroke">08</text>
 </g>
-<!-- Main title and metadata -->
+<!-- Title block, matched to ROOT ACCESS banner -->
 <g font-family="Arial,Helvetica,sans-serif">
- <text x="242" y="111" font-size="52" font-weight="900" letter-spacing="1.3" fill="#3b0713" stroke="#3b0713" stroke-width="4" paint-order="stroke" filter="url(#shadow)">ROOT ACCESS // RESULTS</text>
- <text x="242" y="105" font-size="52" font-weight="900" letter-spacing="1.3" fill="url(#silver)" filter="url(#redGlow)">ROOT ACCESS // RESULTS</text>
- <path d="M244 129H918" stroke="#f02a4d" stroke-width="2" stroke-opacity=".85"/>
- <path d="M244 133H918" stroke="#ff8b9b" stroke-width=".7" stroke-opacity=".35"/>
- <text x="244" y="159" font-size="15" letter-spacing="3.2" fill="#b9a4ab">FSOCIETY // CTF COMPLETION // 08</text>
+ <text x="242" y="112" font-size="51" font-weight="900" letter-spacing="1.3" fill="#160308" stroke="#080205" stroke-width="8" paint-order="stroke" filter="url(#shadow)">CTF COMPLETED</text>
+ <text x="242" y="105" font-size="51" font-weight="900" letter-spacing="1.3" fill="url(#steel)" stroke="#fff" stroke-opacity=".28" stroke-width="1" paint-order="stroke">CTF COMPLETED</text>
+ <path d="M244 126H920" stroke="#350810" stroke-width="4" opacity=".8"/>
+ <path d="M244 124H920" stroke="#e72b45" stroke-width="2.4" filter="url(#glow)"/>
+ <path d="M244 128H920" stroke="#ff9aa6" stroke-opacity=".28" stroke-width=".7"/>
+ <text x="245" y="153" font-family="monospace" font-size="13" letter-spacing="1.7" fill="#c7a2a8">FSOCIETY  //  ROOT-LEVEL ACCESS VERIFIED  //  08</text>
 </g>
-<!-- Right-side terminal panel and 3D achievement icons -->
+<!-- Right glass results console with animated 3D achievement icons -->
 <g filter="url(#shadow)">
- <path d="M1050 48L1074 27H1510L1538 50V184L1512 207H1074L1050 185Z" fill="#050407" stroke="#e52b4d" stroke-width="3"/>
- <path d="M1060 52L1080 36H1505L1527 55V180L1507 198H1080L1060 181Z" fill="url(#metal)" stroke="#ff687f" stroke-width="1.8"/>
- <path d="M1070 61H1517" stroke="#f33a5a" stroke-opacity=".45"/>
- <circle cx="1081" cy="49" r="4" fill="#ff3157"/><circle cx="1097" cy="49" r="4" fill="#a80c2a"/><circle cx="1113" cy="49" r="4" fill="#55565d"/>
+ <path d="M1068 42L1090 25H1524L1547 43V187L1527 205H1068Z" fill="#050609" stroke="#21070d" stroke-width="4"/>
+ <path d="M1075 43L1094 30H1519L1540 46V183L1523 198H1075Z" fill="url(#edge)" stroke="#f04a60" stroke-width="1.7"/>
+ <path d="M1082 48L1100 34H1511L1530 49V179L1513 195H1082Z" fill="url(#glass)" stroke="#ff8794" stroke-opacity=".7" stroke-width="1.1"/>
+ <path d="M1092 40H1511" stroke="#fff" stroke-opacity=".23" stroke-width="1.1"/>
+ <circle cx="1100" cy="51" r="4" fill="#ff334e" filter="url(#glow)"><animate attributeName="opacity" values=".45;1;.45" dur="2.1s" repeatCount="indefinite"/></circle>
+ <circle cx="1116" cy="51" r="4" fill="#9d1a2b"/><circle cx="1132" cy="51" r="4" fill="#55454a"/>
 </g>
-<!-- Console icon: root terminal -->
-<g transform="translate(1080 78)" filter="url(#redGlow)">
- <rect width="91" height="91" rx="8" fill="#10070b" stroke="#9c1832" stroke-width="3"/>
- <rect x="6" y="6" width="79" height="79" rx="5" fill="none" stroke="#ff4665" stroke-opacity=".7"/>
- <path d="M20 31L33 44L20 57M40 57H66" fill="none" stroke="#ff4265" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M14 14H77" stroke="#ff9cac" stroke-opacity=".4"/>
+<!-- terminal icon, with subtle floating motion -->
+<g>
+ <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 2;0 0" keyTimes="0;.25;.5;.75;1" dur="4.2s" repeatCount="indefinite"/>
+ <g transform="translate(1100 78)" filter="url(#glow)">
+  <rect x="-4" y="-4" width="91" height="91" rx="7" fill="#050407" stroke="#641321" stroke-width="4"/>
+  <rect width="83" height="83" rx="4" fill="url(#tile)" stroke="#f0445c" stroke-width="1.5"/>
+  <path d="M6 15H77" stroke="#d64b60" stroke-opacity=".8"/>
+  <path d="M21 34L31 43L21 52M38 52H62" fill="none" stroke="#ff6077" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
 </g>
-<!-- Shield check icon -->
-<g transform="translate(1188 78)" filter="url(#shadow)">
- <rect width="91" height="91" rx="8" fill="#10070b" stroke="#9c1832" stroke-width="3"/>
- <path d="M45 12L73 21V45Q70 67 45 79Q20 67 17 45V21Z" fill="#082417" stroke="#1eb866" stroke-width="2.5"/>
- <path d="M31 45L41 55L61 34" fill="none" stroke="#4aff9a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" filter="url(#redGlow)"/>
+<!-- shield icon, subtly counter-moving -->
+<g>
+ <animateTransform attributeName="transform" type="translate" values="0 0;0 2;0 0;0 -2;0 0" keyTimes="0;.25;.5;.75;1" dur="3.7s" repeatCount="indefinite"/>
+ <g transform="translate(1205 78)" filter="url(#shadow)">
+  <rect x="-4" y="-4" width="91" height="91" rx="7" fill="#050407" stroke="#641321" stroke-width="4"/>
+  <rect width="83" height="83" rx="4" fill="url(#tile)" stroke="#f0445c" stroke-width="1.5"/>
+  <path d="M41.5 8L70 16V44Q67 64 41.5 75Q16 64 13 44V16Z" fill="#07140d" stroke="#16884c" stroke-width="2.4"/>
+  <path d="M27 41L38 52L57 31" fill="none" stroke="url(#green)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+ </g>
 </g>
-<!-- Award medal icon -->
-<g transform="translate(1296 78)" filter="url(#shadow)">
- <rect width="91" height="91" rx="8" fill="#10070b" stroke="#9c1832" stroke-width="3"/>
- <path d="M31 54L25 80L44 69L61 80L55 54" fill="#b80e31" stroke="#ff5875" stroke-width="2"/>
- <circle cx="45" cy="39" r="23" fill="url(#badge)" stroke="#ff8a9c" stroke-width="3"/>
- <circle cx="45" cy="39" r="16" fill="#78091f" stroke="#ffc1cb" stroke-width="1.5"/>
- <path d="M45 24L49 34H60L51 41L55 52L45 45L35 52L39 41L30 34H41Z" fill="#fff0c9" stroke="#fff" stroke-width="1"/>
+<!-- medal icon, with gentle floating motion -->
+<g>
+ <animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0;0 3;0 0" keyTimes="0;.25;.5;.75;1" dur="4.5s" repeatCount="indefinite"/>
+ <g transform="translate(1310 78)" filter="url(#shadow)">
+  <rect x="-4" y="-4" width="91" height="91" rx="7" fill="#050407" stroke="#641321" stroke-width="4"/>
+  <rect width="83" height="83" rx="4" fill="url(#tile)" stroke="#f0445c" stroke-width="1.5"/>
+  <path d="M29 48L22 75L41 66L60 75L54 48" fill="#7f1428" stroke="#f34b62" stroke-width="1.4"/>
+  <circle cx="41.5" cy="34" r="22" fill="#250811" stroke="#ff526b" stroke-width="2.5"/>
+  <circle cx="41.5" cy="34" r="16" fill="url(#ruby)" stroke="#ffc0c6" stroke-width="1"/>
+  <path d="M41.5 21L45 29L54 30L47 36L49 45L41.5 40L34 45L36 36L29 30L38 29Z" fill="#fff0cf" stroke="#f8b7a0" stroke-width=".8"/>
+ </g>
 </g>
-<text x="1080" y="190" font-family="monospace" font-size="11" letter-spacing="2" fill="#b9959f">ROOT ACCESS  /  CTF COMPLETE  /  VERIFIED</text>
-<circle cx="1502" cy="188" r="3.5" fill="#ff3157" filter="url(#redGlow)"/>
-<!-- Retained completion status, presented as compact 3D panels -->
+<text x="1100" y="184" fill="#c98b93" font-family="monospace" font-size="11" letter-spacing="1.6">ROOT ACCESS / CTF COMPLETE / VERIFIED</text>
+<circle cx="1504" cy="184" r="3.5" fill="#ff3349" filter="url(#glow)"><animate attributeName="opacity" values=".35;1;.35" dur="1.8s" repeatCount="indefinite"/></circle>
+<!-- Preserved result details as dimensional status modules -->
 <g font-family="Arial,Helvetica,sans-serif" filter="url(#shadow)">
- <g transform="translate(68 245)">
-  <rect width="350" height="52" rx="4" fill="#292a2f" stroke="#77777b" stroke-opacity=".45"/>
-  <rect x="190" width="160" height="52" rx="3" fill="#08763a" stroke="#21bd69" stroke-opacity=".65"/>
-  <text x="16" y="33" font-size="18" letter-spacing="2.2" fill="#f4edf0">INITIAL ACCESS</text>
-  <text x="270" y="33" text-anchor="middle" font-size="18" font-weight="900" letter-spacing="1.8" fill="#fff">OBTAINED</text>
+ <g transform="translate(66 232)">
+  <rect width="350" height="48" rx="3" fill="#292a2f" stroke="#77777b" stroke-opacity=".55"/>
+  <rect x="190" width="160" height="48" rx="3" fill="#08763a" stroke="#21bd69" stroke-opacity=".75"/>
+  <text x="16" y="31" font-size="17" letter-spacing="2" fill="#f4edf0">INITIAL ACCESS</text>
+  <text x="270" y="31" text-anchor="middle" font-size="17" font-weight="900" letter-spacing="1.7" fill="#fff">OBTAINED</text>
  </g>
- <g transform="translate(438 245)">
-  <rect width="500" height="52" rx="4" fill="#292a2f" stroke="#77777b" stroke-opacity=".45"/>
-  <rect x="340" width="160" height="52" rx="3" fill="#08763a" stroke="#21bd69" stroke-opacity=".65"/>
-  <text x="16" y="33" font-size="17" letter-spacing="1.5" fill="#f4edf0">PRIVILEGE ESCALATION</text>
-  <text x="420" y="33" text-anchor="middle" font-size="19" font-weight="900" letter-spacing="2" fill="#fff">ROOT</text>
+ <g transform="translate(438 232)">
+  <rect width="500" height="48" rx="3" fill="#292a2f" stroke="#77777b" stroke-opacity=".55"/>
+  <rect x="340" width="160" height="48" rx="3" fill="#08763a" stroke="#21bd69" stroke-opacity=".75"/>
+  <text x="15" y="31" font-size="16" letter-spacing="1.35" fill="#f4edf0">PRIVILEGE ESCALATION</text>
+  <text x="420" y="31" text-anchor="middle" font-size="18" font-weight="900" letter-spacing="2" fill="#fff">ROOT</text>
  </g>
- <g transform="translate(958 245)">
-  <rect width="570" height="52" rx="4" fill="#292a2f" stroke="#77777b" stroke-opacity=".45"/>
-  <rect x="190" width="380" height="52" rx="3" fill="#08763a" stroke="#21bd69" stroke-opacity=".65"/>
-  <text x="95" y="33" text-anchor="middle" font-size="18" letter-spacing="2" fill="#f4edf0">CTF KEYS</text>
-  <text x="380" y="33" text-anchor="middle" font-size="19" font-weight="900" letter-spacing="2.2" fill="#fff">3 RECOVERED</text>
+ <g transform="translate(958 232)">
+  <rect width="570" height="48" rx="3" fill="#292a2f" stroke="#77777b" stroke-opacity=".55"/>
+  <rect x="190" width="380" height="48" rx="3" fill="#08763a" stroke="#21bd69" stroke-opacity=".75"/>
+  <text x="95" y="31" text-anchor="middle" font-size="17" letter-spacing="2" fill="#f4edf0">CTF KEYS</text>
+  <text x="380" y="31" text-anchor="middle" font-size="18" font-weight="900" letter-spacing="2.1" fill="#fff">3 RECOVERED</text>
  </g>
- <g transform="translate(614 310)">
-  <rect width="372" height="46" rx="4" fill="#292a2f" stroke="#77777b" stroke-opacity=".45"/>
-  <rect x="132" width="240" height="46" rx="3" fill="#08763a" stroke="#21bd69" stroke-opacity=".65"/>
-  <text x="66" y="30" text-anchor="middle" font-size="17" letter-spacing="2.5" fill="#f4edf0">ROOM</text>
-  <text x="252" y="30" text-anchor="middle" font-size="18" font-weight="900" letter-spacing="2.2" fill="#fff">COMPLETED</text>
+ <g transform="translate(614 291)">
+  <rect width="372" height="42" rx="3" fill="#292a2f" stroke="#77777b" stroke-opacity=".55"/>
+  <rect x="132" width="240" height="42" rx="3" fill="#08763a" stroke="#21bd69" stroke-opacity=".75"/>
+  <text x="66" y="28" text-anchor="middle" font-size="16" letter-spacing="2.2" fill="#f4edf0">ROOM</text>
+  <text x="252" y="28" text-anchor="middle" font-size="17" font-weight="900" letter-spacing="2" fill="#fff">COMPLETED</text>
  </g>
 </g>
-<!-- Completion statement and preserved external lab action -->
-<text x="800" y="389" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="900" letter-spacing=".5" fill="url(#silver)" filter="url(#redGlow)">CTF COMPLETED // ROOT-LEVEL ACCESS OBTAINED IN THE LAB</text>
-<g transform="translate(484 405)" filter="url(#shadow)">
- <rect width="632" height="48" rx="4" fill="#26050d" stroke="#ed294b" stroke-width="1.6"/>
- <rect x="4" y="4" width="224" height="40" rx="3" fill="#44464b" stroke="#85868b" stroke-opacity=".35"/>
- <rect x="228" y="4" width="400" height="40" rx="3" fill="url(#edge)"/>
- <path d="M24 24c0-7 12-11 18-4 8-2 13 5 9 10H27c-5 0-7-3-3-6z" fill="none" stroke="#fff" stroke-width="1.6"/>
- <path d="M43 31v5m-6-5v5m12-5v5" stroke="#fff" stroke-width="1.3"/>
- <text x="126" y="31" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="2.8" fill="#fff">OPEN LAB</text>
- <text x="428" y="31" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="900" letter-spacing="2" fill="#fff">TRYHACKME MR ROBOT</text>
+<!-- Completion statement and preserved TryHackMe action -->
+<text x="800" y="357" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="900" letter-spacing=".4" fill="url(#steel)" filter="url(#glow)">CTF COMPLETED // ROOT-LEVEL ACCESS OBTAINED IN THE LAB</text>
+<g transform="translate(484 366)" filter="url(#shadow)">
+ <rect width="632" height="42" rx="4" fill="#26050d" stroke="#ed294b" stroke-width="1.6"/>
+ <rect x="4" y="4" width="224" height="34" rx="3" fill="#44464b" stroke="#85868b" stroke-opacity=".35"/>
+ <rect x="228" y="4" width="400" height="34" rx="3" fill="url(#ruby)"/>
+ <path d="M24 21c0-7 12-11 18-4 8-2 13 5 9 10H27c-5 0-7-3-3-6z" fill="none" stroke="#fff" stroke-width="1.5"/>
+ <path d="M43 28v4m-6-4v4m12-4v4" stroke="#fff" stroke-width="1.2"/>
+ <text x="126" y="28" text-anchor="middle" font-size="17" letter-spacing="2.5" fill="#fff">OPEN LAB</text>
+ <text x="428" y="28" text-anchor="middle" font-size="19" font-weight="900" letter-spacing="1.8" fill="#fff">TRYHACKME MR ROBOT</text>
+</g>
+<!-- continuous diagonal smoked-glass reflection -->
+<g clip-path="url(#inside)" pointer-events="none">
+ <g>
+  <animateTransform attributeName="transform" type="translate" values="-1100 0;1900 0" dur="7.4s" repeatCount="indefinite"/>
+  <path d="M-250 8L-115 8L235 382L100 382Z" fill="#ff2148" opacity=".2" filter="url(#beamGlow)"/>
+  <path d="M-250 8L-115 8L235 382L100 382Z" fill="url(#sweep)"/>
+  <path d="M-218 8L-204 8L146 382L132 382Z" fill="#fff" opacity=".24"/>
+  <path d="M-115 8L-108 8L242 382L235 382Z" fill="#ff91a2" opacity=".32"/>
+ </g>
+</g>
+<!-- floating ruby cube, matched to ROOT ACCESS banner -->
+<g transform="translate(1031 44)" filter="url(#shadow)">
+ <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -8;0 0;0 6;0 0" keyTimes="0;.25;.5;.75;1" dur="3.8s" repeatCount="indefinite"/>
+ <path d="M0 12L26 0L51 13L25 26Z" fill="#b51b31" stroke="#ff7c8c" stroke-width="1.4"/>
+ <path d="M25 26L51 13V48L25 62Z" fill="#4b0a15" stroke="#bd263c" stroke-width="1.3"/>
+ <path d="M0 12V47L25 62V26Z" fill="#18080d" stroke="#922034" stroke-width="1.3"/>
+ <path d="M7 17L24 27M29 5L45 13" fill="none" stroke="#ffb2bb" stroke-opacity=".8" stroke-width="1.5"/>
 </g>
 </svg>
