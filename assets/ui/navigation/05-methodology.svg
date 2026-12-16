@@ -10,17 +10,17 @@
 <clipPath id="clip"><rect x="4" y="4" width="422" height="66" rx="9"/></clipPath>
 <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="0">
  <stop offset="0" stop-color="#8e2438" stop-opacity="0"/>
- <stop offset=".16" stop-color="#a93b4d" stop-opacity=".18"/>
- <stop offset=".42" stop-color="#d98290" stop-opacity=".34"/>
- <stop offset=".52" stop-color="#f2aeb7" stop-opacity=".48"/>
- <stop offset=".62" stop-color="#c65a70" stop-opacity=".34"/>
+ <stop offset=".16" stop-color="#a93b4d" stop-opacity=".1"/>
+ <stop offset=".42" stop-color="#d98290" stop-opacity=".19"/>
+ <stop offset=".52" stop-color="#f2aeb7" stop-opacity=".25"/>
+ <stop offset=".62" stop-color="#c65a70" stop-opacity=".2"/>
  <stop offset=".86" stop-color="#9c2b43" stop-opacity=".17"/>
  <stop offset="1" stop-color="#8e2438" stop-opacity="0"/>
 </linearGradient>
 <linearGradient id="reflectionCore" x1="0" y1="0" x2="1" y2="0">
  <stop stop-color="#f5a9b4" stop-opacity="0"/>
- <stop offset=".42" stop-color="#f4b8c0" stop-opacity=".14"/>
- <stop offset=".5" stop-color="#ffe0e3" stop-opacity=".46"/>
+ <stop offset=".42" stop-color="#f4b8c0" stop-opacity=".08"/>
+ <stop offset=".5" stop-color="#ffe0e3" stop-opacity=".22"/>
  <stop offset=".58" stop-color="#f4b8c0" stop-opacity=".14"/>
  <stop offset="1" stop-color="#f5a9b4" stop-opacity="0"/>
 </linearGradient>
@@ -46,18 +46,18 @@
 <path d="M399 25l7 8-7 8" fill="none" stroke="#ff465d" stroke-opacity=".42" stroke-width=".8"/>
 <path d="M145 62H414" stroke="#a52a3c" stroke-opacity=".3"/><path d="M145 64H414" stroke="#fff" stroke-opacity=".05"/>
 <g clip-path="url(#clip)" pointer-events="none">
- <g opacity=".98">
-  <animateTransform attributeName="transform" type="translate" values="-170 0;470 0" dur="9s" repeatCount="indefinite"/>
+ <g opacity=".52">
+  <animateTransform attributeName="transform" type="translate" values="-170 0;470 0" dur="13s" repeatCount="indefinite"/>
   <g>
-   <animateTransform attributeName="transform" type="rotate" values="-1.2 60 38;1.2 60 38;-1.2 60 38" dur="4.5s" repeatCount="indefinite"/>
+   <animateTransform attributeName="transform" type="rotate" values="-.45 60 38;.45 60 38;-.45 60 38" dur="7s" repeatCount="indefinite"/>
    <!-- broad translucent smoked-glass reflection -->
-   <path d="M-12 -18H48L140 94H80Z" fill="#8d2037" opacity=".24" filter="url(#reflectionBlur)"/>
-   <path d="M-2 -18H39L131 94H90Z" fill="url(#reflection)" opacity=".96"/>
+   <path d="M-12 -18H48L140 94H80Z" fill="#8d2037" opacity=".12" filter="url(#reflectionBlur)"/>
+   <path d="M-2 -18H39L131 94H90Z" fill="url(#reflection)" opacity=".66"/>
    <!-- luminous soft center and subtle specular edge -->
-   <path d="M12 -18H27L119 94H104Z" fill="url(#reflectionCore)" opacity=".92"/>
-   <path d="M18 -18H21L113 94H110Z" fill="#ffe1e4" opacity=".2" filter="url(#reflectionBlur)"/>
-   <path d="M-1 -18H2L94 94H91Z" fill="#ff9dab" opacity=".18"/>
-   <path d="M37 -18H40L132 94H129Z" fill="#e67b8c" opacity=".15"/>
+   <path d="M12 -18H27L119 94H104Z" fill="url(#reflectionCore)" opacity=".42"/>
+   <path d="M18 -18H21L113 94H110Z" fill="#ffe1e4" opacity=".08" filter="url(#reflectionBlur)"/>
+   <path d="M-1 -18H2L94 94H91Z" fill="#ff9dab" opacity=".08"/>
+   <path d="M37 -18H40L132 94H129Z" fill="#e67b8c" opacity=".07"/>
   </g>
  </g>
 </g>
