@@ -3,24 +3,24 @@
 <title id="title">05 METHODOLOGY</title>
 <desc id="desc">Premium crimson metallic MR. ROBOT methodology navigation module with a subtle animated glass reflection.</desc>
 <defs>
-  <linearGradient id="outerMetal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a64a5c"/><stop offset=".12" stop-color="#31131c"/><stop offset=".52" stop-color="#100d13"/><stop offset=".9" stop-color="#3b1722"/><stop offset="1" stop-color="#09080c"/></linearGradient>
-  <linearGradient id="glass" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#29232c"/><stop offset=".25" stop-color="#17151d"/><stop offset=".7" stop-color="#101017"/><stop offset="1" stop-color="#08090e"/></linearGradient>
-  <linearGradient id="badgeFace" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff9aa7"/><stop offset=".08" stop-color="#fa435d"/><stop offset=".3" stop-color="#e51d3d"/><stop offset=".72" stop-color="#a50926"/><stop offset="1" stop-color="#510817"/></linearGradient>
-  <linearGradient id="badgeBevel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe0e3"/><stop offset=".18" stop-color="#ff6277"/><stop offset=".48" stop-color="#7d182c"/><stop offset=".78" stop-color="#f45b70"/><stop offset="1" stop-color="#3b0915"/></linearGradient>
-  <linearGradient id="iconGlass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#38202b"/><stop offset=".48" stop-color="#100e15"/><stop offset="1" stop-color="#07080d"/></linearGradient>
-  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb4bf"/><stop offset=".35" stop-color="#ff526d"/><stop offset="1" stop-color="#b80d32"/></linearGradient>
+  <linearGradient id="outerMetal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c8102e"/><stop offset=".12" stop-color="#3b050d"/><stop offset=".52" stop-color="#100306"/><stop offset=".9" stop-color="#7d0a19"/><stop offset="1" stop-color="#09080c"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#24070e"/><stop offset=".25" stop-color="#170309"/><stop offset=".7" stop-color="#100306"/><stop offset="1" stop-color="#08090e"/></linearGradient>
+  <linearGradient id="badgeFace" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff9aa3"/><stop offset=".08" stop-color="#ff4357"/><stop offset=".3" stop-color="#d10f29"/><stop offset=".72" stop-color="#9a071a"/><stop offset="1" stop-color="#51040d"/></linearGradient>
+  <linearGradient id="badgeBevel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd0d5"/><stop offset=".18" stop-color="#f1263d"/><stop offset=".48" stop-color="#6c0917"/><stop offset=".78" stop-color="#c51028"/><stop offset="1" stop-color="#51040d"/></linearGradient>
+  <linearGradient id="iconGlass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3b050d"/><stop offset=".48" stop-color="#170309"/><stop offset="1" stop-color="#07080d"/></linearGradient>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff9aa3"/><stop offset=".35" stop-color="#ff4357"/><stop offset="1" stop-color="#d10f29"/></linearGradient>
   <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#8d2037" stop-opacity="0"/>
-    <stop offset=".22" stop-color="#a83a50" stop-opacity=".045"/>
-    <stop offset=".47" stop-color="#d47b8b" stop-opacity=".105"/>
-    <stop offset=".53" stop-color="#efabb6" stop-opacity=".13"/>
-    <stop offset=".66" stop-color="#bd536a" stop-opacity=".075"/>
-    <stop offset="1" stop-color="#8d2037" stop-opacity="0"/>
+    <stop offset="0" stop-color="#7d0a19" stop-opacity="0"/>
+    <stop offset=".22" stop-color="#9a071a" stop-opacity=".045"/>
+    <stop offset=".47" stop-color="#c8102e" stop-opacity=".105"/>
+    <stop offset=".53" stop-color="#ff4357" stop-opacity=".13"/>
+    <stop offset=".66" stop-color="#d10f29" stop-opacity=".075"/>
+    <stop offset="1" stop-color="#7d0a19" stop-opacity="0"/>
   </linearGradient>
   <linearGradient id="reflectionCore" x1="0" y1="0" x2="1" y2="0">
-    <stop stop-color="#f4b2bd" stop-opacity="0"/>
-    <stop offset=".5" stop-color="#ffdce0" stop-opacity=".12"/>
-    <stop offset="1" stop-color="#f4b2bd" stop-opacity="0"/>
+    <stop stop-color="#ff9aa3" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#ffb4bd" stop-opacity=".12"/>
+    <stop offset="1" stop-color="#ff9aa3" stop-opacity="0"/>
   </linearGradient>
   <filter id="drop" x="-20%" y="-35%" width="140%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="2.6" result="blur"/><feOffset dy="2.5" result="off"/><feColorMatrix in="off" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .78 0" result="shadow"/><feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="1.6" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -33,10 +33,10 @@
   <rect x="2.5" y="3" width="425" height="70" rx="11" fill="#030306" stroke="#64192b" stroke-width="1.2"/>
   <rect x="4.5" y="4.5" width="421" height="67" rx="9.5" fill="url(#outerMetal)" stroke="#a64a5b" stroke-opacity=".72" stroke-width=".8"/>
   <rect x="7" y="7" width="416" height="62" rx="7.5" fill="url(#glass)" stroke="#5c2938" stroke-width=".8"/>
-  <path d="M13 8H417" stroke="#ffe0e4" stroke-opacity=".24" stroke-width=".7"/>
-  <path d="M12 12H418" stroke="#e95a70" stroke-opacity=".2" stroke-width=".6"/>
-  <path d="M8 15V60" stroke="#fa3d59" stroke-width="1.5" opacity=".68"/>
-  <path d="M10 64H420" stroke="#a72a42" stroke-opacity=".42" stroke-width=".7"/>
+  <path d="M13 8H417" stroke="#ffd0d5" stroke-opacity=".24" stroke-width=".7"/>
+  <path d="M12 12H418" stroke="#f1263d" stroke-opacity=".2" stroke-width=".6"/>
+  <path d="M8 15V60" stroke="#ff4357" stroke-width="1.5" opacity=".68"/>
+  <path d="M10 64H420" stroke="#9a071a" stroke-opacity=".42" stroke-width=".7"/>
 
   <!-- precision 3D number plate -->
   <rect x="4.5" y="5" width="69" height="66" rx="8" fill="#050509" stroke="#2c101a" stroke-width="1.2"/>
@@ -49,25 +49,25 @@
   <text x="39" y="45" fill="#fff4f5" stroke="#6f1024" stroke-opacity=".45" stroke-width=".45" paint-order="stroke" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="800" letter-spacing="1.1">05</text>
 
   <!-- smoked-glass icon housing and machined bevel -->
-  <rect x="88" y="16" width="45" height="44" rx="10" fill="#05060a" stroke="#a52d43" stroke-width="1.15"/>
+  <rect x="88" y="16" width="45" height="44" rx="10" fill="#05060a" stroke="#c8102e" stroke-width="1.15"/>
   <rect x="90" y="18" width="41" height="40" rx="8.5" fill="url(#iconGlass)" stroke="#4b1c2a" stroke-width=".9"/>
   <path d="M94 20H126" stroke="#ffb0bb" stroke-opacity=".25" stroke-width=".7"/>
   <path d="M92 24V51" stroke="#e83b57" stroke-opacity=".4" stroke-width=".8"/>
   <!-- original methodology flowchart glyph, dimensional neon -->
   <g transform="translate(94 22)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <g stroke="#8f0d2a" stroke-width="3.6" opacity=".55" transform="translate(0 1.1)">
+    <g stroke="#7d0a19" stroke-width="3.6" opacity=".55" transform="translate(0 1.1)">
       <rect x="3" y="4" width="11" height="9" rx="2"/>
       <rect x="26" y="27" width="11" height="9" rx="2"/>
       <rect x="26" y="4" width="11" height="9" rx="2"/>
       <path d="M14 8h6a6 6 0 0 1 6 6v13M20 14v7a6 6 0 0 0 6 6m-4-4 4 4 4-4"/>
     </g>
-    <g stroke="#ff3658" stroke-width="2.1" filter="url(#softGlow)">
+    <g stroke="#ff3048" stroke-width="2.1" filter="url(#softGlow)">
       <rect x="3" y="4" width="11" height="9" rx="2"/>
       <rect x="26" y="27" width="11" height="9" rx="2"/>
       <rect x="26" y="4" width="11" height="9" rx="2"/>
       <path d="M14 8h6a6 6 0 0 1 6 6v13M20 14v7a6 6 0 0 0 6 6m-4-4 4 4 4-4"/>
     </g>
-    <g stroke="#ffc3cb" stroke-width=".62" opacity=".82">
+    <g stroke="#ffd0d5" stroke-width=".62" opacity=".82">
       <path d="M4.2 5.1H11.5M27.2 5.1H35M27.2 28.2H35"/>
       <path d="M15 7.2h5a6 6 0 0 1 5 5"/>
     </g>
@@ -76,20 +76,20 @@
   <!-- preserved title and arrow -->
   <text x="148" y="44" fill="#f4f0f1" font-family="Arial,Helvetica,sans-serif" font-size="16.5" font-weight="800" letter-spacing="1.2">METHODOLOGY</text>
   <path d="M398 24l9 9-9 9" fill="none" stroke="#d5c5cb" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M399 25l7 8-7 8" fill="none" stroke="#f15a70" stroke-opacity=".42" stroke-width=".75"/>
-  <path d="M145 62H414" stroke="#a52a3c" stroke-opacity=".26" stroke-width=".7"/>
+  <path d="M399 25l7 8-7 8" fill="none" stroke="#ff4357" stroke-opacity=".42" stroke-width=".75"/>
+  <path d="M145 62H414" stroke="#c51028" stroke-opacity=".26" stroke-width=".7"/>
   <path d="M145 64H414" stroke="#fff" stroke-opacity=".045" stroke-width=".6"/>
 
   <!-- subtle moving smoked-glass reflection; kept behind text and controls -->
   <g clip-path="url(#surfaceClip)" pointer-events="none">
-    <g opacity=".52">
+    <g opacity=".58">
       <animateTransform attributeName="transform" type="translate" values="-190 0;470 0" dur="16s" repeatCount="indefinite"/>
-      <path d="M-25 -18H25L122 94H72Z" fill="#a52d45" opacity=".075" filter="url(#wideBlur)"/>
+      <path d="M-25 -18H25L122 94H72Z" fill="#c8102e" opacity=".11" filter="url(#wideBlur)"/>
       <path d="M-8 -18H25L122 94H89Z" fill="url(#reflection)"/>
       <path d="M7 -18H17L114 94H104Z" fill="url(#reflectionCore)" opacity=".62"/>
-      <path d="M12 -18H15L112 94H109Z" fill="#ffd9df" opacity=".045" filter="url(#wideBlur)"/>
+      <path d="M12 -18H15L112 94H109Z" fill="#ffb4bd" opacity=".055" filter="url(#wideBlur)"/>
     </g>
   </g>
-  <circle cx="416" cy="9" r="1.1" fill="#ff536b" opacity=".65"><animate attributeName="opacity" values=".28;.68;.28" dur="4.8s" repeatCount="indefinite"/></circle>
+  <circle cx="416" cy="9" r="1.1" fill="#ff4357" opacity=".65"><animate attributeName="opacity" values=".28;.68;.28" dur="4.8s" repeatCount="indefinite"/></circle>
 </g>
 </svg>
