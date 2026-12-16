@@ -9,20 +9,23 @@
 <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <clipPath id="clip"><rect x="4" y="4" width="422" height="66" rx="9"/></clipPath>
 <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="0">
- <stop offset="0" stop-color="#72162c" stop-opacity="0"/>
- <stop offset=".2" stop-color="#a83249" stop-opacity=".2"/>
- <stop offset=".48" stop-color="#f1a0ad" stop-opacity=".42"/>
- <stop offset=".58" stop-color="#ffd1d7" stop-opacity=".3"/>
- <stop offset=".82" stop-color="#b8475c" stop-opacity=".22"/>
- <stop offset="1" stop-color="#72162c" stop-opacity="0"/>
+ <stop offset="0" stop-color="#8e2438" stop-opacity="0"/>
+ <stop offset=".16" stop-color="#a93b4d" stop-opacity=".18"/>
+ <stop offset=".42" stop-color="#d98290" stop-opacity=".34"/>
+ <stop offset=".52" stop-color="#f2aeb7" stop-opacity=".48"/>
+ <stop offset=".62" stop-color="#c65a70" stop-opacity=".34"/>
+ <stop offset=".86" stop-color="#9c2b43" stop-opacity=".17"/>
+ <stop offset="1" stop-color="#8e2438" stop-opacity="0"/>
 </linearGradient>
 <linearGradient id="reflectionCore" x1="0" y1="0" x2="1" y2="0">
- <stop stop-color="#ff9eac" stop-opacity="0"/>
- <stop offset=".5" stop-color="#ffdce0" stop-opacity=".3"/>
- <stop offset="1" stop-color="#ff9eac" stop-opacity="0"/>
+ <stop stop-color="#f5a9b4" stop-opacity="0"/>
+ <stop offset=".42" stop-color="#f4b8c0" stop-opacity=".14"/>
+ <stop offset=".5" stop-color="#ffe0e3" stop-opacity=".46"/>
+ <stop offset=".58" stop-color="#f4b8c0" stop-opacity=".14"/>
+ <stop offset="1" stop-color="#f5a9b4" stop-opacity="0"/>
 </linearGradient>
-<filter id="reflectionBlur" x="-50%" y="-30%" width="200%" height="160%">
- <feGaussianBlur stdDeviation="3.8"/>
+<filter id="reflectionBlur" x="-80%" y="-40%" width="260%" height="180%">
+ <feGaussianBlur stdDeviation="5"/>
 </filter>
 </defs>
 <g filter="url(#shadow)">
@@ -42,19 +45,22 @@
 <path d="M398 24l9 9-9 9" fill="none" stroke="#c4b9be" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M399 25l7 8-7 8" fill="none" stroke="#ff465d" stroke-opacity=".42" stroke-width=".8"/>
 <path d="M145 62H414" stroke="#a52a3c" stroke-opacity=".3"/><path d="M145 64H414" stroke="#fff" stroke-opacity=".05"/>
-<g clip-path="url(#clip)">
- <g opacity=".95">
-  <animateTransform attributeName="transform" type="translate" values="-24 0;28 0;-24 0" dur="11s" repeatCount="indefinite"/>
+<g clip-path="url(#clip)" pointer-events="none">
+ <g opacity=".98">
+  <animateTransform attributeName="transform" type="translate" values="-170 0;470 0" dur="9s" repeatCount="indefinite"/>
   <g>
-   <animateTransform attributeName="transform" type="rotate" values="-1.8 174 38;1.8 174 38;-1.8 174 38" dur="11s" repeatCount="indefinite"/>
-   <path d="M116 -12H164L228 88H180Z" fill="#9b263d" opacity=".24" filter="url(#reflectionBlur)"/>
-   <path d="M122 -12H158L222 88H186Z" fill="url(#reflection)" opacity=".95"/>
-   <path d="M135 -12H146L210 88H199Z" fill="url(#reflectionCore)" opacity=".9"/>
-   <path d="M140 -12H143L207 88H204Z" fill="#ffd0d7" opacity=".2" filter="url(#reflectionBlur)"/>
-   <path d="M122 -12H125L189 88H186Z" fill="#ff9aa9" opacity=".12"/>
-   <path d="M158 -12H161L225 88H222Z" fill="#ff879a" opacity=".1"/>
+   <animateTransform attributeName="transform" type="rotate" values="-1.2 60 38;1.2 60 38;-1.2 60 38" dur="4.5s" repeatCount="indefinite"/>
+   <!-- broad translucent smoked-glass reflection -->
+   <path d="M-12 -18H48L140 94H80Z" fill="#8d2037" opacity=".24" filter="url(#reflectionBlur)"/>
+   <path d="M-2 -18H39L131 94H90Z" fill="url(#reflection)" opacity=".96"/>
+   <!-- luminous soft center and subtle specular edge -->
+   <path d="M12 -18H27L119 94H104Z" fill="url(#reflectionCore)" opacity=".92"/>
+   <path d="M18 -18H21L113 94H110Z" fill="#ffe1e4" opacity=".2" filter="url(#reflectionBlur)"/>
+   <path d="M-1 -18H2L94 94H91Z" fill="#ff9dab" opacity=".18"/>
+   <path d="M37 -18H40L132 94H129Z" fill="#e67b8c" opacity=".15"/>
   </g>
  </g>
 </g>
+
 <circle cx="416" cy="9" r="1.1" fill="#ff5365" opacity=".75"><animate attributeName="opacity" values=".3;.85;.3" dur="4s" repeatCount="indefinite"/></circle>
 </g></svg>
