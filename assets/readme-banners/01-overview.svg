@@ -8,7 +8,7 @@
  <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1263d"/><stop offset=".4" stop-color="#6c0917"/><stop offset="1" stop-color="#c51028"/></linearGradient>
  <radialGradient id="atmosphere"><stop offset="0" stop-color="#7d0a19" stop-opacity=".42"/><stop offset=".48" stop-color="#3b050d" stop-opacity=".18"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient>
  <clipPath id="bannerClip"><rect x="3" y="3" width="1194" height="170" rx="13"/></clipPath>
- <clipPath id="terminalScreenClip"><path d="M834 34L1091 27L1104 36V134L1094 144H834Z"/></clipPath>
+ <clipPath id="terminalScreenClip"><path d="M8 20L265 13L278 22V130L268 140H8Z"/></clipPath>
  <linearGradient id="terminalSweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff5365" stop-opacity="0"/><stop offset=".48" stop-color="#ff5365" stop-opacity=".02"/><stop offset=".52" stop-color="#ff9aa4" stop-opacity=".34"/><stop offset="1" stop-color="#ff5365" stop-opacity="0"/></linearGradient>
  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9b1424" stroke-opacity=".15" stroke-width=".7"/></pattern>
  <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#fff" stroke-opacity=".045"/></pattern>
@@ -44,12 +44,12 @@
  <circle cx="22" cy="29" r="3.2" fill="#ff3449"/><circle cx="34" cy="29" r="3.2" fill="#a81629"/><circle cx="46" cy="29" r="3.2" fill="#55565b"/>
  <text x="21" y="61" fill="#ff4659" font-family="monospace" font-size="13" font-weight="bold">root@mr-robot:~# nmap</text><text x="21" y="82" fill="#e6dfe1" font-family="monospace" font-size="11">RECON / SERVICE DISCOVERY</text><text x="21" y="101" fill="#c6bec1" font-family="monospace" font-size="11">SSH     HTTP     LAB SCOPE</text><text x="21" y="120" fill="#8f8c91" font-family="monospace" font-size="10">AUTHORIZED ENVIRONMENT</text>
  <rect x="21" y="128" width="7" height="7" fill="#f02b42"><animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/></rect><path d="M287 21L296 16V135L286 141" fill="#27070e" stroke="#a7192b" stroke-width="1.2"/>
- <g clip-path="url(#terminalScreenClip)" pointer-events="none"><rect x="826" y="25" width="300" height="120" fill="url(#terminalSweep)" opacity=".9"><animateTransform attributeName="transform" type="translate" values="-310 0;310 0" dur="5.4s" repeatCount="indefinite"/></rect><path d="M834 47H1104" stroke="#ff6476" stroke-opacity=".16" stroke-width="1"><animate attributeName="opacity" values=".12;.48;.12" dur="3.2s" repeatCount="indefinite"/></path></g>
+ <g clip-path="url(#terminalScreenClip)" pointer-events="none"><rect x="0" y="10" width="300" height="130" fill="url(#terminalSweep)" opacity=".9"><animateTransform attributeName="transform" type="translate" values="-310 0;310 0" dur="5.4s" repeatCount="indefinite"/></rect><path d="M8 47H278" stroke="#ff6476" stroke-opacity=".16" stroke-width="1"><animate attributeName="opacity" values=".12;.48;.12" dur="3.2s" repeatCount="indefinite"/></path></g>
 </g>
  </g>
 <!-- Floating reconnaissance reticle with independent rotation and pulsing lock point -->
 <g transform="translate(1138 87)" fill="none" stroke="#e62940" stroke-width="1.35" opacity=".88">
- <animateTransform attributeName="transform" type="rotate" values="0 1138 87;360 1138 87" dur="24s" repeatCount="indefinite" additive="sum"/>
+ <animateTransform attributeName="transform" type="rotate" values="0 0 0;360 0 0" dur="24s" repeatCount="indefinite" additive="sum"/>
  <circle r="25" stroke-opacity=".42"><animate attributeName="r" values="24;27;24" dur="3.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".3;.7;.3" dur="3.4s" repeatCount="indefinite"/></circle><circle r="15" stroke-opacity=".68"><animate attributeName="r" values="14;16;14" dur="2.4s" repeatCount="indefinite"/></circle><circle r="5" stroke="#ff8290" stroke-opacity=".8"><animate attributeName="opacity" values=".5;1;.5" dur="1.6s" repeatCount="indefinite"/></circle>
  <path d="M-34 0H34M0 -34V34" stroke-opacity=".32"/>
  <g><path d="M0 -31L5 -20L0 -15L-5 -20Z" fill="#e52b43" stroke="#ff9ba5" stroke-width=".8"/><path d="M0 -31V-12" stroke="#ff9ba5" stroke-width="1.5"/></g>
