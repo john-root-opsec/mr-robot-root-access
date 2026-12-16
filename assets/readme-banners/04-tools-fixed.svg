@@ -9,8 +9,7 @@
  <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#d8d5d8"/><stop offset=".52" stop-color="#f4e9eb"/><stop offset=".78" stop-color="#99949a"/><stop offset="1" stop-color="#4b4248"/></linearGradient>
  <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#34343b"/><stop offset=".18" stop-color="#111217"/><stop offset=".72" stop-color="#050609"/><stop offset="1" stop-color="#260910"/></linearGradient>
  <linearGradient id="chrome" x2="1" y2="1"><stop stop-color="#ff8795"/><stop offset=".2" stop-color="#6f1725"/><stop offset=".5" stop-color="#19070c"/><stop offset=".8" stop-color="#d12a43"/><stop offset="1" stop-color="#3c0710"/></linearGradient>
- <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff314b" stop-opacity="0"/><stop offset=".34" stop-color="#ff5368" stop-opacity=".12"/><stop offset=".5" stop-color="#ffe5e7" stop-opacity=".48"/><stop offset=".62" stop-color="#f12a45" stop-opacity=".16"/><stop offset="1" stop-color="#ff314b" stop-opacity="0"/></linearGradient>
- <pattern id="micro" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b21b34" stroke-opacity=".10" stroke-width=".7"/><circle cx="1" cy="1" r=".7" fill="#ff687a" opacity=".18"/></pattern>
+<pattern id="micro" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b21b34" stroke-opacity=".10" stroke-width=".7"/><circle cx="1" cy="1" r=".7" fill="#ff687a" opacity=".18"/></pattern>
  <pattern id="scan" width="3" height="6" patternUnits="userSpaceOnUse"><path d="M0 .5H3" stroke="#fff" stroke-opacity=".035" stroke-width=".7"/></pattern>
  <filter id="shadow" x="-30%" y="-35%" width="170%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/><feOffset dx="5" dy="8" result="off"/><feColorMatrix in="off" type="matrix" values="0 0 0 0 0.0 0 0 0 0 0.0 0 0 0 0 0.0 0 0 0 .9 0" result="shade"/><feMerge><feMergeNode in="shade"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <filter id="redGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feColorMatrix in="b" type="matrix" values="1 0 0 0 .2 0 .15 0 0 0 0 0 .2 0 0 0 0 0 .8 0" result="r"/><feMerge><feMergeNode in="r"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -74,8 +73,7 @@
    <text x="1100" y="160" fill="#e5dadd" font-family="monospace" font-size="14">22/tcp     open      ssh</text>
    <text x="1100" y="181" fill="#e5dadd" font-family="monospace" font-size="14">80/tcp     open      http</text>
    <rect x="1099" y="187" width="8" height="2" fill="#f43b54"></rect>
-   <path d="M1080 71L1280 71L1195 195H1080Z" fill="url(#sweep)" opacity=".13"/>
-  </g>
+</g>
   <path d="M1088 190H1515" stroke="#ff536b" stroke-opacity=".45" stroke-width="1"/>
  </g>
  <!-- small dimensional data cube -->
@@ -90,8 +88,8 @@
  <!-- tiny terminal side telemetry -->
  <path d="M1552 81H1568M1552 88H1568M1552 95H1562" stroke="#9e2637" stroke-width="1"/>
  <circle cx="1562" cy="108" r="3" fill="#ff4058" filter="url(#redGlow)"></circle>
- <!-- Animated diagonal reflection removed; banner is fully static. -->
- </g>
+ <!-- All diagonal reflection overlays and motion effects removed. -->
+</g>
 <!-- outer precision highlights -->
 <path d="M20 63V40Q20 17 44 17H110M1580 63V40Q1580 17 1556 17H1490" fill="none" stroke="#ff8b99" stroke-opacity=".42" stroke-width="1.2"/>
 <path d="M20 172V195Q20 218 44 218H110M1580 172V195Q1580 218 1556 218H1490" fill="none" stroke="#8b1428" stroke-opacity=".75" stroke-width="1.2"/>
