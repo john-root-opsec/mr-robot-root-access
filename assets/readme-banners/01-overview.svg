@@ -44,7 +44,9 @@
  <path d="M91 34L108 20H153L172 35V137L154 153H108L91 137Z" fill="#070609" stroke="#f13a50" stroke-width="2.4"/><path d="M97 37L112 25H150L165 38V134L151 147H111L97 134Z" fill="url(#redmetal)" stroke="#ffabb2" stroke-width="1.2"/><path d="M103 41L115 30H147L159 41V131L149 141H113L103 131Z" fill="none" stroke="#5b0714" stroke-width="1.6"/><path d="M106 43L116 35H146" fill="none" stroke="#ffe1e4" stroke-opacity=".72" stroke-width="1.2"/><text x="134" y="105" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="900" fill="#fff" stroke="#5c0710" stroke-width="1.2">01</text></g>
 <path d="M208 25H706" stroke="#9f1526" stroke-width="1.2"/>
 <text x="204" y="101" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="#160307" stroke="#190307" stroke-width="8" filter="url(#shadow)">OVERVIEW</text><text x="200" y="94" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="url(#steel)" stroke="#fff" stroke-opacity=".22" stroke-width=".7">OVERVIEW</text>
-<path d="M204 111H700" stroke="#e51c34" stroke-width="2" filter="url(#glow)"/><text x="204" y="132" font-family="monospace" font-size="11" letter-spacing="1.8" fill="#c18b91">FSOCIETY  //  SECURITY OPERATIONS  //  01</text>
+<path d="M204 111H700" stroke="#e51c34" stroke-width="3.5" opacity=".22" filter="url(#glow)"/>
+<path d="M204 111H700" stroke="#ed243e" stroke-width="1.7"/>
+<path d="M204 113H520" stroke="#ff9ca5" stroke-opacity=".25" stroke-width=".7"/><text x="204" y="132" font-family="monospace" font-size="11" letter-spacing="1.8" fill="#c18b91">FSOCIETY  //  SECURITY OPERATIONS  //  01</text>
 
 <!-- Realistic 3D Linux terminal with a holographic cube core -->
 <g filter="url(#terminalShadow01)">
