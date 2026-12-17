@@ -97,14 +97,14 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="walkthrough"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/06-walkthrough.svg?v=9096f4682c6dfff50f2d72ad08bc3323f9e8f180" alt="06 / Walkthrough" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/3c3812ee48accd2f4e5944f132a03c185f208b2c/assets/readme-banners/06-walkthrough.svg" alt="06 / Walkthrough" width="100%">
 </div>
 
 ---
 
 <a id="evidence"></a>
 <div align="center">
-  <img src="./assets/readme-banners/07-evidence.svg?v=c64ec47554c27af087b45c0ae68a71932320126d" alt="07 / Evidence Archive" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/a3f74c63ad5b25483290b65bacd829cc2a796097/assets/readme-banners/07-evidence.svg" alt="07 / Evidence Archive" width="100%">
 </div>
 
 Screenshots and supporting material are organized in the repository's **[`evidence/` directory](./evidence/)**.
