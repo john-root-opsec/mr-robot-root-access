@@ -42,7 +42,7 @@
 
 
 
-<path d="M204 111H700" stroke="#ed243e" stroke-width="3.2"/>
+<path d="M204 111H700" stroke="#ed243e" stroke-width="1.7"/>
 <text x="204" y="132" font-family="monospace" font-size="12" letter-spacing="1.6" fill="#c18b91">FSOCIETY  //  KALI LINUX / TRYHACKME LAB  //  03</text>
 
 <defs>
