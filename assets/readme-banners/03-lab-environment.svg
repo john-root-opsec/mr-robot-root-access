@@ -39,9 +39,10 @@
 <path d="M192 36L208 25H706" stroke="#9f1526" stroke-width="1.2"/>
 <text x="204" y="101" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="#160307" stroke="#190307" stroke-width="8" filter="url(#shadow)">LAB ENVIRONMENT</text>
 <text x="200" y="94" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="url(#steel)" stroke="#fff" stroke-opacity=".22" stroke-width=".7">LAB ENVIRONMENT</text>
-<path d="M204 111H700" stroke="#e51c34" stroke-width="3.5" opacity=".22" filter="url(#glow)"/>
-<path d="M204 111H700" stroke="#ed243e" stroke-width="1.7"/>
-<path d="M204 113H520" stroke="#ff9ca5" stroke-opacity=".25" stroke-width=".7"/>
+
+
+
+<path d="M204 111H700" stroke="#ed243e" stroke-width="3.2"/>
 <text x="204" y="132" font-family="monospace" font-size="12" letter-spacing="1.6" fill="#c18b91">FSOCIETY  //  KALI LINUX / TRYHACKME LAB  //  03</text>
 
 <defs>
