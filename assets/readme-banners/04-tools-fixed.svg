@@ -55,9 +55,9 @@
  <text x="246" y="126" font-family="Arial,Helvetica,sans-serif" font-size="67" font-weight="900" letter-spacing="2.2" fill="#160308" stroke="#080205" stroke-width="8" paint-order="stroke" filter="url(#shadow)">TOOLS</text>
  <text x="242" y="119" font-family="Arial,Helvetica,sans-serif" font-size="67" font-weight="900" letter-spacing="2.2" fill="url(#steel)" stroke="#fff" stroke-opacity=".28" stroke-width="1" paint-order="stroke">TOOLS</text>
  <text x="245" y="153" font-family="monospace" font-size="15" letter-spacing="2.1" fill="#c7a2a8">FSOCIETY // RECON AND ANALYSIS TOOLKIT // 04</text>
- <path d="M244 166H920" stroke="#350810" stroke-width="4" opacity=".8"/>
- <path d="M244 164H920" stroke="#e72b45" stroke-width="2.4" filter="url(#redGlow)"/>
- <path d="M244 168H920" stroke="#ff9aa6" stroke-opacity=".28" stroke-width=".7"/>
+ <path d="M244 137H920" stroke="#e51c34" stroke-width="3.5" opacity=".22" filter="url(#redGlow)"/>
+ <path d="M244 137H920" stroke="#ed243e" stroke-width="1.7"/>
+ <path d="M244 139H590" stroke="#ff9ca5" stroke-opacity=".25" stroke-width=".7"/>
  <!-- Integrated raised terminal module -->
  <g filter="url(#shadow)">
   <path d="M1068 42L1090 25L1524 25L1547 43V187L1527 205H1068Z" fill="#050609" stroke="#21070d" stroke-width="4"/>
