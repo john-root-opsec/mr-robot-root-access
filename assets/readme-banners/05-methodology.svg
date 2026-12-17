@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-labelledby="title desc">
 <title id="title">05 / METHODOLOGY</title>
-<desc id="desc">Cinematic Mr. Robot methodology banner with a ruby-metallic section badge, illuminated assessment-flow network, and a subtle animated glass reflection.</desc>
+<desc id="desc">Cinematic Mr. Robot methodology banner with a ruby-metallic section badge, illuminated assessment-flow network, without a moving glass reflection.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#030303"/><stop offset=".42" stop-color="#100306"/><stop offset="1" stop-color="#020202"/></linearGradient>
  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".42" stop-color="#d8d5d6"/><stop offset=".75" stop-color="#a7a3a5"/><stop offset="1" stop-color="#656164"/></linearGradient>
@@ -95,12 +95,6 @@
 <path d="M1040 25H1168M1070 32H1168" stroke="#68121c" stroke-width="1"/>
 
 
-<!-- Single wide smoked-glass diagonal reflection with a soft pale specular core -->
-<g clip-path="url(#bannerClip)" pointer-events="none">
- <path d="M-280 0H-185L75 176H-20Z" fill="url(#reflection)" opacity=".92">
-  <animateTransform attributeName="transform" type="translate" values="-430 0;1600 0" dur="8s" repeatCount="indefinite"/>
- </path>
-</g>
 <rect x="5" y="5" width="1190" height="166" rx="12" fill="none" stroke="#ff5365" stroke-opacity=".12"/>
 <!-- XML validation marker: complete standalone SVG -->
 </svg>
