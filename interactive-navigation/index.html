@@ -13,28 +13,6 @@ html{scroll-behavior:smooth}
 body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#35101b 0%,#13080e 38%,var(--bg) 76%);color:var(--silver);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:32px 32px;mask-image:linear-gradient(to bottom,#000,transparent 85%)}
 
-.cta-panel{position:relative;display:grid;grid-template-columns:82px minmax(0,1fr) 276px;align-items:center;gap:22px;margin:0 0 48px;padding:25px 28px 26px;border:1px solid #b5122a;border-radius:13px;background:linear-gradient(145deg,#100306 0%,#080306 58%,#100306 100%);box-shadow:0 8px 0 #020202,0 13px 22px #000b,inset 0 1px 0 #ff9aa322,inset 0 -3px 0 #0009;isolation:isolate}
-.cta-panel:before{content:"";position:absolute;inset:7px;border:1px solid #8f1020;border-radius:9px;pointer-events:none;box-shadow:inset 0 1px 0 #ff435722}
-.cta-panel:after{content:"";position:absolute;inset:0;border-radius:13px;pointer-events:none;background:radial-gradient(ellipse at 56% 50%,#7d0a192e,transparent 62%);z-index:-1}
-.cta-target{width:76px;height:76px;display:grid;place-items:center;border:2px solid #d10f29;border-radius:13px;background:linear-gradient(145deg,#180306,#050204);box-shadow:inset 0 2px 5px #000c,0 3px 0 #51040d,0 0 12px #d10f2930}
-.cta-target span{width:38px;height:38px;border:3px solid #ff7181;border-radius:50%;display:block;position:relative;box-shadow:0 0 10px #ff435755,inset 0 0 8px #ff435733}
-.cta-target span:before{content:"";position:absolute;inset:8px;border:2px solid #ff7181;border-radius:50%}
-.cta-target span:after{content:"";position:absolute;width:6px;height:6px;left:13px;top:13px;border-radius:50%;background:#ff5365;box-shadow:0 0 8px #ff5365}
-.cta-copy{min-width:0}
-.cta-kicker{margin:0 0 8px;color:#ff5365;font:700 12px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.24em;text-transform:uppercase;text-shadow:0 2px 2px #000}
-.cta-title{margin:0 0 8px;color:#fff;font-size:clamp(21px,3vw,31px);line-height:1.12;font-weight:900;letter-spacing:.035em;text-shadow:0 2px 0 #51040d,0 4px 3px #000,0 0 14px #d10f2930}
-.cta-description{margin:0;color:#d8d0d2;font-size:15px;line-height:1.5;text-shadow:0 2px 2px #000}
-.cta-action-wrap{display:flex;flex-direction:column;align-items:stretch;gap:8px}
-.cta-action{position:relative;display:flex;align-items:center;justify-content:center;min-height:70px;padding:14px 18px;border:2px solid #ff4357;border-radius:11px;background:linear-gradient(180deg,#ff7181 0%,#f0445b 24%,#c8102e 62%,#690817 100%);color:#fff;text-decoration:none;text-align:center;font-size:16px;font-weight:900;letter-spacing:.09em;text-shadow:0 2px 1px #51040d,0 3px 3px #0009;transform:perspective(700px) translateZ(0);transform-style:preserve-3d;box-shadow:0 5px 0 #51040d,0 8px 13px #000b,inset 0 2px 0 #ffb0b8,inset 0 -4px 0 #650817;animation:ctaBreath 4s cubic-bezier(.45,0,.55,1) infinite}
-.cta-action:before{content:"";position:absolute;inset:5px;border:1px solid #ff9aa377;border-radius:7px;pointer-events:none;box-shadow:inset 0 1px 0 #fff2}
-.cta-action:after{content:"";position:absolute;left:12%;right:12%;top:5px;height:1px;background:#fff8;filter:blur(.5px);pointer-events:none}
-.cta-action:hover,.cta-action:focus-visible{animation-play-state:paused;transform:perspective(700px) translateY(-2px) translateZ(5px) scale(1.02);box-shadow:0 7px 0 #51040d,0 13px 18px #000c,0 0 16px #ed234866,inset 0 2px 0 #ffb0b8,inset 0 -4px 0 #650817;outline:2px solid #ff7181;outline-offset:4px}
-.cta-action:active{transform:perspective(700px) translateY(3px) translateZ(-2px) scale(.99);box-shadow:0 2px 0 #51040d,0 4px 7px #000b,inset 0 2px 0 #ffb0b8}
-.cta-hint{margin:0;color:#c35b6b;text-align:center;font:9px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.22em;text-transform:uppercase;text-shadow:0 1px 2px #000}
-@keyframes ctaBreath{0%,100%{transform:perspective(700px) translateY(0) translateZ(0) scale(1);box-shadow:0 5px 0 #51040d,0 8px 13px #000b,inset 0 2px 0 #ffb0b8,inset 0 -4px 0 #650817}50%{transform:perspective(700px) translateY(-2px) translateZ(8px) scale(1.025);box-shadow:0 8px 0 #51040d,0 13px 18px #000c,0 0 13px #ed234833,inset 0 2px 0 #ffb0b8,inset 0 -4px 0 #650817}}
-@media(max-width:760px){.cta-panel{grid-template-columns:64px minmax(0,1fr);gap:15px;padding:20px 18px;margin-bottom:38px}.cta-target{width:62px;height:62px}.cta-target span{width:32px;height:32px}.cta-target span:before{inset:6px}.cta-target span:after{left:10px;top:10px}.cta-action-wrap{grid-column:1/-1;margin-left:0}.cta-action{min-height:60px}}
-@media(prefers-reduced-motion:reduce){.cta-action{animation:none!important}}
-
 .shell{width:min(1120px,calc(100% - 36px));margin:0 auto;padding:58px 0 42px;position:relative}
 .kicker{display:flex;align-items:center;gap:12px;color:#e15a70;font:600 11px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.24em;text-transform:uppercase}
 .kicker:before{content:"";width:28px;height:1px;background:var(--red);box-shadow:0 0 10px var(--red)}
@@ -61,18 +39,6 @@ h1 span{color:#f04a65}
 </head>
 <body>
 <main class="shell">
-  <section class="cta-panel" aria-label="Interactive mission index access">
-    <div class="cta-target" aria-hidden="true"><span></span></div>
-    <div class="cta-copy">
-      <p class="cta-kicker">F SOCIETY // INTERACTIVE ACCESS</p>
-      <h2 class="cta-title">ENTER THE 3D MISSION INDEX</h2>
-      <p class="cta-description">Explore all eight project sections in an immersive interface.</p>
-    </div>
-    <div class="cta-action-wrap">
-      <a class="cta-action" href="#mission-files">OPEN EXPERIENCE</a>
-      <p class="cta-hint">CLICK TO INITIALIZE</p>
-    </div>
-  </section>
   <div class="kicker">F Society // Secure Documentation Interface</div>
   <h1>Mission File <span>Index</span></h1>
   <p class="intro">Move the pointer across each panel. The card responds to its position with a restrained 3D tilt, directional light and layered depth. Select a panel to jump directly to that section in the project README.</p>
