@@ -74,34 +74,105 @@
 </g>
 <text x="204" y="132" font-family="monospace" font-size="11" letter-spacing="1.8" fill="#c18b91">FSOCIETY  //  CONTROLLED ASSESSMENT FLOW</text>
 
-<!-- Recessed glass technical bay housing the original six-node methodology flow -->
+<!-- Rounded, machined glass module: premium layered hardware housing for the original six-node flow -->
 <g filter="url(#softShadow)">
- <path d="M820 18L831 12H1148L1160 23V143L1148 153H831L820 143Z" fill="#050609" stroke="#5c0b17" stroke-width="1.4"/>
- <path d="M825 22L835 16H1145L1155 25V139L1145 149H835L825 139Z" fill="url(#glass)" stroke="#b51a30" stroke-width="1.2"/>
- <path d="M833 25H1145" stroke="#ff8793" stroke-opacity=".34" stroke-width=".8"/>
- <path d="M833 140H1145" stroke="#8c1525" stroke-opacity=".65" stroke-width=".8"/>
- <path d="M839 31H1138" stroke="#fff" stroke-opacity=".035" stroke-width="8"/>
- <g fill="#ff5268" opacity=".85"><circle cx="840" cy="25" r="2"/><circle cx="849" cy="25" r="2" opacity=".55"/><circle cx="858" cy="25" r="2" opacity=".3"/></g>
+ <rect x="815" y="12" width="350" height="141" rx="17" fill="#020204" stroke="#080609" stroke-width="4"/>
+ <rect x="819" y="14" width="342" height="137" rx="15" fill="#10050a" stroke="#5c0b17" stroke-width="2"/>
+ <rect x="823" y="17" width="334" height="130" rx="13" fill="url(#glass)" stroke="#c51c35" stroke-width="1.35"/>
+ <rect x="828" y="21" width="324" height="122" rx="10" fill="none" stroke="#ff8793" stroke-opacity=".28" stroke-width=".8"/>
+ <rect x="831" y="24" width="318" height="116" rx="8" fill="url(#scan)" opacity=".7"/>
+ <path d="M836 25H1144" stroke="#fff" stroke-opacity=".32" stroke-width="1.1" stroke-linecap="round"/>
+ <path d="M836 28H1144" stroke="#ff536b" stroke-opacity=".38" stroke-width=".65" stroke-linecap="round"/>
+ <path d="M832 135H1148" stroke="#8c1525" stroke-opacity=".8" stroke-width="1"/>
+ <path d="M839 31H1139" stroke="#fff" stroke-opacity=".045" stroke-width="7" stroke-linecap="round"/>
+ <path d="M833 37V124M1150 37V124" stroke="#ff687b" stroke-opacity=".12" stroke-width=".8"/>
+ <g fill="#ff5268" opacity=".9"><circle cx="840" cy="25" r="2.1"/><circle cx="849" cy="25" r="2.1" opacity=".58"/><circle cx="858" cy="25" r="2.1" opacity=".32"/></g>
+ <g fill="#050609" stroke="#9e2638" stroke-width=".7">
+  <circle cx="832" cy="32" r="2.1"/><circle cx="1148" cy="32" r="2.1"/>
+  <circle cx="832" cy="136" r="2.1"/><circle cx="1148" cy="136" r="2.1"/>
+ </g>
+ <path d="M830 29Q830 22 838 22H1140" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1.1"/>
 </g>
 
 <!-- Original flow topology retained: six linked precision connector nodes -->
 <g clip-path="url(#networkClip)">
- <path d="M850 87L892 47L953 47L995 87L1041 47L1102 47" fill="none" stroke="#16050a" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M850 87L892 47L953 47L995 87L1041 47L1102 47" fill="none" stroke="#4b0a15" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M850 87L892 47L953 47L995 87L1041 47L1102 47" fill="none" stroke="url(#redmetal)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#tinyGlow)"/>
- <path d="M850 87L892 47L953 47L995 87L1041 47L1102 47" fill="none" stroke="#ff9ca6" stroke-opacity=".42" stroke-width="1.05" stroke-linecap="round"/>
+ <path d="M850 87L892 47L953 47L995 87L1041 47L1102 47" fill="none" stroke="#050306" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M850 87L892 47L953 47L995 87L1041 47L1102 47" fill="none" stroke="#360711" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M850 87L892 47L953 47L995 87L1041 47L1102 47" fill="none" stroke="url(#redmetal)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" filter="url(#tinyGlow)"/>
+ <path d="M850 85L892 45L953 45L995 85L1041 45L1102 45" fill="none" stroke="#ffb2bb" stroke-opacity=".72" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M850 92L892 52L953 52L995 92L1041 52L1102 52" fill="none" stroke="#650a1b" stroke-opacity=".9" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
  <path d="M842 117H1110" stroke="#8d1425" stroke-width="1.2" stroke-dasharray="2.5 6" opacity=".85"/>
  <path d="M842 121H1110" stroke="#ff4057" stroke-opacity=".12" stroke-width=".6"/>
 </g>
 
-<!-- Machined node housings, ruby cores, silver bevel glints -->
+<!-- Machined node housings with concentric alloy rings, recessed ruby cores and polished edge glints -->
 <g filter="url(#softShadow)">
- <g transform="translate(850 87)"><circle r="14" fill="#050609" stroke="#68101d" stroke-width="2"/><circle r="11.5" fill="url(#glass)" stroke="#ed344c" stroke-width="1.4"/><circle r="7.2" fill="url(#nodeCore)" stroke="#ff9ca6" stroke-width=".8"/><circle r="2.3" fill="#fff" opacity=".82"/><path d="M-6 -8A10 10 0 0 1 5 -9" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1"/></g>
- <g transform="translate(892 47)"><circle r="14" fill="#050609" stroke="#68101d" stroke-width="2"/><circle r="11.5" fill="url(#glass)" stroke="#ed344c" stroke-width="1.4"/><circle r="7.2" fill="url(#nodeCore)" stroke="#ff9ca6" stroke-width=".8"/><circle r="2.3" fill="#fff" opacity=".82"/><path d="M-6 -8A10 10 0 0 1 5 -9" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1"/></g>
- <g transform="translate(953 47)"><circle r="14" fill="#050609" stroke="#68101d" stroke-width="2"/><circle r="11.5" fill="url(#glass)" stroke="#ed344c" stroke-width="1.4"/><circle r="7.2" fill="url(#nodeCore)" stroke="#ff9ca6" stroke-width=".8"/><circle r="2.3" fill="#fff" opacity=".82"/><path d="M-6 -8A10 10 0 0 1 5 -9" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1"/></g>
- <g transform="translate(995 87)"><circle r="14" fill="#050609" stroke="#68101d" stroke-width="2"/><circle r="11.5" fill="url(#glass)" stroke="#ed344c" stroke-width="1.4"/><circle r="7.2" fill="url(#nodeCore)" stroke="#ff9ca6" stroke-width=".8"/><circle r="2.3" fill="#fff" opacity=".82"/><path d="M-6 -8A10 10 0 0 1 5 -9" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1"/></g>
- <g transform="translate(1041 47)"><circle r="14" fill="#050609" stroke="#68101d" stroke-width="2"/><circle r="11.5" fill="url(#glass)" stroke="#ed344c" stroke-width="1.4"/><circle r="7.2" fill="url(#nodeCore)" stroke="#ff9ca6" stroke-width=".8"/><circle r="2.3" fill="#fff" opacity=".82"/><path d="M-6 -8A10 10 0 0 1 5 -9" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1"/></g>
- <g transform="translate(1102 47)"><circle r="14" fill="#050609" stroke="#68101d" stroke-width="2"/><circle r="11.5" fill="url(#glass)" stroke="#ed344c" stroke-width="1.4"/><circle r="7.2" fill="url(#nodeCore)" stroke="#ff9ca6" stroke-width=".8"/><circle r="2.3" fill="#fff" opacity=".82"/><path d="M-6 -8A10 10 0 0 1 5 -9" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1"/></g>
+ <g transform="translate(850 87)">
+  <circle r="15.5" fill="#030407" stroke="#300711" stroke-width="2.2"/>
+  <circle r="13.2" fill="url(#glass)" stroke="#8e1428" stroke-width="1.5"/>
+  <circle r="11.1" fill="none" stroke="#ff596e" stroke-width="1.05"/>
+  <circle r="8.2" fill="url(#nodeCore)" stroke="#ffabb4" stroke-width=".9"/>
+  <circle r="5.1" fill="none" stroke="#650a1a" stroke-width="1"/>
+  <circle r="2.7" fill="#fff1f3" opacity=".9" filter="url(#tinyGlow)"/>
+  <path d="M-7 -9A11.5 11.5 0 0 1 5 -10" fill="none" stroke="#fff" stroke-opacity=".68" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M-9 7A11 11 0 0 0 4 10" fill="none" stroke="#510714" stroke-width="1.1"/>
+  <circle cx="-10.5" cy="-10.5" r="1" fill="#ffb5bd"/>
+ </g>
+ <g transform="translate(892 47)">
+  <circle r="15.5" fill="#030407" stroke="#300711" stroke-width="2.2"/>
+  <circle r="13.2" fill="url(#glass)" stroke="#8e1428" stroke-width="1.5"/>
+  <circle r="11.1" fill="none" stroke="#ff596e" stroke-width="1.05"/>
+  <circle r="8.2" fill="url(#nodeCore)" stroke="#ffabb4" stroke-width=".9"/>
+  <circle r="5.1" fill="none" stroke="#650a1a" stroke-width="1"/>
+  <circle r="2.7" fill="#fff1f3" opacity=".9" filter="url(#tinyGlow)"/>
+  <path d="M-7 -9A11.5 11.5 0 0 1 5 -10" fill="none" stroke="#fff" stroke-opacity=".68" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M-9 7A11 11 0 0 0 4 10" fill="none" stroke="#510714" stroke-width="1.1"/>
+  <circle cx="-10.5" cy="-10.5" r="1" fill="#ffb5bd"/>
+ </g>
+ <g transform="translate(953 47)">
+  <circle r="15.5" fill="#030407" stroke="#300711" stroke-width="2.2"/>
+  <circle r="13.2" fill="url(#glass)" stroke="#8e1428" stroke-width="1.5"/>
+  <circle r="11.1" fill="none" stroke="#ff596e" stroke-width="1.05"/>
+  <circle r="8.2" fill="url(#nodeCore)" stroke="#ffabb4" stroke-width=".9"/>
+  <circle r="5.1" fill="none" stroke="#650a1a" stroke-width="1"/>
+  <circle r="2.7" fill="#fff1f3" opacity=".9" filter="url(#tinyGlow)"/>
+  <path d="M-7 -9A11.5 11.5 0 0 1 5 -10" fill="none" stroke="#fff" stroke-opacity=".68" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M-9 7A11 11 0 0 0 4 10" fill="none" stroke="#510714" stroke-width="1.1"/>
+  <circle cx="-10.5" cy="-10.5" r="1" fill="#ffb5bd"/>
+ </g>
+ <g transform="translate(995 87)">
+  <circle r="15.5" fill="#030407" stroke="#300711" stroke-width="2.2"/>
+  <circle r="13.2" fill="url(#glass)" stroke="#8e1428" stroke-width="1.5"/>
+  <circle r="11.1" fill="none" stroke="#ff596e" stroke-width="1.05"/>
+  <circle r="8.2" fill="url(#nodeCore)" stroke="#ffabb4" stroke-width=".9"/>
+  <circle r="5.1" fill="none" stroke="#650a1a" stroke-width="1"/>
+  <circle r="2.7" fill="#fff1f3" opacity=".9" filter="url(#tinyGlow)"/>
+  <path d="M-7 -9A11.5 11.5 0 0 1 5 -10" fill="none" stroke="#fff" stroke-opacity=".68" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M-9 7A11 11 0 0 0 4 10" fill="none" stroke="#510714" stroke-width="1.1"/>
+  <circle cx="-10.5" cy="-10.5" r="1" fill="#ffb5bd"/>
+ </g>
+ <g transform="translate(1041 47)">
+  <circle r="15.5" fill="#030407" stroke="#300711" stroke-width="2.2"/>
+  <circle r="13.2" fill="url(#glass)" stroke="#8e1428" stroke-width="1.5"/>
+  <circle r="11.1" fill="none" stroke="#ff596e" stroke-width="1.05"/>
+  <circle r="8.2" fill="url(#nodeCore)" stroke="#ffabb4" stroke-width=".9"/>
+  <circle r="5.1" fill="none" stroke="#650a1a" stroke-width="1"/>
+  <circle r="2.7" fill="#fff1f3" opacity=".9" filter="url(#tinyGlow)"/>
+  <path d="M-7 -9A11.5 11.5 0 0 1 5 -10" fill="none" stroke="#fff" stroke-opacity=".68" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M-9 7A11 11 0 0 0 4 10" fill="none" stroke="#510714" stroke-width="1.1"/>
+  <circle cx="-10.5" cy="-10.5" r="1" fill="#ffb5bd"/>
+ </g>
+ <g transform="translate(1102 47)">
+  <circle r="15.5" fill="#030407" stroke="#300711" stroke-width="2.2"/>
+  <circle r="13.2" fill="url(#glass)" stroke="#8e1428" stroke-width="1.5"/>
+  <circle r="11.1" fill="none" stroke="#ff596e" stroke-width="1.05"/>
+  <circle r="8.2" fill="url(#nodeCore)" stroke="#ffabb4" stroke-width=".9"/>
+  <circle r="5.1" fill="none" stroke="#650a1a" stroke-width="1"/>
+  <circle r="2.7" fill="#fff1f3" opacity=".9" filter="url(#tinyGlow)"/>
+  <path d="M-7 -9A11.5 11.5 0 0 1 5 -10" fill="none" stroke="#fff" stroke-opacity=".68" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M-9 7A11 11 0 0 0 4 10" fill="none" stroke="#510714" stroke-width="1.1"/>
+  <circle cx="-10.5" cy="-10.5" r="1" fill="#ffb5bd"/>
+ </g>
 </g>
 
 <!-- Moving signal travels along the existing methodology path -->
