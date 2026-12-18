@@ -92,7 +92,7 @@
   <path d="M244 147H920" stroke="url(#sectionUnderlineDepthGradient)" stroke-width="4.2"/>
   <path d="M244 145.8H920" stroke="#ff9aa6" stroke-width=".85" opacity=".72"/>
 </g>
-<text x="272" y="176" font-family="monospace" font-size="14.67" letter-spacing="2.4" fill="#c18b91">FSOCIETY // CTF COMPLETION</text>
+<text x="272" y="176" font-family="monospace" font-size="14.67" letter-spacing="2.4" fill="#c18b91">FSOCIETY // 3/3 KEYS RECOVERED // ROOM COMPLETED</text>
  <!-- 07 Evidence terminal architecture, with the original 08 Results icons and label -->
 <!-- 3D terminal housing copied from 06; original 07 evidence thumbnails and label retained inside -->
  <g transform="scale(1.3333333333)">
@@ -147,7 +147,7 @@
    <path d="M41.5 21L45 29L54 30L47 36L49 45L41.5 40L34 45L36 36L29 30L38 29Z" fill="#fff0cf" stroke="#f8b7a0" stroke-width=".8"/>
    <path d="M7 4H76" stroke="#fff" stroke-opacity=".32"/>
   </g>
-  <text x="836" y="143" font-family="monospace" font-size="8.2" letter-spacing=".7" fill="#c98b93">ROOT ACCESS / CTF COMPLETE / VERIFIED</text>
+  <text x="836" y="143" font-family="monospace" font-size="8.2" letter-spacing=".7" fill="#c98b93">ROOT / 3 KEYS / VERIFIED</text>
   <!-- compact activity waveform -->
   <g fill="#ed2944" filter="url(#cubeBloom)">
     <rect x="1082" y="53" width="2.2" height="8"><animate attributeName="height" values="5;10;5" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="56;51;56" dur="1.3s" repeatCount="indefinite"/></rect>
