@@ -37,9 +37,9 @@
 
 <div align="center">
 
-  <sub>WANT A MORE IMMERSIVE EXPERIENCE?</sub><br>
-  <a href="https://john-root-opsec.github.io/mr-robot-root-access/interactive-navigation/"><strong>↗ EXPLORE THE INTERACTIVE 3D MISSION INDEX</strong></a><br>
-  <sub>Explore the eight mission sections through an interactive 3D interface.</sub>
+  <a href="https://john-root-opsec.github.io/mr-robot-root-access/interactive-navigation/">
+    <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/ui/interactive-navigation-cta.svg?v=0400c881" alt="Explore the interactive 3D mission index — navigate all eight project sections through an immersive interface" width="100%">
+  </a>
 
 </div>
 
