@@ -56,8 +56,8 @@
  </g>
   <g transform="translate(58 0)"><rect x="16" y="16" width="44" height="44" rx="10" fill="url(#iconMetal)" stroke="#8e1a30" stroke-width="1.35"/>
 <rect x="19" y="19" width="38" height="38" rx="8" fill="url(#iconMetal)" stroke="#581124" stroke-width=".85"/>
-<g transform="translate(24 16)" fill="none" stroke="#d52b46" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" filter="url(#iconGlow)"><rect x="3" y="5" width="34" height="29" rx="3"/><circle cx="13" cy="15" r="3"/><path d="m5 30 10-9 6 5 5-6 9 10M9 38h22"/></g>
-<g transform="translate(24 16)" fill="none" stroke="#e3a0aa" stroke-width=".55" stroke-linecap="round" stroke-linejoin="round" opacity=".65"><rect x="3" y="5" width="34" height="29" rx="3"/><circle cx="13" cy="15" r="3"/><path d="m5 30 10-9 6 5 5-6 9 10M9 38h22"/></g></g>
+<g transform="translate(18 16)" fill="none" stroke="#d52b46" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" filter="url(#iconGlow)"><rect x="3" y="5" width="34" height="29" rx="3"/><circle cx="13" cy="15" r="3"/><path d="m5 30 10-9 6 5 5-6 9 10M9 38h22"/></g>
+<g transform="translate(18 16)" fill="none" stroke="#e3a0aa" stroke-width=".55" stroke-linecap="round" stroke-linejoin="round" opacity=".65"><rect x="3" y="5" width="34" height="29" rx="3"/><circle cx="13" cy="15" r="3"/><path d="m5 30 10-9 6 5 5-6 9 10M9 38h22"/></g></g>
  </g>
  
  <text x="130" y="51" fill="url(#type)" font-family="Arial,Helvetica,sans-serif" font-size="15.2" font-weight="900" letter-spacing="1.25" filter="url(#softShadow)">PRACTICAL EVIDENCE</text>
