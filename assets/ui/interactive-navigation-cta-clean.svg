@@ -22,6 +22,19 @@
     <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope=".7"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
   <pattern id="scan" width="5" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H5" stroke="#fff" stroke-opacity=".035"/></pattern>
+
+  <filter id="textDepth" x="-20%" y="-30%" width="140%" height="170%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="1.2" result="textBlur"/>
+    <feOffset in="textBlur" dx="0" dy="3" result="textOffset"/>
+    <feComponentTransfer in="textOffset" result="textShadow"><feFuncA type="linear" slope=".8"/></feComponentTransfer>
+    <feMerge><feMergeNode in="textShadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="buttonDepth" x="-25%" y="-35%" width="150%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="buttonBlur"/>
+    <feOffset in="buttonBlur" dx="0" dy="5" result="buttonOffset"/>
+    <feComponentTransfer in="buttonOffset" result="buttonShadow"><feFuncA type="linear" slope=".85"/></feComponentTransfer>
+    <feMerge><feMergeNode in="buttonShadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
 </defs>
 <rect x="8" y="8" width="1184" height="174" rx="14" fill="#000" opacity=".85"/>
 <rect x="12" y="6" width="1176" height="170" rx="13" fill="url(#bg)" stroke="url(#frame)" stroke-width="2.2" filter="url(#shadow)"/>
@@ -38,16 +51,22 @@
 </g>
 <g font-family="Arial, Helvetica, sans-serif">
   <text x="184" y="47" fill="#ff5365" font-size="13" font-weight="700" letter-spacing="3">F SOCIETY // INTERACTIVE ACCESS</text>
-  <text x="184" y="88" fill="#fff" font-size="31" font-weight="900" letter-spacing="1">ENTER THE 3D MISSION INDEX</text>
+  <text x="184" y="88" fill="#fff" font-size="31" font-weight="900" letter-spacing="1" filter="url(#textDepth)">ENTER THE 3D MISSION INDEX</text>
   <text x="184" y="119" fill="#d8d0d2" font-size="17">Explore all eight project sections in an immersive interface.</text>
   <path d="M184 139H770" stroke="#9a071a" stroke-width="1.2" opacity=".85"/>
 </g>
 <g transform="translate(858 52)" filter="url(#shadow)">
+  <rect x="2" y="7" width="270" height="78" rx="11" fill="#000" stroke="#51040d" stroke-width="2"/>
+  <rect x="1" y="1" width="272" height="80" rx="10" fill="none" stroke="#ff4357" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M18 15H256" stroke="#ff9aa3" stroke-opacity=".42" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M18 69H256" stroke="#51040d" stroke-width="2" stroke-linecap="round"/>
+  <g filter="url(#buttonDepth)">
   <rect width="274" height="82" rx="10" fill="#180306" stroke="#ff4357" stroke-width="1.8"/>
   <rect x="5" y="5" width="264" height="72" rx="7" fill="none" stroke="#8f1020" stroke-width="1"/>
   <rect x="12" y="12" width="250" height="58" rx="5" fill="url(#button)" stroke="#ff9aa3" stroke-opacity=".75"/>
   
-  <text x="137" y="47" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="900" letter-spacing="1.2" text-anchor="middle">OPEN EXPERIENCE</text>
+  <text x="137" y="47" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="900" letter-spacing="1.2" text-anchor="middle" filter="url(#textDepth)">OPEN EXPERIENCE</text>
+  </g>
 </g>
 <text x="995" y="151" fill="#c35b6b" font-family="monospace" font-size="9" letter-spacing="2" text-anchor="middle">CLICK TO INITIALIZE</text>
 </svg>
