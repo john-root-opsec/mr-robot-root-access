@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="430" viewBox="0 0 1600 430" role="img" aria-labelledby="title desc">
-<title id="title">CTF COMPLETED — MR. ROBOT ROOT ACCESS RESULTS</title>
+<title id="title">MR. ROBOT — FINAL CTF COMPLETION</title>
 <desc id="desc">Final results: initial access obtained, privilege escalation to root, three CTF keys recovered, room completed, and root-level access obtained in the authorized lab. Open the TryHackMe Mr Robot room.</desc>
 <defs>
  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#020203"/><stop offset=".48" stop-color="#16050a"/><stop offset="1" stop-color="#030304"/></linearGradient>
@@ -34,23 +34,14 @@
  
  <circle cx="870" cy="35" r="2.2" fill="#ff536b" filter="url(#glow)"><animate attributeName="opacity" values=".35;1;.35" dur="2.8s" repeatCount="indefinite"/></circle>
 </g>
-<!-- 08 sculpted metallic badge -->
-<g filter="url(#shadow)">
- <path d="M98 47L121 25H178L201 47V184L178 207H121L98 184Z" fill="#080306" stroke="#26060d" stroke-width="5"/>
- <path d="M103 47L124 29H175L196 47V181L175 202H124L103 181Z" fill="url(#edge)" stroke="#ff687b" stroke-width="2.4"/>
- <path d="M110 51L128 36H171L189 51V177L171 195H128L110 177Z" fill="url(#ruby)" stroke="#ffb0b9" stroke-width="1.2"/>
- <path d="M116 55L132 42H167L183 55V173L167 189H132L116 173Z" fill="none" stroke="#4e0712" stroke-width="2"/>
- <path d="M121 57L134 47H165L178 57" fill="none" stroke="#fff0f2" stroke-opacity=".72" stroke-width="1.2"/>
- <text x="150" y="132" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700" fill="#fff" stroke="#6b0b1b" stroke-width="1.4" paint-order="stroke">08</text>
-</g>
 <!-- Title block, matched to ROOT ACCESS banner -->
 <g font-family="Arial,Helvetica,sans-serif">
- <text x="242" y="112" font-size="51" font-weight="900" letter-spacing="1.3" fill="#160308" stroke="#080205" stroke-width="8" paint-order="stroke" filter="url(#shadow)">CTF COMPLETED</text>
- <text x="242" y="105" font-size="51" font-weight="900" letter-spacing="1.3" fill="url(#steel)" stroke="#fff" stroke-opacity=".28" stroke-width="1" paint-order="stroke">CTF COMPLETED</text>
- <path d="M244 126H920" stroke="#350810" stroke-width="4" opacity=".8"/>
- <path d="M244 124H920" stroke="#e72b45" stroke-width="2.4" filter="url(#glow)"/>
- <path d="M244 128H920" stroke="#ff9aa6" stroke-opacity=".28" stroke-width=".7"/>
- <text x="245" y="153" font-family="monospace" font-size="13" letter-spacing="1.7" fill="#c7a2a8">FSOCIETY  //  ROOT-LEVEL ACCESS VERIFIED  //  08</text>
+ <text x="100" y="112" font-size="51" font-weight="900" letter-spacing="1.3" fill="#160308" stroke="#080205" stroke-width="8" paint-order="stroke" filter="url(#shadow)">CTF COMPLETED</text>
+ <text x="100" y="105" font-size="51" font-weight="900" letter-spacing="1.3" fill="url(#steel)" stroke="#fff" stroke-opacity=".28" stroke-width="1" paint-order="stroke">CTF COMPLETED</text>
+ <path d="M102 126H920" stroke="#350810" stroke-width="4" opacity=".8"/>
+ <path d="M102 124H920" stroke="#e72b45" stroke-width="2.4" filter="url(#glow)"/>
+ <path d="M102 128H920" stroke="#ff9aa6" stroke-opacity=".28" stroke-width=".7"/>
+ <text x="103" y="153" font-family="monospace" font-size="13" letter-spacing="1.7" fill="#c7a2a8">FSOCIETY  //  ROOT-LEVEL ACCESS VERIFIED</text>
 </g>
 <!-- Right glass results console with animated 3D achievement icons -->
 <g filter="url(#shadow)">
