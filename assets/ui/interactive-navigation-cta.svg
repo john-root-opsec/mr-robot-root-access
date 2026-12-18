@@ -44,8 +44,8 @@
   <rect width="274" height="82" rx="10" fill="#180306" stroke="#ff4357" stroke-width="1.8"/>
   <rect x="5" y="5" width="264" height="72" rx="7" fill="none" stroke="#8f1020" stroke-width="1"/>
   <rect x="12" y="12" width="250" height="58" rx="5" fill="url(#button)" stroke="#ff9aa3" stroke-opacity=".75"/>
-  <path d="M31 41H67M54 27l14 14-14 14" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="151" y="47" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="900" letter-spacing="1.2" text-anchor="middle">OPEN EXPERIENCE</text>
+  
+  <text x="137" y="47" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="900" letter-spacing="1.2" text-anchor="middle">OPEN EXPERIENCE</text>
 </g>
 <text x="995" y="151" fill="#c35b6b" font-family="monospace" font-size="9" letter-spacing="2" text-anchor="middle">CLICK TO INITIALIZE</text>
 </svg>
