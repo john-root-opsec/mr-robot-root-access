@@ -11,14 +11,6 @@
 </div>
 
 <div align="center">
-
-  <a href="https://htmlpreview.github.io/?https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/interactive-navigation/index.html"><strong>↗ OPEN INTERACTIVE 3D MISSION NAVIGATION</strong></a>
-  <br>
-  <sub>Move your pointer across the eight mission panels to activate the 3D proximity effect.</sub>
-
-</div>
-
-<div align="center">
   <img src="./assets/ui/operational-overview.svg" alt="MR. ROBOT operational metadata and technical profile" width="100%">
 </div>
 
@@ -42,6 +34,14 @@
     <td width="50%" align="center"><a href="#results"><img src="./assets/ui/navigation/08-results.svg?v=2582c62167fdbf7055e1e942223f69a00a18874c" alt="08 Results" width="100%"></a></td>
   </tr>
 </table>
+
+<div align="center">
+
+  <sub>WANT A MORE IMMERSIVE EXPERIENCE?</sub><br>
+  <a href="https://john-root-opsec.github.io/mr-robot-root-access/interactive-navigation/"><strong>↗ EXPLORE THE INTERACTIVE 3D MISSION INDEX</strong></a><br>
+  <sub>Explore the eight mission sections through an interactive 3D interface.</sub>
+
+</div>
 
 ---
 
