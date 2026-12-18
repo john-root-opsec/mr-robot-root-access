@@ -105,7 +105,7 @@
 <path d="M200 111H716" stroke="#e51c34" stroke-width="3.5" opacity=".22" filter="url(#softGlow)"/>
 <path d="M200 111H716" stroke="#ed243e" stroke-width="1.7"/>
 <path d="M200 113H520" stroke="#ff9ca5" stroke-opacity=".25" stroke-width=".7"/>
-<text x="202" y="133" font-family="monospace" font-size="11.5" letter-spacing="1.8" fill="#c59a9f">FSOCIETY  //  MISSION PARAMETERS &amp; VALIDATION  //  02</text>
+<text x="202" y="133" font-family="monospace" font-size="11.5" letter-spacing="1.8" fill="#c59a9f">FSOCIETY  //  MISSION PARAMETERS &amp; VALIDATION</text>
 
 
 <!-- Realistic 3D Linux terminal with a holographic cube core -->
@@ -196,7 +196,7 @@
   </g>
   <!-- lower terminal status -->
   <circle cx="837" cy="143" r="2.1" fill="#ff344d"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></circle>
-  <text x="846" y="146" font-family="monospace" font-size="6.5" letter-spacing=".7" fill="#b66c78">MISSION OBJECTIVES // 02</text>
+  <text x="846" y="146" font-family="monospace" font-size="6.5" letter-spacing=".7" fill="#b66c78">MISSION OBJECTIVES</text>
   <path d="M1120 146H1144" stroke="#ff5267" stroke-opacity=".55" stroke-width=".8"/>
 </g>
 
