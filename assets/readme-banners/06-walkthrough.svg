@@ -16,6 +16,18 @@
  <filter id="redGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feColorMatrix in="b" type="matrix" values="1 0 0 0 .2 0 .15 0 0 0 0 0 .2 0 0 0 0 0 .8 0" result="r"/><feMerge><feMergeNode in="r"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <clipPath id="inside"><rect x="12" y="10" width="1576" height="215" rx="19"/></clipPath>
  <clipPath id="screen"><path d="M1082 48L1100 34H1511L1530 49V179L1513 195H1082Z"/></clipPath>
+  <linearGradient id="sectionUnderlineDepthGradient" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ff596c"/>
+    <stop offset=".52" stop-color="#ed243e"/>
+    <stop offset="1" stop-color="#9d1027"/>
+  </linearGradient>
+  <filter id="sectionUnderlineDepthShadow" x="-5%" y="-100%" width="110%" height="400%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="1.8" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="offset"/>
+    <feFlood flood-color="#050003" flood-opacity=".95" result="dark"/>
+    <feComposite in="dark" in2="offset" operator="in" result="shadow"/>
+    <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
 </defs>
 <!-- Obsidian chassis and layered frame: same geometry and proportions as TOOLS -->
 <rect x="4" y="4" width="1592" height="227" rx="23" fill="#010102" stroke="#24070e" stroke-width="3"/>
@@ -47,6 +59,13 @@
  <!-- Title and subtitle: typography scale copied from TOOLS system -->
 <text x="272" y="134.67" font-family="Arial,Helvetica,sans-serif" font-size="57.33" font-weight="900" letter-spacing="2" fill="#160307" stroke="#190307" stroke-width="10.67" filter="url(#shadow)">WALKTHROUGH</text>
 <text x="266.67" y="125.33" font-family="Arial,Helvetica,sans-serif" font-size="57.33" font-weight="900" letter-spacing="2" fill="url(#steel)" stroke="#fff" stroke-opacity=".22" stroke-width=".93">WALKTHROUGH</text>
+
+<g id="sectionUnderlineDepth" filter="url(#sectionUnderlineDepthShadow)" stroke-linecap="round">
+  <path d="M272 149.5H933" stroke="#23030a" stroke-width="8" opacity=".96"/>
+  <path d="M272 148H933" stroke="#690b1b" stroke-width="6"/>
+  <path d="M272 147H933" stroke="url(#sectionUnderlineDepthGradient)" stroke-width="4.2"/>
+  <path d="M272 145.8H933" stroke="#ff9aa6" stroke-width=".85" opacity=".72"/>
+</g>
 <text x="272" y="176" font-family="monospace" font-size="14.67" letter-spacing="2.4" fill="#c18b91">FSOCIETY // ENUMERATION TO ROOT CONTEXT // 06</text>
  <path d="M272 148H933.33" stroke="#ed243e" stroke-width="2.27"/>
  <path d="M224 48L242 35H910" fill="none" stroke="#9f172c" stroke-width="1.3"/>
