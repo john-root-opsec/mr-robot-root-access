@@ -14,7 +14,19 @@
  <filter id="shadow" x="-30%" y="-40%" width="170%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dx="5" dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".9"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <filter id="glow" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <radialGradient id="vignette"><stop offset="0" stop-color="#4a0b18" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".8"/></radialGradient>
-<clipPath id="side-rack-module-1-clip"><path d="M862.68 63.61 L905.32 54.73 L905.32 66 L862.68 72.99Z"/></clipPath><clipPath id="side-rack-module-2-clip"><path d="M862.68 74.39 L905.32 67.69 L905.32 78.97 L862.68 83.76Z"/></clipPath><clipPath id="side-rack-module-3-clip"><path d="M862.68 85.16 L905.32 80.65 L905.32 91.93 L862.68 94.53Z"/></clipPath><clipPath id="side-rack-module-4-clip"><path d="M862.68 95.93 L905.32 93.61 L905.32 104.89 L862.68 105.3Z"/></clipPath><clipPath id="side-rack-module-5-clip"><path d="M862.68 106.7 L905.32 106.57 L905.32 117.85 L862.68 116.07Z"/></clipPath><clipPath id="side-rack-module-6-clip"><path d="M862.68 117.47 L905.32 119.54 L905.32 130.81 L862.68 126.85Z"/></clipPath><clipPath id="front-rack-module-1-clip"><path d="M951.26 46.11 L1068.74 37.43 L1068.74 49.46 L951.26 57.75Z"/></clipPath><clipPath id="front-rack-module-2-clip"><path d="M951.26 59.48 L1068.74 51.26 L1068.74 63.3 L951.26 71.12Z"/></clipPath><clipPath id="front-rack-module-3-clip"><path d="M951.26 72.86 L1068.74 65.09 L1068.74 77.13 L951.26 84.5Z"/></clipPath><clipPath id="front-rack-module-4-clip"><path d="M951.26 86.24 L1068.74 78.92 L1068.74 90.96 L951.26 97.88Z"/></clipPath><clipPath id="front-rack-module-5-clip"><path d="M951.26 99.62 L1068.74 92.75 L1068.74 104.79 L951.26 111.26Z"/></clipPath><clipPath id="front-rack-module-6-clip"><path d="M951.26 113 L1068.74 106.58 L1068.74 118.62 L951.26 124.64Z"/></clipPath><clipPath id="front-rack-module-7-clip"><path d="M951.26 126.37 L1068.74 120.42 L1068.74 132.45 L951.26 138.01Z"/></clipPath><clipPath id="sideRackFaceClip"><path d="M858 60L910 48L910 137L858 131Z"/></clipPath><clipPath id="frontRackFaceClip"><path d="M944 40L1076 30L1076 139L944 145Z"/></clipPath></defs>
+<clipPath id="side-rack-module-1-clip"><path d="M862.68 63.61 L905.32 54.73 L905.32 66 L862.68 72.99Z"/></clipPath><clipPath id="side-rack-module-2-clip"><path d="M862.68 74.39 L905.32 67.69 L905.32 78.97 L862.68 83.76Z"/></clipPath><clipPath id="side-rack-module-3-clip"><path d="M862.68 85.16 L905.32 80.65 L905.32 91.93 L862.68 94.53Z"/></clipPath><clipPath id="side-rack-module-4-clip"><path d="M862.68 95.93 L905.32 93.61 L905.32 104.89 L862.68 105.3Z"/></clipPath><clipPath id="side-rack-module-5-clip"><path d="M862.68 106.7 L905.32 106.57 L905.32 117.85 L862.68 116.07Z"/></clipPath><clipPath id="side-rack-module-6-clip"><path d="M862.68 117.47 L905.32 119.54 L905.32 130.81 L862.68 126.85Z"/></clipPath><clipPath id="front-rack-module-1-clip"><path d="M951.26 46.11 L1068.74 37.43 L1068.74 49.46 L951.26 57.75Z"/></clipPath><clipPath id="front-rack-module-2-clip"><path d="M951.26 59.48 L1068.74 51.26 L1068.74 63.3 L951.26 71.12Z"/></clipPath><clipPath id="front-rack-module-3-clip"><path d="M951.26 72.86 L1068.74 65.09 L1068.74 77.13 L951.26 84.5Z"/></clipPath><clipPath id="front-rack-module-4-clip"><path d="M951.26 86.24 L1068.74 78.92 L1068.74 90.96 L951.26 97.88Z"/></clipPath><clipPath id="front-rack-module-5-clip"><path d="M951.26 99.62 L1068.74 92.75 L1068.74 104.79 L951.26 111.26Z"/></clipPath><clipPath id="front-rack-module-6-clip"><path d="M951.26 113 L1068.74 106.58 L1068.74 118.62 L951.26 124.64Z"/></clipPath><clipPath id="front-rack-module-7-clip"><path d="M951.26 126.37 L1068.74 120.42 L1068.74 132.45 L951.26 138.01Z"/></clipPath><clipPath id="sideRackFaceClip"><path d="M858 60L910 48L910 137L858 131Z"/></clipPath><clipPath id="frontRackFaceClip"><path d="M944 40L1076 30L1076 139L944 145Z"/></clipPath>  <linearGradient id="sectionUnderlineDepthGradient" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ff596c"/>
+    <stop offset=".52" stop-color="#ed243e"/>
+    <stop offset="1" stop-color="#9d1027"/>
+  </linearGradient>
+  <filter id="sectionUnderlineDepthShadow" x="-5%" y="-100%" width="110%" height="400%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="1.8" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="offset"/>
+    <feFlood flood-color="#050003" flood-opacity=".95" result="dark"/>
+    <feComposite in="dark" in2="offset" operator="in" result="shadow"/>
+    <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
 <rect width="1200" height="176" rx="14" fill="#000"/><rect x="3" y="3" width="1194" height="170" rx="13" fill="url(#bg)"/>
 <ellipse cx="620" cy="86" rx="560" ry="145" fill="url(#atmosphere)"></ellipse>
 <rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#microgrid)"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#scan)"/><rect x="2" y="2" width="1196" height="172" rx="12" fill="url(#vignette)"/>
@@ -42,7 +54,14 @@
 
 
 
-<path d="M204 111H700" stroke="#ed243e" stroke-width="1.7"/>
+
+
+<g id="sectionUnderlineDepth" filter="url(#sectionUnderlineDepthShadow)" stroke-linecap="round">
+  <path d="M204 112.5H700" stroke="#23030a" stroke-width="8" opacity=".96"/>
+  <path d="M204 111H700" stroke="#690b1b" stroke-width="6"/>
+  <path d="M204 110H700" stroke="url(#sectionUnderlineDepthGradient)" stroke-width="4.2"/>
+  <path d="M204 108.8H700" stroke="#ff9aa6" stroke-width=".85" opacity=".72"/>
+</g>
 <text x="204" y="132" font-family="monospace" font-size="12" letter-spacing="1.6" fill="#c18b91">FSOCIETY  //  KALI LINUX / TRYHACKME LAB</text>
 
 <defs>
