@@ -160,10 +160,11 @@
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
   <!-- Nmap service discovery output -->
+  <text x="835" y="78" font-family="monospace" font-size="7.4" fill="#d9d1d4">Nmap service discovery</text>
   <g font-family="monospace" font-size="8.1">
-    <text x="835" y="82" fill="#9e9298">PORT</text><text x="879" y="82" fill="#9e9298">STATE</text><text x="928" y="82" fill="#9e9298">SERVICE</text>
-    <text x="835" y="96" fill="#d9d1d4">22/tcp</text><text x="879" y="96" fill="#ff5368">open</text><text x="928" y="96" fill="#d9d1d4">ssh</text>
-    <text x="835" y="110" fill="#d9d1d4">80/tcp</text><text x="879" y="110" fill="#ff5368">open</text><text x="928" y="110" fill="#d9d1d4">http</text>
+    <text x="835" y="94" fill="#9e9298">PORT</text><text x="879" y="94" fill="#9e9298">STATE</text><text x="928" y="94" fill="#9e9298">SERVICE</text>
+    <text x="835" y="108" fill="#d9d1d4">22/tcp</text><text x="879" y="108" fill="#ff5368">open</text><text x="928" y="108" fill="#d9d1d4">ssh</text>
+    <text x="835" y="122" fill="#d9d1d4">80/tcp</text><text x="879" y="122" fill="#ff5368">open</text><text x="928" y="122" fill="#d9d1d4">http</text>
   </g>
   <!-- compact activity waveform -->
   <g fill="#ed2944" filter="url(#cubeBloom)">
