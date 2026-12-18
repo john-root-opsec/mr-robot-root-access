@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-labelledby="title desc">
+  <title id="title">Interactive 3D Mission Index</title>
+  <desc id="desc">Open the interactive 3D navigation experience for the Mr. Robot Root Access project.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18090e"/>
+      <stop offset=".52" stop-color="#10090d"/>
+      <stop offset="1" stop-color="#08090d"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6e172b"/>
+      <stop offset=".5" stop-color="#e13b5c"/>
+      <stop offset="1" stop-color="#641426"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff3159"/>
+      <stop offset="1" stop-color="#a91638"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#7e263a" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="8" y="8" width="1184" height="160" rx="13" fill="#030407" opacity=".8"/>
+  <rect x="12" y="6" width="1176" height="156" rx="11" fill="url(#panel)" stroke="url(#edge)" stroke-width="2"/>
+  <rect x="20" y="14" width="1160" height="140" rx="8" fill="url(#grid)" stroke="#8e263e" stroke-opacity=".55"/>
+  <path d="M34 34V24H1166V34" fill="none" stroke="#d83a59" stroke-opacity=".8" stroke-width="2"/>
+  <path d="M34 142V150H1166V142" fill="none" stroke="#702037" stroke-width="1.5"/>
+  <rect x="42" y="44" width="5" height="88" rx="2" fill="url(#accent)" filter="url(#glow)"/>
+  <g transform="translate(76 52)">
+    <rect width="72" height="72" rx="12" fill="#1b0a10" stroke="#bd294b" stroke-width="2"/>
+    <rect x="6" y="6" width="60" height="60" rx="8" fill="none" stroke="#e44765" stroke-opacity=".55"/>
+    <path d="M24 48 45 27M30 27h15v15" fill="none" stroke="#ff5270" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="36" cy="36" r="29" fill="none" stroke="#9b1e3b" stroke-opacity=".45"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="174" y="48" fill="#e65a75" font-size="13" font-weight="700" letter-spacing="3">OPTIONAL INTERACTIVE EXPERIENCE</text>
+    <text x="174" y="87" fill="#f4e9ec" font-size="30" font-weight="700" letter-spacing="1.2">EXPLORE THE 3D MISSION INDEX</text>
+    <text x="174" y="116" fill="#b8a5ab" font-size="17" letter-spacing=".25">Navigate all eight project sections through an immersive interface.</text>
+  </g>
+  <g transform="translate(1042 48)" opacity=".9">
+    <rect x="0" y="0" width="98" height="76" rx="7" fill="#16090e" stroke="#a72a46" stroke-width="1.5"/>
+    <rect x="7" y="7" width="84" height="62" rx="4" fill="none" stroke="#6f1d32"/>
+    <path d="M16 22h66M16 36h48M16 50h58" stroke="#c63857" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="77" cy="50" r="5" fill="#ed4566" filter="url(#glow)"/>
+    <text x="49" y="91" fill="#a95b6d" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" letter-spacing="2">ROOT ACCESS</text>
+  </g>
+  <path d="M174 136H950" stroke="#8e263e" stroke-opacity=".5"/>
+</svg>
