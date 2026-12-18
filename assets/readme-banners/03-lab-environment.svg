@@ -43,7 +43,7 @@
 
 
 <path d="M204 111H700" stroke="#ed243e" stroke-width="1.7"/>
-<text x="204" y="132" font-family="monospace" font-size="12" letter-spacing="1.6" fill="#c18b91">FSOCIETY  //  KALI LINUX / TRYHACKME LAB  //  03</text>
+<text x="204" y="132" font-family="monospace" font-size="12" letter-spacing="1.6" fill="#c18b91">FSOCIETY  //  KALI LINUX / TRYHACKME LAB</text>
 
 <defs>
 <linearGradient id="dc-room" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#090a0e"/><stop offset=".55" stop-color="#111218"/><stop offset="1" stop-color="#050609"/></linearGradient>
