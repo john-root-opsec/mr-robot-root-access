@@ -113,7 +113,7 @@
 
 <!-- Extruded steel title and illuminated underline -->
 <text x="204" y="101" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.8" fill="#160307" stroke="#190307" stroke-width="8" paint-order="stroke fill" filter="url(#depth)">TOOLS</text>
-<text x="200" y="94" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.8" fill="url(#steel)" stroke="#fff" stroke-opacity=".25" stroke-width=".8">OBJECTIVES</text>
+<text x="200" y="94" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.8" fill="url(#steel)" stroke="#fff" stroke-opacity=".25" stroke-width=".8">TOOLS</text>
 
 
 
