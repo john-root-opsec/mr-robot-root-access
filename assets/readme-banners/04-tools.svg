@@ -30,7 +30,7 @@
 <text x="204" y="101" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="#160307" stroke="#190307" stroke-width="8" filter="url(#shadow)">TOOLS</text>
 <text x="200" y="94" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.5" fill="url(#steel)" stroke="#fff" stroke-opacity=".22" stroke-width=".7">TOOLS</text>
 <path d="M204 111H700" stroke="#e51c34" stroke-width="2" filter="url(#glow)"/>
-<text x="204" y="132" font-family="monospace" font-size="12" letter-spacing="1.6" fill="#c18b91">FSOCIETY  //  RECON &amp; ANALYSIS TOOLKIT  //  04</text>
+<text x="204" y="132" font-family="monospace" font-size="12" letter-spacing="1.6" fill="#c18b91">FSOCIETY  //  RECON &amp; ANALYSIS TOOLKIT</text>
 <g transform="translate(858 20) rotate(-2 135 62.5)" filter="url(#shadow)">
  <path d="M8 8L262 0L270 9V117L261 125H0V16Z" fill="#08090c" stroke="#8d1423" stroke-width="2"/>
  <path d="M0 15L8 8L262 0L269 8V117L261 125H0Z" fill="url(#glass)" stroke="#d51b31" stroke-width="1.5"/>
