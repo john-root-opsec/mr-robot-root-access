@@ -83,7 +83,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="tools"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/04-tools-fixed.svg?v=279f8636bc45ac35bb115eb41a557c097e9ec39c" alt="04 / Tools" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/04-tools-fixed.svg?v=ad41a764e34c079773579c924a1e48c31db1f421" alt="04 / Tools" width="100%">
 </div>
 
 <div align="center">
