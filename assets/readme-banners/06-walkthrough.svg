@@ -160,7 +160,7 @@
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
   <!-- uid=0(root) gid=0(root) output -->
-  <text x="835" y="78" font-family="monospace" font-size="7.4" fill="#d9d1d4">Nmap service discovery</text>
+  <text x="835" y="78" font-family="monospace" font-size="7.4" fill="#d9d1d4">uid=0(root) gid=0(root)</text>
   <g font-family="monospace" font-size="8.1">
     <text x="835" y="94" fill="#d9d1d4">Linux privilege context</text>
     <text x="835" y="108" fill="#d9d1d4">interactive shell session</text>
