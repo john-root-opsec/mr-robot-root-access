@@ -30,7 +30,7 @@
     <td width="50%" align="center"><a href="#walkthrough"><img src="./assets/ui/navigation/06-walkthrough.svg?v=d0103426b89e3282" alt="06 Walkthrough" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="#evidence"><img src="./assets/ui/navigation/07-evidence.svg?v=8e0c742a37fcbbbaf5d0ed1dd76689761438d28c" alt="07 Practical Evidence" width="100%"></a></td>
+    <td width="50%" align="center"><a href="#evidence"><img src="./assets/ui/navigation/07-evidence.svg?v=eebf263bcb707a02f1c12757ac0eafdbfd5f83da" alt="07 Practical Evidence" width="100%"></a></td>
     <td width="50%" align="center"><a href="#results"><img src="./assets/ui/navigation/08-results.svg?v=2582c62167fdbf7055e1e942223f69a00a18874c" alt="08 Results" width="100%"></a></td>
   </tr>
 </table>
