@@ -94,7 +94,6 @@
 </g>
 <text x="272" y="176" font-family="monospace" font-size="14.67" letter-spacing="2.4" fill="#c18b91">FSOCIETY // CTF COMPLETION</text>
  <!-- 07 Evidence terminal architecture, with the original 08 Results icons and label -->
- <g transform="scale(1.3333333333)">
 <!-- 3D terminal housing copied from 06; original 07 evidence thumbnails and label retained inside -->
  <g transform="scale(1.3333333333)">
 <g filter="url(#terminalShadow)">
@@ -201,7 +200,6 @@
 </g>
  </g>
 
- </g>
  <!-- floating ruby cube, same placement and scale language as Evidence Archive -->
  <g transform="translate(1031 44)" filter="url(#shadow)">
   <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -8;0 0;0 6;0 0" keyTimes="0;.25;.5;.75;1" dur="3.8s" repeatCount="indefinite"/>
