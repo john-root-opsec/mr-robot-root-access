@@ -1,65 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="235" viewBox="0 0 1600 235" role="img" aria-labelledby="title desc">
 <title id="title">06 / WALKTHROUGH</title>
-<desc id="desc">MR. ROBOT walkthrough banner with the same realistic 3D Linux terminal and crimson hardware aesthetic, preserving the original root shell output and walkthrough identity.</desc>
+<desc id="desc">A premium crimson and obsidian walkthrough banner matching the MR. ROBOT TOOLS visual system, with a sculpted metallic badge, dimensional typography and an embedded root terminal.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#030303"/><stop offset=".42" stop-color="#100306"/><stop offset="1" stop-color="#020202"/></linearGradient>
-  <radialGradient id="atmosphere"><stop offset="0" stop-color="#7d0a19" stop-opacity=".42"/><stop offset=".48" stop-color="#3b050d" stop-opacity=".18"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient>
-  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".42" stop-color="#d8d5d6"/><stop offset=".75" stop-color="#a7a3a5"/><stop offset="1" stop-color="#656164"/></linearGradient>
-  <linearGradient id="redmetal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9aa3"/><stop offset=".18" stop-color="#ff4357"/><stop offset=".48" stop-color="#d10f29"/><stop offset=".72" stop-color="#9a071a"/><stop offset="1" stop-color="#51040d"/></linearGradient>
-  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
-    <stop stop-color="#3b3940"/><stop offset=".12" stop-color="#17171d"/><stop offset=".52" stop-color="#08090d"/><stop offset=".84" stop-color="#111015"/><stop offset="1" stop-color="#26070e"/>
-  </linearGradient>
-  <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1263d"/><stop offset=".4" stop-color="#6c0917"/><stop offset="1" stop-color="#c51028"/></linearGradient>
-  <linearGradient id="glassShine" x1="0" y1="0" x2="0" y2="1">
-    <stop stop-color="#fff" stop-opacity=".22"/><stop offset=".22" stop-color="#fff" stop-opacity=".025"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
-  </linearGradient>
-  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-    <path d="M24 0H0V24" fill="none" stroke="#a3182c" stroke-opacity=".12" stroke-width=".65"/>
-  </pattern>
-  <pattern id="scanlines" width="4" height="5" patternUnits="userSpaceOnUse">
-    <path d="M0 0H4" stroke="#fff" stroke-opacity=".04"/>
-  </pattern>
-  <filter id="depth" x="-35%" y="-45%" width="180%" height="210%">
-    <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="blur"/>
-    <feOffset dx="4" dy="7" result="offset"/>
-    <feComponentTransfer in="offset"><feFuncA type="linear" slope=".78"/></feComponentTransfer>
-    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
-  </filter>
-  <filter id="redGlow" x="-80%" y="-80%" width="260%" height="260%">
-    <feGaussianBlur stdDeviation="3.2" result="blur"/>
-    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-  </filter>
-  <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
-    <feGaussianBlur stdDeviation="8"/>
-  </filter>
-  <clipPath id="bannerClip"><rect x="2" y="2" width="1196" height="172" rx="13"/></clipPath>
-  <clipPath id="targetClip"><path d="M884 31L906 18H1124L1147 31V143L1128 156H902L884 143Z"/></clipPath>
-
-  <linearGradient id="terminalBody" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#343039"/><stop offset=".12" stop-color="#17171d"/><stop offset=".58" stop-color="#07080c"/><stop offset="1" stop-color="#19070c"/>
-  </linearGradient>
-  <linearGradient id="terminalBar" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#49434b"/><stop offset=".48" stop-color="#24232a"/><stop offset="1" stop-color="#101116"/>
-  </linearGradient>
-  <linearGradient id="terminalEdge" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#ff7887"/><stop offset=".28" stop-color="#d51c36"/><stop offset=".72" stop-color="#5b0a17"/><stop offset="1" stop-color="#f04459"/>
-  </linearGradient>
-  <linearGradient id="cubeFace" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#ff6478" stop-opacity=".28"/><stop offset="1" stop-color="#7c071a" stop-opacity=".08"/>
-  </linearGradient>
-  <radialGradient id="cubeAura">
-    <stop offset="0" stop-color="#ff344f" stop-opacity=".36"/><stop offset=".55" stop-color="#b10b25" stop-opacity=".14"/><stop offset="1" stop-color="#4a0610" stop-opacity="0"/>
-  </radialGradient>
-  <filter id="terminalShadow" x="-25%" y="-30%" width="160%" height="180%">
-    <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feOffset in="b" dx="2" dy="4" result="o"/>
-    <feComponentTransfer in="o"><feFuncA type="linear" slope=".8"/></feComponentTransfer>
-    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
-  </filter>
-  <filter id="cubeBloom" x="-100%" y="-100%" width="300%" height="300%">
-    <feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-  </filter>
-  <clipPath id="terminalWindowClip"><path d="M820 35Q820 19 838 19H1140Q1158 19 1158 37V139Q1158 155 1140 155H837Q820 155 820 139Z"/></clipPath>
-
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#030303"/><stop offset=".42" stop-color="#100306"/><stop offset="1" stop-color="#020202"/></linearGradient>
+ <radialGradient id="amb"><stop offset="0" stop-color="#7d0a19" stop-opacity=".42"/><stop offset=".48" stop-color="#3b050d" stop-opacity=".18"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ruby" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9aa3"/><stop offset=".18" stop-color="#ff4357"/><stop offset=".48" stop-color="#d10f29"/><stop offset=".72" stop-color="#9a071a"/><stop offset="1" stop-color="#51040d"/></linearGradient>
+ <linearGradient id="rubyEdge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9aa3"/><stop offset=".45" stop-color="#d10f29"/><stop offset="1" stop-color="#51040d"/></linearGradient>
+ <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".42" stop-color="#d8d5d6"/><stop offset=".75" stop-color="#a7a3a5"/><stop offset="1" stop-color="#656164"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#34343b"/><stop offset=".18" stop-color="#111217"/><stop offset=".72" stop-color="#050609"/><stop offset="1" stop-color="#260910"/></linearGradient>
+ <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1263d"/><stop offset=".4" stop-color="#6c0917"/><stop offset="1" stop-color="#c51028"/></linearGradient>
+ <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff314b" stop-opacity="0"/><stop offset=".34" stop-color="#ff5368" stop-opacity=".12"/><stop offset=".5" stop-color="#ffe5e7" stop-opacity=".48"/><stop offset=".62" stop-color="#f12a45" stop-opacity=".16"/><stop offset="1" stop-color="#ff314b" stop-opacity="0"/></linearGradient>
+ <pattern id="micro" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b21b34" stroke-opacity=".10" stroke-width=".7"/><circle cx="1" cy="1" r=".7" fill="#ff687a" opacity=".18"/></pattern>
+ <pattern id="scan" width="3" height="6" patternUnits="userSpaceOnUse"><path d="M0 .5H3" stroke="#fff" stroke-opacity=".035" stroke-width=".7"/></pattern>
+ <filter id="shadow" x="-30%" y="-35%" width="170%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/><feOffset dx="5" dy="8" result="off"/><feColorMatrix in="off" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0" result="shade"/><feMerge><feMergeNode in="shade"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="redGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feColorMatrix in="b" type="matrix" values="1 0 0 0 .2 0 .15 0 0 0 0 0 .2 0 0 0 0 0 .8 0" result="r"/><feMerge><feMergeNode in="r"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <clipPath id="inside"><rect x="12" y="10" width="1576" height="215" rx="19"/></clipPath>
+ <clipPath id="screen"><path d="M1082 48L1100 34H1511L1530 49V179L1513 195H1082Z"/></clipPath>
   <linearGradient id="sectionUnderlineDepthGradient" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#ff596c"/>
     <stop offset=".52" stop-color="#ed243e"/>
@@ -73,157 +29,97 @@
     <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
 </defs>
-
-<!-- Obsidian base, burgundy atmosphere and fine surface texture -->
-<rect width="1200" height="176" rx="14" fill="#000"/>
-<rect x="3" y="3" width="1194" height="170" rx="13" fill="url(#bg)"/>
-<ellipse cx="620" cy="86" rx="560" ry="145" fill="url(#atmosphere)">
-  
-</ellipse>
-<rect x="3" y="3" width="1194" height="170" rx="13" fill="url(#grid)"/>
-<rect x="3" y="3" width="1194" height="170" rx="13" fill="url(#scanlines)"/>
-
-<!-- Machined perimeter frame with layered bevels -->
-<rect x="15" y="14" width="1170" height="148" rx="17" fill="none" stroke="#050507" stroke-width="9"/>
-<rect x="15" y="14" width="1170" height="148" rx="17" fill="none" stroke="url(#frame)" stroke-width="2.1"/>
-<rect x="22" y="21" width="1156" height="134" rx="13" fill="none" stroke="#6d101e" stroke-width="1.15"/>
-<path d="M31 43V35Q31 27 40 27H1160Q1169 27 1169 36V43M31 133V141Q31 149 40 149H1160Q1169 149 1169 140V133" fill="none" stroke="#e32940" stroke-opacity=".78" stroke-width="1.4"/>
-<!-- Removed the two diagonal corner strokes as requested. -->
-<path d="M32 49H455M755 49H1168" stroke="#71101d" stroke-width=".8" opacity=".72"/>
-<path d="M40 30H470" stroke="#ff8993" stroke-opacity=".24" stroke-width="1"/>
-
-<!-- Raised, beveled crimson identification plate -->
-<g filter="url(#depth)">
-  <path d="M91 34L108 20H153L172 35V137L154 153H108L91 137Z" fill="#070609" stroke="#f13a50" stroke-width="2.4"/>
-  <path d="M97 37L112 25H150L165 38V134L151 147H111L97 134Z" fill="url(#redmetal)" stroke="#ffabb2" stroke-width="1.2"/>
-  <path d="M103 41L115 30H147L159 41V131L149 141H113L103 131Z" fill="none" stroke="#5b0714" stroke-width="1.6"/>
-  <path d="M106 43L116 35H146" fill="none" stroke="#ffe1e4" stroke-opacity=".72" stroke-width="1.2"/>
-  <path d="M105 48V126" stroke="#ff9aa4" stroke-opacity=".25" stroke-width="1"/>
-  <path d="M112 139H150" stroke="#ff6b7b" stroke-opacity=".55" stroke-width="1"/>
-  <text x="131" y="104" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="900" fill="#fff" stroke="#590711" stroke-width="1.4" paint-order="stroke fill">06</text>
-  <path d="M115 31H146" stroke="#fff" stroke-opacity=".48" stroke-width="1"/>
-</g>
-
-<!-- Precision circuitry leading into the title -->
-<path d="M194 37L210 25H705" fill="none" stroke="#b51a30" stroke-width="1.2"/>
-<path d="M196 42H218" stroke="#ff5265" stroke-width="1.3" opacity=".72"/>
-<circle cx="705" cy="25" r="2.4" fill="#ff3b52" filter="url(#redGlow)">
-  <animate attributeName="opacity" values=".25;1;.25" dur="2.7s" repeatCount="indefinite"/>
-</circle>
-
-<!-- Extruded steel title and illuminated underline -->
-<text x="204" y="101" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.8" fill="#160307" stroke="#190307" stroke-width="8" paint-order="stroke fill" filter="url(#depth)">WALKTHROUGH</text>
-<text x="200" y="94" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="43" font-weight="900" letter-spacing="1.8" fill="url(#steel)" stroke="#fff" stroke-opacity=".25" stroke-width=".8">TOOLS</text>
-
-
-
+<!-- Obsidian chassis and layered frame: same geometry and proportions as TOOLS -->
+<rect x="4" y="4" width="1592" height="227" rx="23" fill="#010102" stroke="#24070e" stroke-width="3"/>
+<rect x="10" y="8" width="1580" height="219" rx="21" fill="url(#bg)" stroke="url(#chrome)" stroke-width="2.5" filter="url(#shadow)"/>
+<rect x="19" y="17" width="1562" height="201" rx="17" fill="none" stroke="#9e172d" stroke-opacity=".72" stroke-width="1.5"/>
+<rect x="27" y="25" width="1546" height="185" rx="13" fill="none" stroke="#ed334d" stroke-opacity=".34" stroke-width="1"/>
+<g clip-path="url(#inside)">
+ <ellipse cx="790" cy="112" rx="730" ry="150" fill="url(#amb)"/>
+ <rect x="12" y="10" width="1576" height="215" fill="url(#micro)"/>
+ <rect x="12" y="10" width="1576" height="215" fill="url(#scan)"/>
+ <path d="M42 58V42Q42 30 56 30H1544Q1558 30 1558 44V62" fill="none" stroke="#ff536b" stroke-opacity=".56" stroke-width="1.8"/>
+ <path d="M42 177V193Q42 205 56 205H1544Q1558 205 1558 191V175" fill="none" stroke="#8d1529" stroke-width="1.4"/>
+ <path d="M50 73L81 49H126L145 35H710M1245 35H1515" fill="none" stroke="#a81a31" stroke-opacity=".7" stroke-width="1.3"/>
+ <path d="M54 190H91M1508 190H1546" stroke="#ff536b" stroke-opacity=".42" stroke-width="1"/>
+ <circle cx="710" cy="35" r="2.2" fill="#ff536b" filter="url(#redGlow)"><animate attributeName="opacity" values=".35;1;.35" dur="2.8s" repeatCount="indefinite"/></circle>
+ <!-- Sculpted six badge -->
+ <g filter="url(#shadow)">
+  <path d="M98 47L121 25H178L201 47V184L178 207H121L98 184Z" fill="#080306" stroke="#26060d" stroke-width="5"/>
+  <path d="M103 47L124 29H175L196 47V181L175 202H124L103 181Z" fill="url(#chrome)" stroke="#ff687b" stroke-width="2.4"/>
+  <path d="M110 51L128 36H171L189 51V177L171 195H128L110 177Z" fill="url(#ruby)" stroke="#ffb0b9" stroke-width="1.2"/>
+  <path d="M116 55L132 42H167L183 55V173L167 189H132L116 173Z" fill="none" stroke="#4e0712" stroke-width="2"/>
+  <path d="M121 57L134 47H165L178 57" fill="none" stroke="#fff0f2" stroke-opacity=".72" stroke-width="1.2"/>
+  <path d="M116 172L132 188H167L183 172" fill="none" stroke="#ff8a99" stroke-opacity=".55" stroke-width="1"/>
+  <text x="150" y="132" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700" fill="#fff" stroke="#6b0b1b" stroke-width="1.4" paint-order="stroke" letter-spacing="-1">06</text>
+  <path d="M111 60L111 170" stroke="#fff" stroke-opacity=".14" stroke-width="1"/>
+  <path d="M184 60L184 170" stroke="#23030a" stroke-opacity=".7" stroke-width="1.5"/>
+ </g>
+ <path d="M104 43L177 29L192 47L118 63Z" fill="url(#sweep)" opacity=".6"><animateTransform attributeName="transform" type="translate" values="-95 0;105 0" dur="6.5s" repeatCount="indefinite"/></path>
+ <!-- Title and subtitle: typography scale copied from TOOLS system -->
+<text x="272" y="134.67" font-family="Arial,Helvetica,sans-serif" font-size="57.33" font-weight="900" letter-spacing="2" fill="#160307" stroke="#190307" stroke-width="10.67" filter="url(#shadow)">WALKTHROUGH</text>
+<text x="266.67" y="125.33" font-family="Arial,Helvetica,sans-serif" font-size="57.33" font-weight="900" letter-spacing="2" fill="url(#steel)" stroke="#fff" stroke-opacity=".22" stroke-width=".93">WALKTHROUGH</text>
 
 <g id="sectionUnderlineDepth" filter="url(#sectionUnderlineDepthShadow)" stroke-linecap="round">
-  <path d="M200 112.5H716" stroke="#23030a" stroke-width="8" opacity=".96"/>
-  <path d="M200 111H716" stroke="#690b1b" stroke-width="6"/>
-  <path d="M200 110H716" stroke="url(#sectionUnderlineDepthGradient)" stroke-width="4.2"/>
-  <path d="M200 108.8H716" stroke="#ff9aa6" stroke-width=".85" opacity=".72"/>
+  <path d="M272 149.5H933" stroke="#23030a" stroke-width="8" opacity=".96"/>
+  <path d="M272 148H933" stroke="#690b1b" stroke-width="6"/>
+  <path d="M272 147H933" stroke="url(#sectionUnderlineDepthGradient)" stroke-width="4.2"/>
+  <path d="M272 145.8H933" stroke="#ff9aa6" stroke-width=".85" opacity=".72"/>
 </g>
-<text x="202" y="133" font-family="monospace" font-size="11.5" letter-spacing="1.8" fill="#c59a9f">FSOCIETY // ENUMERATION TO ROOT CONTEXT</text>
+<text x="272" y="176" font-family="monospace" font-size="14.67" letter-spacing="2.4" fill="#c18b91">FSOCIETY // ENUMERATION TO ROOT CONTEXT</text>
+ <path d="M272 148H933.33" stroke="#ed243e" stroke-width="2.27"/>
+ <path d="M224 48L242 35H910" fill="none" stroke="#9f172c" stroke-width="1.3"/>
 
 
-<!-- Realistic 3D Linux terminal with a holographic cube core -->
-<g filter="url(#terminalShadow)">
-  <!-- chassis shadow and machined outer shell -->
-  <path d="M811 39Q811 16 834 16H1142Q1167 16 1167 40V139Q1167 163 1142 163H834Q811 163 811 139Z"
-        fill="#030305" stroke="#390812" stroke-width="3"/>
-  <path d="M816 38Q816 21 836 21H1139Q1162 21 1162 41V138Q1162 158 1140 158H836Q816 158 816 138Z"
-        fill="url(#terminalBody)" stroke="url(#terminalEdge)" stroke-width="1.8"/>
-  <path d="M821 38Q821 26 837 26H1138Q1157 26 1157 42V47H821Z"
-        fill="url(#terminalBar)" stroke="#8d2635" stroke-width=".7"/>
-  <path d="M822 47H1156" stroke="#ff9aa4" stroke-opacity=".28" stroke-width=".8"/>
-  <!-- glass reflections -->
-  <path d="M829 28H1128L1147 35H842Z" fill="#fff" opacity=".035"/>
-  <path d="M823 51H1155V151H823Z" fill="url(#scanlines)" opacity=".7"/>
-  <g clip-path="url(#terminalWindowClip)">
-    <path d="M823 49H1156V152H823Z" fill="url(#grid)" opacity=".28"/>
-    <path d="M824 121H1156" stroke="#8c1528" stroke-opacity=".32" stroke-width=".7"/>
-    <path d="M824 145H1156" stroke="#ed334b" stroke-opacity=".14" stroke-width=".7"/>
-    <!-- faint glass highlight -->
-    <path d="M824 49H1154" stroke="#fff" stroke-opacity=".08" stroke-width="1"/>
+
+
+
+
+ <!-- Raised root terminal, same scale, position and material language as TOOLS -->
+ <g filter="url(#shadow)">
+  <path d="M1068 42L1090 25L1524 25L1547 43V187L1527 205H1068Z" fill="#050609" stroke="#21070d" stroke-width="4"/>
+  <path d="M1075 43L1094 30H1519L1540 46V183L1523 198H1075Z" fill="url(#chrome)" stroke="#f04a60" stroke-width="1.7"/>
+  <path d="M1082 48L1100 34H1511L1530 49V179L1513 195H1082Z" fill="url(#glass)" stroke="#ff8794" stroke-opacity=".7" stroke-width="1.1"/>
+  <path d="M1092 40H1511" stroke="#fff" stroke-opacity=".23" stroke-width="1.1"/>
+  <path d="M1082 64H1530" stroke="#d12840" stroke-opacity=".6" stroke-width="1.2"/>
+  <circle cx="1100" cy="51" r="4" fill="#ff334e" filter="url(#redGlow)"><animate attributeName="opacity" values=".45;1;.45" dur="2.1s" repeatCount="indefinite"/></circle>
+  <circle cx="1116" cy="51" r="4" fill="#9d1a2b"/>
+  <circle cx="1132" cy="51" r="4" fill="#55454a"/>
+  <path d="M1151 51H1498" stroke="#6a202b" stroke-width="1"/>
+  <g clip-path="url(#screen)">
+   <path d="M1080 70H1530V194H1080Z" fill="#07090d"/>
+   <path d="M1080 82H1530M1080 112H1530M1080 142H1530M1080 172H1530" stroke="#7b1827" stroke-opacity=".22" stroke-width=".7"/>
+   <text x="1100" y="91" fill="#ff6475" font-family="monospace" font-size="16" font-weight="bold">root@mr-robot:~# id</text>
+   <text x="1100" y="116" fill="#d7cdd0" font-family="monospace" font-size="14">uid=0(root) gid=0(root)</text>
+   <text x="1100" y="139" fill="#e5dadd" font-family="monospace" font-size="14">Linux privilege context</text>
+   <text x="1100" y="162" fill="#e5dadd" font-family="monospace" font-size="14">interactive shell session</text>
+   <rect x="1099" y="181" width="8" height="8" fill="#f43b54"><animate attributeName="opacity" values="1;.2;1" dur="1.15s" repeatCount="indefinite"/></rect>
+   <path d="M1080 71L1280 71L1195 195H1080Z" fill="url(#sweep)" opacity=".13"/>
   </g>
-  <!-- window controls and title -->
-  <circle cx="838" cy="34" r="3.4" fill="#ff4058"><animate attributeName="opacity" values=".75;1;.75" dur="2.4s" repeatCount="indefinite"/></circle>
-  <circle cx="850" cy="34" r="3.1" fill="#a91a30"/>
-  <circle cx="862" cy="34" r="3.1" fill="#5c5961"/>
-  <path d="M1094 34H1106M1116 29V39M1125 29L1133 39M1133 29L1125 39" stroke="#c7bfc3" stroke-opacity=".72" stroke-width="1.1" fill="none"/>
-  <text x="878" y="37" font-family="monospace" font-size="8.4" font-weight="bold" fill="#e8e2e4">root@mr-robot:~</text>
-  <!-- command prompt and live cursor -->
-  <text x="835" y="63" font-family="monospace" font-size="8.6" font-weight="bold" fill="#ff4058">root@mr-robot:~#</text>
-  <text x="930" y="63" font-family="monospace" font-size="8.6" fill="#e8dfe2">id</text>
-  <rect x="1026" y="55" width="4.2" height="9" rx=".5" fill="#f12b45">
-    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
-  </rect>
-  <!-- uid=0(root) gid=0(root) output -->
-  <text x="835" y="78" font-family="monospace" font-size="7.4" fill="#d9d1d4">uid=0(root) gid=0(root)</text>
-  <g font-family="monospace" font-size="8.1">
-    <text x="835" y="94" fill="#d9d1d4">Linux privilege context</text>
-    <text x="835" y="108" fill="#d9d1d4">interactive shell session</text>
-    
+  <path d="M1088 190H1515" stroke="#ff536b" stroke-opacity=".45" stroke-width="1"/>
+ </g>
+ <!-- Floating dimensional crimson cube, matching the TOOLS banner -->
+ <g transform="translate(1031 44)" filter="url(#shadow)">
+  <g transform="scale(.95)">
+  <animateTransform attributeName="transform" type="translate" additive="sum"
+   values="0 0;0 -8;0 0;0 6;0 0" keyTimes="0;.25;.5;.75;1"
+   dur="3.8s" repeatCount="indefinite" calcMode="spline"
+   keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1"/>
+  <animateTransform attributeName="transform" type="rotate" additive="sum"
+   values="-3 25 31;2 25 31;-3 25 31" dur="5.2s" repeatCount="indefinite"
+   calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+  <path d="M0 12L26 0L51 13L25 26Z" fill="#b51b31" stroke="#ff7c8c" stroke-width="1.4"/>
+  <path d="M25 26L51 13V48L25 62Z" fill="#4b0a15" stroke="#bd263c" stroke-width="1.3"/>
+  <path d="M0 12V47L25 62V26Z" fill="#18080d" stroke="#922034" stroke-width="1.3"/>
+  <path d="M7 17L24 27" stroke="#ffb2bb" stroke-opacity=".8" stroke-width="1.5"/>
+  <path d="M29 5L45 13" stroke="#fff" stroke-opacity=".45" stroke-width="1.1"/>
+  <path d="M29 31V55" stroke="#ff687b" stroke-opacity=".22" stroke-width="1"/>
   </g>
-  <!-- compact activity waveform -->
-  <g fill="#ed2944" filter="url(#cubeBloom)">
-    <rect x="1082" y="53" width="2.2" height="8"><animate attributeName="height" values="5;10;5" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="56;51;56" dur="1.3s" repeatCount="indefinite"/></rect>
-    <rect x="1087" y="49" width="2.2" height="12"><animate attributeName="height" values="12;6;12" dur="1.7s" repeatCount="indefinite"/><animate attributeName="y" values="49;55;49" dur="1.7s" repeatCount="indefinite"/></rect>
-    <rect x="1092" y="52" width="2.2" height="9"><animate attributeName="height" values="7;12;7" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="54;49;54" dur="1.1s" repeatCount="indefinite"/></rect>
-    <rect x="1097" y="46" width="2.2" height="15"><animate attributeName="height" values="15;9;15" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="46;52;46" dur="1.5s" repeatCount="indefinite"/></rect>
-    <rect x="1102" y="51" width="2.2" height="10"><animate attributeName="height" values="8;13;8" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="53;48;53" dur="1.2s" repeatCount="indefinite"/></rect>
-    <rect x="1107" y="48" width="2.2" height="13"><animate attributeName="height" values="13;7;13" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y" values="48;54;48" dur="1.6s" repeatCount="indefinite"/></rect>
-    <rect x="1112" y="53" width="2.2" height="8"><animate attributeName="height" values="5;10;5" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="56;51;56" dur="1.4s" repeatCount="indefinite"/></rect>
-    <rect x="1117" y="47" width="2.2" height="14"><animate attributeName="height" values="14;8;14" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="47;53;47" dur="1.8s" repeatCount="indefinite"/></rect>
-    <rect x="1122" y="51" width="2.2" height="10"><animate attributeName="height" values="7;12;7" dur="1.25s" repeatCount="indefinite"/><animate attributeName="y" values="54;49;54" dur="1.25s" repeatCount="indefinite"/></rect>
-    <rect x="1127" y="49" width="2.2" height="12"><animate attributeName="height" values="12;6;12" dur="1.55s" repeatCount="indefinite"/><animate attributeName="y" values="49;55;49" dur="1.55s" repeatCount="indefinite"/></rect>
-    <rect x="1132" y="54" width="2.2" height="7"><animate attributeName="height" values="5;9;5" dur="1.35s" repeatCount="indefinite"/><animate attributeName="y" values="56;52;56" dur="1.35s" repeatCount="indefinite"/></rect>
-  </g>
-  <!-- holographic cube core: layered isometric wireframe, replacing the radar -->
-  <g>
-    <ellipse cx="1101" cy="113" rx="49" ry="30" fill="url(#cubeAura)">
-      <animate attributeName="opacity" values=".65;1;.65" dur="3.8s" repeatCount="indefinite"/>
-    </ellipse>
-    <path d="M1059 137H1148M1068 131L1102 144L1138 131" fill="none" stroke="#a51a30" stroke-opacity=".42" stroke-width=".7"/>
-    <g fill="url(#cubeFace)" stroke="#f13b55" stroke-width="1.05" stroke-linejoin="round" filter="url(#cubeBloom)">
-      <!-- rear elevated cube -->
-      <path d="M1101 79L1118 88L1101 98L1084 88Z"/>
-      <path d="M1084 88L1101 98V117L1084 107Z"/>
-      <path d="M1118 88L1101 98V117L1118 107Z"/>
-      <!-- left lower cube -->
-      <path d="M1081 103L1098 112L1081 122L1064 112Z"/>
-      <path d="M1064 112L1081 122V140L1064 130Z"/>
-      <path d="M1098 112L1081 122V140L1098 130Z"/>
-      <!-- right lower cube -->
-      <path d="M1121 103L1138 112L1121 122L1104 112Z"/>
-      <path d="M1104 112L1121 122V140L1104 130Z"/>
-      <path d="M1138 112L1121 122V140L1138 130Z"/>
-      <!-- central front cube -->
-      <path d="M1101 96L1118 105L1101 115L1084 105Z"/>
-      <path d="M1084 105L1101 115V134L1084 124Z"/>
-      <path d="M1118 105L1101 115V134L1118 124Z"/>
-    </g>
-    <path d="M1101 79V98M1101 115V134" stroke="#ff9ba7" stroke-opacity=".68" stroke-width=".8" filter="url(#cubeBloom)"/>
-    <circle cx="1101" cy="98" r="2" fill="#fff" filter="url(#cubeBloom)">
-      <animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/>
-    </circle>
-    <!-- soft holographic scan passing over the geometry -->
-    <path d="M1062 119H1140" stroke="#ff7183" stroke-opacity=".42" stroke-width=".8">
-      <animate attributeName="stroke-opacity" values=".08;.5;.08" dur="3.2s" repeatCount="indefinite"/>
-    </path>
-  </g>
-  <!-- lower terminal bezel highlight -->
-  <path d="M837 146H1144" stroke="#ff5267" stroke-opacity=".28" stroke-width=".8"/>
+ </g>
+ <!-- Terminal side telemetry -->
+ <path d="M1552 81H1568M1552 88H1568M1552 95H1562" stroke="#9e2637" stroke-width="1"/>
+ <circle cx="1562" cy="108" r="3" fill="#ff4058" filter="url(#redGlow)"><animate attributeName="opacity" values=".3;1;.3" dur="2.8s" repeatCount="indefinite"/></circle>
 </g>
-
-<!-- Restrained motion: blinking terminal cursor, live activity waveform and pulsing holographic cube core. -->
-<!-- Fine perimeter glint and lower edge illumination -->
-<path d="M35 24H250" stroke="#ff8b96" stroke-width="1" opacity=".18"/>
-<path d="M35 152H1165" stroke="#f02134" stroke-opacity=".2" stroke-width="1">
-  
-</path>
-<rect x="5" y="5" width="1190" height="166" rx="12" fill="none" stroke="#ff5365" stroke-opacity=".12"/>
-
-<!-- Static presentation remains intact when motion is reduced -->
+<path d="M20 63V40Q20 17 44 17H110M1580 63V40Q1580 17 1556 17H1490" fill="none" stroke="#ff8b99" stroke-opacity=".42" stroke-width="1.2"/>
+<path d="M20 172V195Q20 218 44 218H110M1580 172V195Q1580 218 1556 218H1490" fill="none" stroke="#8b1428" stroke-opacity=".75" stroke-width="1.2"/>
 </svg>
