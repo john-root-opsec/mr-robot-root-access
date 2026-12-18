@@ -112,7 +112,7 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
 
 <a id="evidence"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/07-evidence.svg?v=df151a28bba6e82e2a6c2458ec808d97394236a1" alt="07 / Evidence Archive" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/07-evidence.svg?v=practical-evidence-v2" alt="07 / Practical Evidence — reconnaissance, web analysis, initial shell, and root access" width="100%">
 </div>
 
 Screenshots and supporting material are organized in the repository's **[`evidence/` directory](./evidence/)**.
@@ -125,13 +125,13 @@ For the expanded technical walkthrough, see **[`docs/methodology.md`](./docs/met
 
 <a id="results"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/08-results.svg?v=ed4f50aed7a1d5ca6c575c466bb2e03ead7de062" alt="08 / Results" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/08-results.svg?v=root-results-v2" alt="08 / Root Access Results — initial access obtained, root privileges achieved, and three keys recovered" width="100%">
 </div>
 
 <div align="center">
 
   <a href="https://tryhackme.com/room/mrrobot">
-    <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/ctf-completion.svg?v=c493b4ad7bb87ff58078b2dba0f11c023812407d" alt="Final MR. ROBOT CTF completion — initial access obtained, root privileges achieved, three keys recovered, room completed, and TryHackMe lab link." width="100%">
+    <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/ctf-completion.svg?v=completion-v2" alt="Final MR. ROBOT CTF completion — initial access obtained, root-level privilege escalation completed, all three keys recovered, and TryHackMe room completed." width="100%">
   </a>
 
 </div>
