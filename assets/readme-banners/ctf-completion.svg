@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="430" viewBox="0 0 1600 430" role="img" aria-labelledby="title desc">
 <title id="title">MR. ROBOT — FINAL CTF COMPLETION</title>
-<desc id="desc">Final results: initial access obtained, privilege escalation to root, three CTF keys recovered, room completed, and root-level access obtained in the authorized lab. Open the TryHackMe Mr Robot room.</desc>
+<desc id="desc">Final results: initial access obtained, root-level privilege escalation completed, all three CTF keys recovered, and the TryHackMe room marked complete in the authorized lab. Open the TryHackMe Mr Robot room.</desc>
 <defs>
  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#020203"/><stop offset=".48" stop-color="#16050a"/><stop offset="1" stop-color="#030304"/></linearGradient>
  <radialGradient id="amb"><stop stop-color="#761020" stop-opacity=".38"/><stop offset="1" stop-color="#160308" stop-opacity="0"/></radialGradient>
@@ -41,7 +41,7 @@
  <path d="M102 126H920" stroke="#350810" stroke-width="4" opacity=".8"/>
  <path d="M102 124H920" stroke="#e72b45" stroke-width="2.4" filter="url(#glow)"/>
  <path d="M102 128H920" stroke="#ff9aa6" stroke-opacity=".28" stroke-width=".7"/>
- <text x="103" y="153" font-family="monospace" font-size="13" letter-spacing="1.7" fill="#c7a2a8">FSOCIETY  //  ROOT-LEVEL ACCESS VERIFIED</text>
+ <text x="103" y="153" font-family="monospace" font-size="13" letter-spacing="1.7" fill="#c7a2a8">FSOCIETY  //  3/3 KEYS RECOVERED  //  ROOT VERIFIED</text>
 </g>
 <!-- Right glass results console with animated 3D achievement icons -->
 <g filter="url(#shadow)">
