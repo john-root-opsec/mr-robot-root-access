@@ -62,6 +62,7 @@
   <text x="184" y="47" fill="#ff5365" font-size="13" font-weight="700" letter-spacing="3">F SOCIETY // INTERACTIVE ACCESS</text>
   <text x="184" y="91" fill="#fff" font-size="35" font-weight="900" letter-spacing="1" filter="url(#textDepth)">ENTER THE 3D MISSION INDEX</text>
   <rect x="184" y="105" width="586" height="4" rx="2" fill="url(#titleUnderline)"/>
+  <rect x="184" y="109" width="586" height="3" fill="#0b0306"/>
   <text x="184" y="140" fill="#d8d0d2" font-size="15" font-weight="600" letter-spacing="1.15">Explore all eight project sections in an immersive interface.</text>
 </g>
 <g transform="translate(858 52)" filter="url(#shadow)">
