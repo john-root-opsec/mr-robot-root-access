@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="235" viewBox="0 0 1600 235" role="img" aria-labelledby="title desc">
 <title id="title">08 / ROOT ACCESS // RESULTS</title>
-<desc id="desc">A cinematic crimson and obsidian results banner with a sculpted metallic 08 badge, dimensional ROOT ACCESS // RESULTS typography, floating ruby cube and a three-icon 3D results gallery preserving the green completion check.</desc>
+<desc id="desc">A cinematic crimson and obsidian results banner with a sculpted metallic 08 badge, dimensional ROOT ACCESS // RESULTS typography and a three-icon results gallery preserving the green completion check.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#030303"/><stop offset=".42" stop-color="#100306"/><stop offset="1" stop-color="#020202"/></linearGradient>
  <radialGradient id="amb"><stop offset="0" stop-color="#7d0a19" stop-opacity=".42"/><stop offset=".48" stop-color="#3b050d" stop-opacity=".18"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient>
@@ -25,12 +25,8 @@
   <linearGradient id="terminalEdge" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#ff7887"/><stop offset=".28" stop-color="#d51c36"/><stop offset=".72" stop-color="#5b0a17"/><stop offset="1" stop-color="#f04459"/>
   </linearGradient>
-  <linearGradient id="cubeFace" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#ff6478" stop-opacity=".28"/><stop offset="1" stop-color="#7c071a" stop-opacity=".08"/>
-  </linearGradient>
-  <radialGradient id="cubeAura">
-    <stop offset="0" stop-color="#ff344f" stop-opacity=".36"/><stop offset=".55" stop-color="#b10b25" stop-opacity=".14"/><stop offset="1" stop-color="#4a0610" stop-opacity="0"/>
-  </radialGradient>
+
+
   <filter id="terminalShadow" x="-25%" y="-30%" width="160%" height="180%">
     <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feOffset in="b" dx="2" dy="4" result="o"/>
     <feComponentTransfer in="o"><feFuncA type="linear" slope=".8"/></feComponentTransfer>
@@ -161,39 +157,6 @@
     <rect x="1122" y="51" width="2.2" height="10"><animate attributeName="height" values="7;12;7" dur="1.25s" repeatCount="indefinite"/><animate attributeName="y" values="54;49;54" dur="1.25s" repeatCount="indefinite"/></rect>
     <rect x="1127" y="49" width="2.2" height="12"><animate attributeName="height" values="12;6;12" dur="1.55s" repeatCount="indefinite"/><animate attributeName="y" values="49;55;49" dur="1.55s" repeatCount="indefinite"/></rect>
     <rect x="1132" y="54" width="2.2" height="7"><animate attributeName="height" values="5;9;5" dur="1.35s" repeatCount="indefinite"/><animate attributeName="y" values="56;52;56" dur="1.35s" repeatCount="indefinite"/></rect>
-  </g>
-  <!-- holographic cube core: layered isometric wireframe, replacing the radar -->
-  <g>
-    <ellipse cx="1101" cy="113" rx="49" ry="30" fill="url(#cubeAura)">
-      <animate attributeName="opacity" values=".65;1;.65" dur="3.8s" repeatCount="indefinite"/>
-    </ellipse>
-    <path d="M1059 137H1148M1068 131L1102 144L1138 131" fill="none" stroke="#a51a30" stroke-opacity=".42" stroke-width=".7"/>
-    <g fill="url(#cubeFace)" stroke="#f13b55" stroke-width="1.05" stroke-linejoin="round" filter="url(#cubeBloom)">
-      <!-- rear elevated cube -->
-      <path d="M1101 79L1118 88L1101 98L1084 88Z"/>
-      <path d="M1084 88L1101 98V117L1084 107Z"/>
-      <path d="M1118 88L1101 98V117L1118 107Z"/>
-      <!-- left lower cube -->
-      <path d="M1081 103L1098 112L1081 122L1064 112Z"/>
-      <path d="M1064 112L1081 122V140L1064 130Z"/>
-      <path d="M1098 112L1081 122V140L1098 130Z"/>
-      <!-- right lower cube -->
-      <path d="M1121 103L1138 112L1121 122L1104 112Z"/>
-      <path d="M1104 112L1121 122V140L1104 130Z"/>
-      <path d="M1138 112L1121 122V140L1138 130Z"/>
-      <!-- central front cube -->
-      <path d="M1101 96L1118 105L1101 115L1084 105Z"/>
-      <path d="M1084 105L1101 115V134L1084 124Z"/>
-      <path d="M1118 105L1101 115V134L1118 124Z"/>
-    </g>
-    <path d="M1101 79V98M1101 115V134" stroke="#ff9ba7" stroke-opacity=".68" stroke-width=".8" filter="url(#cubeBloom)"/>
-    <circle cx="1101" cy="98" r="2" fill="#fff" filter="url(#cubeBloom)">
-      <animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/>
-    </circle>
-    <!-- soft holographic scan passing over the geometry -->
-    <path d="M1062 119H1140" stroke="#ff7183" stroke-opacity=".42" stroke-width=".8">
-      <animate attributeName="stroke-opacity" values=".08;.5;.08" dur="3.2s" repeatCount="indefinite"/>
-    </path>
   </g>
   <!-- lower terminal bezel highlight -->
   <path d="M837 146H1144" stroke="#ff5267" stroke-opacity=".28" stroke-width=".8"/>
