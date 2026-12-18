@@ -125,7 +125,7 @@ For the expanded technical walkthrough, see **[`docs/methodology.md`](./docs/met
 
 <a id="results"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/08-results.svg?v=523bb21eddc305445800a7b56bd1969e0dab038b" alt="08 / Results" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/08-results.svg?v=ed4f50aed7a1d5ca6c575c466bb2e03ead7de062" alt="08 / Results" width="100%">
 </div>
 
 <div align="center">
