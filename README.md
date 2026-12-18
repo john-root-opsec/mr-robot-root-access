@@ -47,7 +47,7 @@
 
 <a id="overview"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/938c5da8958eb1018247b9d37be34b2bd35d9456/assets/readme-banners/01-overview.svg" alt="01 / Overview" width="100%">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/01-overview.svg?v=073fab3f95480626be0f7f5d5978a2597305bc0e" alt="01 / Overview" width="100%">
 </div>
 
 This repository documents my hands-on completion of the **Mr. Robot CTF** room on TryHackMe. It presents the methodology, tools, observations, and selected evidence from an authorized, intentionally vulnerable lab environment.
