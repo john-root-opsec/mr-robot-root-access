@@ -38,7 +38,7 @@
 <div align="center">
 
   <a href="https://john-root-opsec.github.io/mr-robot-root-access/interactive-navigation/">
-    <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/ui/interactive-navigation-cta-clean.svg?v=d6a9e5b8" alt="Explore the interactive 3D mission index — navigate all eight project sections through an immersive interface" width="90%">
+    <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/ui/interactive-navigation-cta-clean.svg?v=c7aa4853fa46f5320d7501cad346cea08359b6a1" alt="Explore the interactive 3D mission index — navigate all eight project sections through an immersive interface" width="90%">
   </a>
 
 </div>
