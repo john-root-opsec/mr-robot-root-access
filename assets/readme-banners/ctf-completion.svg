@@ -158,12 +158,14 @@
 <text x="800" y="363" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="900" letter-spacing=".4" fill="#050204" stroke="#000000" stroke-width="9" paint-order="stroke" filter="url(#shadow)">CTF COMPLETED // ROOT-LEVEL ACCESS OBTAINED IN THE LAB</text>
 <text x="800" y="357" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="900" letter-spacing=".4" fill="#a8002a" stroke="#050204" stroke-width="3.2" paint-order="stroke" filter="url(#redNeon)">CTF COMPLETED // ROOT-LEVEL ACCESS OBTAINED IN THE LAB</text>
 <g transform="translate(484 366)" filter="url(#shadow)">
- <rect width="632" height="42" rx="4" fill="#26050d" stroke="#ed294b" stroke-width="1.6"/>
- <rect x="4" y="4" width="224" height="34" rx="3" fill="#44464b" stroke="#85868b" stroke-opacity=".35"/>
- <rect x="228" y="4" width="400" height="34" rx="3" fill="url(#ruby)"/>
- <path d="M24 21c0-7 12-11 18-4 8-2 13 5 9 10H27c-5 0-7-3-3-6z" fill="none" stroke="#fff" stroke-width="1.5"/>
- <path d="M43 28v4m-6-4v4m12-4v4" stroke="#fff" stroke-width="1.2"/>
- <text x="126" y="28" text-anchor="middle" font-size="17" letter-spacing="2.5" fill="#fff">OPEN LAB</text>
- <text x="428" y="28" text-anchor="middle" font-size="19" font-weight="900" letter-spacing="1.8" fill="#fff">TRYHACKME MR ROBOT</text>
+ <rect width="632" height="42" rx="5" fill="#16080f" stroke="#a63b50" stroke-width="1.5"/>
+ <rect x="4" y="4" width="224" height="34" rx="4" fill="url(#statusPanel)" stroke="#a63b50" stroke-opacity=".85" stroke-width="1"/>
+ <rect x="228" y="4" width="400" height="34" rx="4" fill="url(#statusGreen)" stroke="#64f0a4" stroke-opacity=".9" stroke-width="1"/>
+ <path d="M10 5H222" stroke="url(#statusTopline)" stroke-width="1.2"/>
+ <path d="M234 5H622" stroke="#baffd6" stroke-opacity=".55" stroke-width="1.2"/>
+ <path d="M24 21c0-7 12-11 18-4 8-2 13 5 9 10H27c-5 0-7-3-3-6z" fill="none" stroke="#ffe3e8" stroke-width="1.5"/>
+ <path d="M43 28v4m-6-4v4m12-4v4" stroke="#ffe3e8" stroke-width="1.2"/>
+ <text x="126" y="28" text-anchor="middle" font-size="17" letter-spacing="2.5" fill="#ffe3e8">OPEN LAB</text>
+ <text x="428" y="28" text-anchor="middle" font-size="19" font-weight="900" letter-spacing="1.8" fill="#ffffff">TRYHACKME MR ROBOT</text>
 </g>
 </svg>
