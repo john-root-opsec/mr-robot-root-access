@@ -43,14 +43,34 @@
  <path d="M102 128H920" stroke="#ff9aa6" stroke-opacity=".28" stroke-width=".7"/>
  <text x="103" y="153" font-family="monospace" font-size="13" letter-spacing="1.7" fill="#c7a2a8">FSOCIETY  //  3/3 KEYS RECOVERED  //  ROOT VERIFIED</text>
 </g>
-<!-- Right glass results console with animated 3D achievement icons -->
+<!-- Right glass results console: housing and chrome matched to the 08 Results terminal; original achievement content remains unchanged -->
 <g filter="url(#shadow)">
- <path d="M1068 42L1090 25H1524L1547 43V187L1527 205H1068Z" fill="#050609" stroke="#21070d" stroke-width="4"/>
- <path d="M1075 43L1094 30H1519L1540 46V183L1523 198H1075Z" fill="url(#edge)" stroke="#f04a60" stroke-width="1.7"/>
- <path d="M1082 48L1100 34H1511L1530 49V179L1513 195H1082Z" fill="url(#glass)" stroke="#ff8794" stroke-opacity=".7" stroke-width="1.1"/>
- <path d="M1092 40H1511" stroke="#fff" stroke-opacity=".23" stroke-width="1.1"/>
- <circle cx="1100" cy="51" r="4" fill="#ff334e" filter="url(#glow)"><animate attributeName="opacity" values=".45;1;.45" dur="2.1s" repeatCount="indefinite"/></circle>
- <circle cx="1116" cy="51" r="4" fill="#9d1a2b"/><circle cx="1132" cy="51" r="4" fill="#55454a"/>
+ <path d="M1068 50Q1068 25 1093 25H1522Q1547 25 1547 50V180Q1547 205 1522 205H1093Q1068 205 1068 180Z"
+       fill="#030305" stroke="#390812" stroke-width="3"/>
+ <path d="M1074 50Q1074 31 1094 31H1520Q1541 31 1541 51V179Q1541 199 1521 199H1094Q1074 199 1074 179Z"
+       fill="url(#glass)" stroke="url(#edge)" stroke-width="2"/>
+ <path d="M1080 49Q1080 37 1095 37H1518Q1535 37 1535 52V61H1080Z"
+       fill="#17171d" stroke="#8d2635" stroke-width=".8"/>
+ <path d="M1081 61H1534" stroke="#ff9aa4" stroke-opacity=".32" stroke-width=".9"/>
+ <path d="M1088 40H1508L1528 47H1100Z" fill="#fff" opacity=".035"/>
+ <path d="M1080 65H1535V190H1080Z" fill="url(#scan)" opacity=".7"/>
+ <path d="M1082 65H1533V191H1082Z" fill="url(#micro)" opacity=".2"/>
+ <path d="M1082 188H1532" stroke="#ed334b" stroke-opacity=".18" stroke-width=".8"/>
+ <path d="M1083 66H1532" stroke="#fff" stroke-opacity=".07" stroke-width="1"/>
+ <circle cx="1100" cy="49" r="4" fill="#ff4058" filter="url(#glow)"><animate attributeName="opacity" values=".75;1;.75" dur="2.4s" repeatCount="indefinite"/></circle>
+ <circle cx="1116" cy="49" r="3.7" fill="#a91a30"/>
+ <circle cx="1132" cy="49" r="3.7" fill="#5c5961"/>
+ <path d="M1499 49H1509M1517 44V54M1525 44L1533 54M1533 44L1525 54"
+       stroke="#c7bfc3" stroke-opacity=".72" stroke-width="1.1" fill="none"/>
+ <!-- Restrained status waveform: decorative terminal chrome only -->
+ <g fill="#ed2944" filter="url(#glow)">
+  <rect x="1418" y="70" width="3" height="10"/><rect x="1425" y="65" width="3" height="15"/>
+  <rect x="1432" y="68" width="3" height="12"/><rect x="1439" y="62" width="3" height="18"/>
+  <rect x="1446" y="66" width="3" height="14"/><rect x="1453" y="69" width="3" height="11"/>
+  <rect x="1460" y="64" width="3" height="16"/><rect x="1467" y="67" width="3" height="13"/>
+  <rect x="1474" y="70" width="3" height="10"/><rect x="1481" y="66" width="3" height="14"/>
+  <rect x="1488" y="69" width="3" height="11"/>
+ </g>
 </g>
 <!-- terminal icon, with subtle floating motion -->
 <g>
