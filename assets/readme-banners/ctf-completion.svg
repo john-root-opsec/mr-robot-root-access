@@ -106,31 +106,51 @@
 </g>
 <text x="1100" y="184" fill="#c98b93" font-family="monospace" font-size="11" letter-spacing="1.6">ROOT ACCESS / CTF COMPLETE / VERIFIED</text>
 <circle cx="1504" cy="184" r="3.5" fill="#ff3349" filter="url(#glow)"><animate attributeName="opacity" values=".35;1;.35" dur="1.8s" repeatCount="indefinite"/></circle>
-<!-- Preserved result details as dimensional status modules -->
-<g font-family="Arial,Helvetica,sans-serif" filter="url(#shadow)">
+<!-- Refined status dashboard: original labels and completion values preserved -->
+<g font-family="Arial,Helvetica,sans-serif" filter="url(#statusShadow)">
+ <!-- INITIAL ACCESS -->
  <g transform="translate(66 232)">
-  <rect width="350" height="48" rx="3" fill="#292a2f" stroke="#77777b" stroke-opacity=".55"/>
-  <rect x="190" width="160" height="48" rx="3" fill="#08763a" stroke="#21bd69" stroke-opacity=".75"/>
-  <text x="16" y="31" font-size="17" letter-spacing="2" fill="#f4edf0">INITIAL ACCESS</text>
-  <text x="270" y="31" text-anchor="middle" font-size="17" font-weight="900" letter-spacing="1.7" fill="#fff">OBTAINED</text>
+  <rect width="350" height="49" rx="7" fill="url(#statusPanel)" stroke="#77777b" stroke-opacity=".48" stroke-width="1.1"/>
+  <rect x="1" y="1" width="348" height="1.2" rx=".6" fill="url(#statusTopline)"/>
+  <rect x="188" y="5" width="156" height="39" rx="5" fill="url(#statusGreen)" stroke="#35c77b" stroke-opacity=".68" stroke-width=".8"/>
+  <path d="M180 9V40" stroke="#ff687a" stroke-opacity=".28"/>
+  <circle cx="202" cy="24.5" r="3" fill="#8dffc0" filter="url(#glow)"/>
+  <text x="17" y="31" font-size="16" letter-spacing="1.65" fill="#e8e4e7">INITIAL ACCESS</text>
+  <text x="275" y="30.5" text-anchor="middle" font-size="15.5" font-weight="800" letter-spacing="1.65" fill="#f4fff8">OBTAINED</text>
+  <path d="M12 44H170" stroke="#fff" stroke-opacity=".055"/>
  </g>
+ <!-- PRIVILEGE ESCALATION -->
  <g transform="translate(438 232)">
-  <rect width="500" height="48" rx="3" fill="#292a2f" stroke="#77777b" stroke-opacity=".55"/>
-  <rect x="340" width="160" height="48" rx="3" fill="#08763a" stroke="#21bd69" stroke-opacity=".75"/>
-  <text x="15" y="31" font-size="16" letter-spacing="1.35" fill="#f4edf0">PRIVILEGE ESCALATION</text>
-  <text x="420" y="31" text-anchor="middle" font-size="18" font-weight="900" letter-spacing="2" fill="#fff">ROOT</text>
+  <rect width="500" height="49" rx="7" fill="url(#statusPanel)" stroke="#77777b" stroke-opacity=".48" stroke-width="1.1"/>
+  <rect x="1" y="1" width="498" height="1.2" rx=".6" fill="url(#statusTopline)"/>
+  <rect x="338" y="5" width="156" height="39" rx="5" fill="url(#statusGreen)" stroke="#35c77b" stroke-opacity=".68" stroke-width=".8"/>
+  <path d="M330 9V40" stroke="#ff687a" stroke-opacity=".28"/>
+  <circle cx="352" cy="24.5" r="3" fill="#8dffc0" filter="url(#glow)"/>
+  <text x="17" y="31" font-size="15.5" letter-spacing="1.25" fill="#e8e4e7">PRIVILEGE ESCALATION</text>
+  <text x="420" y="30.5" text-anchor="middle" font-size="17" font-weight="800" letter-spacing="2" fill="#f4fff8">ROOT</text>
+  <path d="M12 44H320" stroke="#fff" stroke-opacity=".055"/>
  </g>
+ <!-- CTF KEYS -->
  <g transform="translate(958 232)">
-  <rect width="570" height="48" rx="3" fill="#292a2f" stroke="#77777b" stroke-opacity=".55"/>
-  <rect x="190" width="380" height="48" rx="3" fill="#08763a" stroke="#21bd69" stroke-opacity=".75"/>
-  <text x="95" y="31" text-anchor="middle" font-size="17" letter-spacing="2" fill="#f4edf0">CTF KEYS</text>
-  <text x="380" y="31" text-anchor="middle" font-size="18" font-weight="900" letter-spacing="2.1" fill="#fff">3 RECOVERED</text>
+  <rect width="570" height="49" rx="7" fill="url(#statusPanel)" stroke="#77777b" stroke-opacity=".48" stroke-width="1.1"/>
+  <rect x="1" y="1" width="568" height="1.2" rx=".6" fill="url(#statusTopline)"/>
+  <rect x="188" y="5" width="376" height="39" rx="5" fill="url(#statusGreen)" stroke="#35c77b" stroke-opacity=".68" stroke-width=".8"/>
+  <path d="M180 9V40" stroke="#ff687a" stroke-opacity=".28"/>
+  <circle cx="204" cy="24.5" r="3" fill="#8dffc0" filter="url(#glow)"/>
+  <text x="94" y="31" text-anchor="middle" font-size="16" letter-spacing="1.8" fill="#e8e4e7">CTF KEYS</text>
+  <text x="383" y="30.5" text-anchor="middle" font-size="17" font-weight="800" letter-spacing="2" fill="#f4fff8">3 RECOVERED</text>
+  <path d="M12 44H170" stroke="#fff" stroke-opacity=".055"/>
  </g>
+ <!-- ROOM -->
  <g transform="translate(614 291)">
-  <rect width="372" height="42" rx="3" fill="#292a2f" stroke="#77777b" stroke-opacity=".55"/>
-  <rect x="132" width="240" height="42" rx="3" fill="#08763a" stroke="#21bd69" stroke-opacity=".75"/>
-  <text x="66" y="28" text-anchor="middle" font-size="16" letter-spacing="2.2" fill="#f4edf0">ROOM</text>
-  <text x="252" y="28" text-anchor="middle" font-size="17" font-weight="900" letter-spacing="2" fill="#fff">COMPLETED</text>
+  <rect width="372" height="43" rx="7" fill="url(#statusPanel)" stroke="#77777b" stroke-opacity=".48" stroke-width="1.1"/>
+  <rect x="1" y="1" width="370" height="1.2" rx=".6" fill="url(#statusTopline)"/>
+  <rect x="130" y="4" width="238" height="35" rx="5" fill="url(#statusGreen)" stroke="#35c77b" stroke-opacity=".68" stroke-width=".8"/>
+  <path d="M122 8V35" stroke="#ff687a" stroke-opacity=".28"/>
+  <circle cx="146" cy="21.5" r="3" fill="#8dffc0" filter="url(#glow)"/>
+  <text x="65" y="27.5" text-anchor="middle" font-size="15.5" letter-spacing="2" fill="#e8e4e7">ROOM</text>
+  <text x="254" y="27.5" text-anchor="middle" font-size="16" font-weight="800" letter-spacing="1.9" fill="#f4fff8">COMPLETED</text>
+  <path d="M12 38H112" stroke="#fff" stroke-opacity=".055"/>
  </g>
 </g>
 <!-- Completion statement and preserved TryHackMe action -->
