@@ -108,6 +108,128 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
   <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/06-walkthrough.svg?v=7fca56120d690f945885a9f07c989f5f1cd84439" alt="06 / Walkthrough" width="100%">
 </div>
 
+This walkthrough follows the evidence in chronological order. Each screenshot is an original capture from the authorized TryHackMe Mr. Robot room.
+
+### 01 — VPN connection and target validation
+
+The lab connection was established first. The tunnel interface and reachability checks confirmed access to the target environment.
+
+<div align="center">
+  <img src="./evidence/01-openvpn-connection.png" alt="Evidence 01 — OpenVPN connection" width="100%">
+</div>
+
+<div align="center">
+  <img src="./evidence/02-vpn-interface-connectivity.png" alt="Evidence 02 — VPN interface and connectivity" width="100%">
+</div>
+
+### 02 — Service and web reconnaissance
+
+Nmap identified exposed services; the target landing page was then examined before deeper web enumeration.
+
+<div align="center">
+  <img src="./evidence/03-nmap-service-enumeration.png" alt="Evidence 03 — Nmap service enumeration" width="100%">
+</div>
+
+<div align="center">
+  <img src="./evidence/04-mr-robot-ctf-cover.png" alt="Evidence 04 — Mr. Robot CTF landing page" width="100%">
+</div>
+
+### 03 — Web-path discovery and HTTP inspection
+
+Gobuster mapped available paths. Burp Suite was used to inspect the WordPress login request and response.
+
+<div align="center">
+  <img src="./evidence/05-gobuster-directory-enumeration.png" alt="Evidence 05 — Gobuster directory enumeration" width="100%">
+</div>
+
+<div align="center">
+  <img src="./evidence/06-burpsuite-http-login-request.png" alt="Evidence 06 — Burp Suite login request" width="100%">
+</div>
+
+### 04 — WordPress assessment
+
+The next stage documents the credential-testing attempt and response, followed by WPScan enumeration, XML-RPC assessment, and administrator account discovery.
+
+<div align="center">
+  <img src="./evidence/07-hydra-wordpress-credential-testing.png" alt="Evidence 07 — Hydra credential-testing stage" width="100%">
+</div>
+
+<div align="center">
+  <img src="./evidence/08-wordpress-login-failed-attempt.png" alt="Evidence 08 — WordPress login failure response" width="100%">
+</div>
+
+<div align="center">
+  <img src="./evidence/09-wpscan-wordpress-enumeration.png" alt="Evidence 09 — WPScan WordPress enumeration" width="100%">
+</div>
+
+<div align="center">
+  <img src="./evidence/10-wpscan-xmlrpc-credential-discovery.png" alt="Evidence 10 — WPScan XML-RPC assessment" width="100%">
+</div>
+
+<div align="center">
+  <img src="./evidence/11-wordpress-admin-user-enumeration.png" alt="Evidence 11 — WordPress administrator enumeration" width="100%">
+</div>
+
+### 05 — Shell preparation and initial foothold
+
+The reverse-shell tooling was researched, the lab WordPress theme editor was used during the exercise, and the firewall configuration and resulting shell connection were recorded.
+
+<div align="center">
+  <img src="./evidence/12-php-reverse-shell-tool-research.png" alt="Evidence 12 — PHP reverse-shell tool research" width="100%">
+</div>
+
+<div align="center">
+  <img src="./evidence/13-wordpress-theme-editor-modification.png" alt="Evidence 13 — WordPress theme-editor modification" width="100%">
+</div>
+
+<div align="center">
+  <img src="./evidence/14-ufw-firewall-port-configuration.png" alt="Evidence 14 — UFW firewall configuration" width="100%">
+</div>
+
+<div align="center">
+  <img src="./evidence/15-reverse-shell-connection-established.png" alt="Evidence 15 — Reverse-shell connection established" width="100%">
+</div>
+
+### 06 — Remote system enumeration and hash audit
+
+The remote shell was used to inspect the host and user context. Recovered hash material was then audited with John the Ripper as part of the CTF.
+
+<div align="center">
+  <img src="./evidence/16-remote-shell-user-enumeration.png" alt="Evidence 16 — Remote-shell user enumeration" width="100%">
+</div>
+
+<div align="center">
+  <img src="./evidence/17-md5-password-hash-cracking.png" alt="Evidence 17 — MD5 password-hash audit" width="100%">
+</div>
+
+### 07 — Privilege-escalation research and root access
+
+GTFOBins research informed the Nmap SUID investigation. The evidence records SUID discovery, transition to the robot user, and the final root-level access stage.
+
+<div align="center">
+  <img src="./evidence/18-gtfobins-nmap-privilege-escalation-reference.png" alt="Evidence 18 — GTFOBins Nmap privilege-escalation reference" width="100%">
+</div>
+
+<div align="center">
+  <img src="./evidence/19-suid-binary-enumeration-nmap.png" alt="Evidence 19 — SUID binary enumeration" width="100%">
+</div>
+
+<div align="center">
+  <img src="./evidence/20-user-privilege-transition-and-key2.png" alt="Evidence 20 — User privilege transition and second key" width="100%">
+</div>
+
+<div align="center">
+  <img src="./evidence/21-nmap-suid-root-privilege-escalation.png" alt="Evidence 21 — Nmap SUID root privilege escalation" width="100%">
+</div>
+
+### 08 — CTF completion
+
+The final capture confirms the three-key submission and completion of the TryHackMe room.
+
+<div align="center">
+  <img src="./evidence/22-mr-robot-ctf-all-three-keys-completed.png" alt="Evidence 22 — Three keys recovered and room completed" width="100%">
+</div>
+
 ---
 
 <a id="evidence"></a>
