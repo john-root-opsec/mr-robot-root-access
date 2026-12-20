@@ -1,81 +1,85 @@
 # Technical Methodology
 
-This document provides a concise stage-by-stage explanation of the Mr. Robot TryHackMe CTF work.
+This document provides a stage-by-stage explanation of the Mr. Robot TryHackMe CTF work. All evidence references below use the exact filenames stored in [the evidence directory](../evidence/).
 
-## 1. Network reconnaissance
+## 1. VPN connection and target validation
 
-**Goal:** Confirm connectivity and identify exposed services.
+**Goal:** Establish the authorized lab connection and verify reachability.
 
-**Tooling:** OpenVPN, ping, Nmap.
+**Tooling:** OpenVPN, `ip`, and `ping`.
 
-**Evidence:** `02-target-reachability.png`, `03-nmap-enumeration.png`.
+**Evidence:** [01 — OpenVPN connection](../evidence/01-openvpn-connection.png), [02 — VPN interface and connectivity](../evidence/02-vpn-interface-connectivity.png).
 
-The target was reachable through the TryHackMe VPN. Nmap identified SSH and HTTP(S) services in the observed scan. The scan output was used to guide the next enumeration steps.
+The VPN connection was established before interacting with the target. The tunnel interface and connectivity test confirmed the lab network path.
 
-## 2. Web enumeration
+## 2. Service and web reconnaissance
 
-**Goal:** Identify accessible web paths and application entry points.
+**Goal:** Identify exposed services and understand the target web application.
 
-**Tooling:** Gobuster.
+**Tooling:** Nmap and web browser.
 
-**Evidence:** `04-gobuster-enumeration.png`.
+**Evidence:** [03 — Nmap service enumeration](../evidence/03-nmap-service-enumeration.png), [04 — Mr. Robot CTF landing page](../evidence/04-mr-robot-ctf-cover.png).
 
-Directory discovery identified WordPress-related paths and other web resources. Findings were treated as leads for manual validation, not as vulnerabilities by themselves.
+The service scan identified the network services available in the lab. The landing page provided the initial web-application context.
 
-## 3. HTTP analysis
+## 3. Web-path discovery and HTTP analysis
 
-**Goal:** Understand the login request and server response.
+**Goal:** Map accessible web paths and inspect the authentication request.
 
-**Tooling:** Burp Suite Community.
+**Tooling:** Gobuster and Burp Suite Community.
 
-**Evidence:** `05-burp-http-history.png`.
+**Evidence:** [05 — Gobuster directory enumeration](../evidence/05-gobuster-directory-enumeration.png), [06 — Burp Suite login request](../evidence/06-burpsuite-http-login-request.png).
 
-The browser's HTTP traffic was inspected through Burp Suite. The captured history included a POST request to `/wp-login.php`, its submitted parameters, and the HTTP response. This demonstrates request interception and analysis.
+Directory discovery identified WordPress-related paths and other resources. Burp Suite was then used to examine the HTTP POST request to the WordPress login endpoint and its response.
 
-## 4. WordPress enumeration
+## 4. WordPress assessment
 
-**Goal:** Collect security-relevant information about the WordPress application.
+**Goal:** Document the authentication and application-enumeration stages.
 
-**Tooling:** WPScan.
+**Tooling:** Hydra and WPScan.
 
-**Evidence:** `06-wpscan-enumeration.png`.
+**Evidence:** [07 — credential-testing stage](../evidence/07-hydra-wordpress-credential-testing.png), [08 — failed login response](../evidence/08-wordpress-login-failed-attempt.png), [09 — WPScan enumeration](../evidence/09-wpscan-wordpress-enumeration.png), [10 — XML-RPC credential discovery](../evidence/10-wpscan-xmlrpc-credential-discovery.png), [11 — administrator account enumeration](../evidence/11-wordpress-admin-user-enumeration.png).
 
-The scan reported application and theme information and findings relevant to the lab's authentication path. Results should be interpreted in the context of the specific CTF target and its version.
+The captures show the credential-testing attempt and response, followed by WordPress enumeration, XML-RPC assessment, and account discovery. Findings are interpreted only in the context of this intentionally vulnerable CTF target.
 
-## 5. Initial shell and Linux enumeration
+## 5. Shell preparation and initial access
 
-**Goal:** Establish the initial system context and inspect local configuration.
+**Goal:** Record the preparation and establishment of the initial shell session.
 
-**Tooling:** Netcat and Linux command-line utilities.
+**Tooling:** PHP reverse-shell research, WordPress theme editor, UFW, and Netcat.
 
-**Evidence:** `07-initial-shell.png`, `08-linux-enumeration.png`.
+**Evidence:** [12 — reverse-shell tool research](../evidence/12-php-reverse-shell-tool-research.png), [13 — theme-editor modification](../evidence/13-wordpress-theme-editor-modification.png), [14 — UFW configuration](../evidence/14-ufw-firewall-port-configuration.png), [15 — reverse-shell connection](../evidence/15-reverse-shell-connection-established.png).
 
-After obtaining a shell in the lab, basic commands were used to identify the current account, hostname, home directories, and accessible files. The initial shell operated with restricted privileges.
+The screenshots document the lab-specific shell preparation, firewall configuration, and resulting connection. The initial foothold provided a restricted command-line context for further enumeration.
 
-## 6. Password-hash auditing
+## 6. Remote system enumeration and hash auditing
 
-**Goal:** Audit recovered hash material as part of the CTF workflow.
+**Goal:** Identify the remote user and host context, then audit recovered hash material within the lab.
 
-**Tooling:** John the Ripper.
+**Tooling:** Linux command-line utilities and John the Ripper.
 
-**Evidence:** `09-hash-auditing.png`.
+**Evidence:** [16 — remote-shell enumeration](../evidence/16-remote-shell-user-enumeration.png), [17 — MD5 hash audit](../evidence/17-md5-password-hash-cracking.png).
 
-John the Ripper was used to test the recovered hash against candidate material. Do not publish plaintext credentials or hashes that could be reused outside the disposable lab.
+The remote session was used to inspect users, host information, and accessible files. The hash-auditing step was performed as part of the CTF workflow.
 
-## 7. Privilege escalation
+## 7. Privilege-escalation research and root access
 
-**Goal:** Identify and validate a path from the restricted account to root.
+**Goal:** Identify and validate the privilege-escalation path demonstrated by the challenge.
 
-**Tooling:** Linux permission inspection and Nmap.
+**Tooling:** GTFOBins reference, Linux SUID inspection, and Nmap.
 
-**Evidence:** `10-suid-discovery.png`, `11-root-access.png`.
+**Evidence:** [18 — GTFOBins Nmap reference](../evidence/18-gtfobins-nmap-privilege-escalation-reference.png), [19 — SUID binary enumeration](../evidence/19-suid-binary-enumeration-nmap.png), [20 — user transition and second key](../evidence/20-user-privilege-transition-and-key2.png), [21 — Nmap SUID root escalation](../evidence/21-nmap-suid-root-privilege-escalation.png).
 
-Enumeration revealed an Nmap executable with SUID permissions. Its interactive mode was the relevant misconfiguration used in this intentionally vulnerable CTF to obtain root-level access.
+The enumeration identified the Nmap SUID configuration used in the intentionally vulnerable challenge. The subsequent captures document the user transition and root-level access verification.
 
-## 8. Completion
+## 8. CTF completion
 
-**Goal:** Verify the exercise outcome.
+**Goal:** Verify the final outcome of the room.
 
-**Evidence:** `12-tryhackme-completion.png`.
+**Evidence:** [22 — all three keys recovered and room completed](../evidence/22-mr-robot-ctf-all-three-keys-completed.png).
 
-The three keys were submitted to TryHackMe and accepted, completing the room.
+The final screenshot records the accepted completion state for all three keys in the TryHackMe Mr. Robot room.
+
+---
+
+**Scope:** All actions documented here were performed in the explicitly authorized TryHackMe Mr. Robot CTF environment. These procedures are presented for educational and portfolio documentation only.
