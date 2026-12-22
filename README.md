@@ -259,14 +259,46 @@ For the expanded technical walkthrough, see **[`docs/methodology.md`](./docs/met
 </div>
 
 ---
+<div align="center">
 
-### Disclaimer
+  <sub>FSOCIETY // MISSION ARCHIVE · FINAL TRANSMISSION</sub>
 
-This repository is intended for educational and portfolio purposes. All activities were performed within the explicitly authorized TryHackMe Mr. Robot CTF environment. Do not apply these techniques to systems without explicit permission.
+  <h2>PROJECT CLOSEOUT</h2>
+
+  <sub>MR. ROBOT CTF &nbsp;·&nbsp; SECURITY LAB DOCUMENTATION</sub>
+
+</div>
+
+<table>
+  <tr>
+    <th colspan="3" align="center">DISCLAIMER // RESPONSIBLE USE</th>
+  </tr>
+  <tr>
+    <td colspan="3">
+      This repository is intended for educational and portfolio purposes. All activities were performed within the explicitly authorized TryHackMe Mr. Robot CTF environment. Do not apply these techniques to systems without explicit permission.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <sub>PROJECT</sub><br>
+      <strong>MR. ROBOT CTF</strong>
+    </td>
+    <td width="34%" align="center">
+      <sub>ENVIRONMENT</sub><br>
+      <strong>TRYHACKME LAB</strong>
+    </td>
+    <td width="33%" align="center">
+      <sub>DOCUMENTATION</sub><br>
+      <strong>EDUCATIONAL RESEARCH</strong>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
-  <sub>JOÃO BATISTA · <a href="https://github.com/john-root-opsec">@john-root-opsec</a></sub><br>
-  <sub>MR. ROBOT CTF // SECURITY LAB DOCUMENTATION</sub>
+  <sub>DOCUMENTED BY</sub><br>
+  **JOÃO BATISTA** &nbsp;·&nbsp; <a href="https://github.com/john-root-opsec">@john-root-opsec</a>
+
+  <sub>MR. ROBOT // ROOT ACCESS<br>END OF MISSION FILE</sub>
 
 </div>
