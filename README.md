@@ -297,7 +297,7 @@ For the expanded technical walkthrough, see **[`docs/methodology.md`](./docs/met
 <div align="center">
 
   <sub>DOCUMENTED BY</sub><br>
-  **JOÃO BATISTA** &nbsp;·&nbsp; <a href="https://github.com/john-root-opsec">@john-root-opsec</a>
+  <strong>JOÃO BATISTA</strong> &nbsp;·&nbsp; <a href="https://github.com/john-root-opsec">@john-root-opsec</a>
 
   <sub>MR. ROBOT // ROOT ACCESS<br>END OF MISSION FILE</sub>
 
