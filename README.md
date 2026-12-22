@@ -108,11 +108,94 @@ The exercise covered network reconnaissance, web enumeration, WordPress assessme
   <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/06-walkthrough.svg?v=7fca56120d690f945885a9f07c989f5f1cd84439" alt="06 / Walkthrough" width="100%">
 </div>
 
-This walkthrough follows the evidence in chronological order. Each screenshot is an original capture from the authorized TryHackMe Mr. Robot room.
+This section summarizes the technical progression of the lab. The complete visual evidence archive is presented in Section 07, while the final root-access and room-completion proof is presented in Section 08.
 
 ### 01 — VPN connection and target validation
 
 The lab connection was established first. The tunnel interface and reachability checks confirmed access to the target environment.
+
+
+
+
+
+### 02 — Service and web reconnaissance
+
+Nmap identified exposed services; the target landing page was then examined before deeper web enumeration.
+
+
+
+
+
+### 03 — Web-path discovery and HTTP inspection
+
+Gobuster mapped available paths. Burp Suite was used to inspect the WordPress login request and response.
+
+
+
+
+
+### 04 — WordPress assessment
+
+The next stage documents the credential-testing attempt and response, followed by WPScan enumeration, XML-RPC assessment, and administrator account discovery.
+
+
+
+
+
+
+
+
+
+
+
+### 05 — Shell preparation and initial foothold
+
+The reverse-shell tooling was researched, the lab WordPress theme editor was used during the exercise, and the firewall configuration and resulting shell connection were recorded.
+
+
+
+
+
+
+
+
+
+### 06 — Remote system enumeration and hash audit
+
+The remote shell was used to inspect the host and user context. Recovered hash material was then audited with John the Ripper as part of the CTF.
+
+
+
+
+
+### 07 — Privilege-escalation research and SUID discovery
+
+GTFOBins research informed the Nmap SUID investigation. The walkthrough records SUID discovery and the transition to the robot user; the final root-level proof is presented in Section 08.
+
+
+
+
+
+
+
+
+
+### 08 — CTF completion
+
+The final key recovery and room-completion evidence are presented in Section 08 — Results.
+
+
+
+---
+
+<a id="evidence"></a>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/07-evidence.svg?v=practical-evidence-v2" alt="07 / Practical Evidence — reconnaissance, web analysis, initial shell, and root access" width="100%">
+</div>
+
+This archive presents the original screenshots in execution order, from VPN validation through privilege-escalation preparation. The final root-access and TryHackMe completion captures are reserved for Section 08.
+
+### 01 — VPN connection and target validation
 
 <div align="center">
   <img src="./evidence/01-openvpn-connection.png" alt="Evidence 01 — OpenVPN connection" width="100%">
@@ -124,8 +207,6 @@ The lab connection was established first. The tunnel interface and reachability 
 
 ### 02 — Service and web reconnaissance
 
-Nmap identified exposed services; the target landing page was then examined before deeper web enumeration.
-
 <div align="center">
   <img src="./evidence/03-nmap-service-enumeration.png" alt="Evidence 03 — Nmap service enumeration" width="100%">
 </div>
@@ -136,8 +217,6 @@ Nmap identified exposed services; the target landing page was then examined befo
 
 ### 03 — Web-path discovery and HTTP inspection
 
-Gobuster mapped available paths. Burp Suite was used to inspect the WordPress login request and response.
-
 <div align="center">
   <img src="./evidence/05-gobuster-directory-enumeration.png" alt="Evidence 05 — Gobuster directory enumeration" width="100%">
 </div>
@@ -147,8 +226,6 @@ Gobuster mapped available paths. Burp Suite was used to inspect the WordPress lo
 </div>
 
 ### 04 — WordPress assessment
-
-The next stage documents the credential-testing attempt and response, followed by WPScan enumeration, XML-RPC assessment, and administrator account discovery.
 
 <div align="center">
   <img src="./evidence/07-hydra-wordpress-credential-testing.png" alt="Evidence 07 — Hydra credential-testing stage" width="100%">
@@ -172,8 +249,6 @@ The next stage documents the credential-testing attempt and response, followed b
 
 ### 05 — Shell preparation and initial foothold
 
-The reverse-shell tooling was researched, the lab WordPress theme editor was used during the exercise, and the firewall configuration and resulting shell connection were recorded.
-
 <div align="center">
   <img src="./evidence/12-php-reverse-shell-tool-research.png" alt="Evidence 12 — PHP reverse-shell tool research" width="100%">
 </div>
@@ -192,8 +267,6 @@ The reverse-shell tooling was researched, the lab WordPress theme editor was use
 
 ### 06 — Remote system enumeration and hash audit
 
-The remote shell was used to inspect the host and user context. Recovered hash material was then audited with John the Ripper as part of the CTF.
-
 <div align="center">
   <img src="./evidence/16-remote-shell-user-enumeration.png" alt="Evidence 16 — Remote-shell user enumeration" width="100%">
 </div>
@@ -202,9 +275,7 @@ The remote shell was used to inspect the host and user context. Recovered hash m
   <img src="./evidence/17-md5-password-hash-cracking.png" alt="Evidence 17 — MD5 password-hash audit" width="100%">
 </div>
 
-### 07 — Privilege-escalation research and root access
-
-GTFOBins research informed the Nmap SUID investigation. The evidence records SUID discovery, transition to the robot user, and the final root-level access stage.
+### 07 — Privilege-escalation research and user transition
 
 <div align="center">
   <img src="./evidence/18-gtfobins-nmap-privilege-escalation-reference.png" alt="Evidence 18 — GTFOBins Nmap privilege-escalation reference" width="100%">
@@ -218,36 +289,27 @@ GTFOBins research informed the Nmap SUID investigation. The evidence records SUI
   <img src="./evidence/20-user-privilege-transition-and-key2.png" alt="Evidence 20 — User privilege transition and second key" width="100%">
 </div>
 
-<div align="center">
-  <img src="./evidence/21-nmap-suid-root-privilege-escalation.png" alt="Evidence 21 — Nmap SUID root privilege escalation" width="100%">
-</div>
-
-### 08 — CTF completion
-
-The final capture confirms the three-key submission and completion of the TryHackMe room.
-
-<div align="center">
-  <img src="./evidence/22-mr-robot-ctf-all-three-keys-completed.png" alt="Evidence 22 — Three keys recovered and room completed" width="100%">
-</div>
-
----
-
-<a id="evidence"></a>
-<div align="center">
-  <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/07-evidence.svg?v=practical-evidence-v2" alt="07 / Practical Evidence — reconnaissance, web analysis, initial shell, and root access" width="100%">
-</div>
-
-Screenshots and supporting material are organized in the repository's **[`evidence/` directory](./evidence/)**.
-
-The evidence archive documents the practical stages of the lab, including reconnaissance, web enumeration, HTTP inspection, initial shell access, Linux enumeration, privilege escalation, and completion.
-
-For the expanded technical walkthrough, see **[`docs/methodology.md`](./docs/methodology.md)**.
+The original files are also available in the repository's **[`evidence/` directory](./evidence/)**. For the expanded technical explanation, see **[`docs/methodology.md`](./docs/methodology.md)**.
 
 ---
 
 <a id="results"></a>
 <div align="center">
   <img src="https://raw.githubusercontent.com/john-root-opsec/mr-robot-root-access/main/assets/readme-banners/08-results.svg?v=root-results-v2" alt="08 / Root Access Results — initial access obtained, root privileges achieved, and three keys recovered" width="100%">
+</div>
+
+The final section contains the decisive proof of root-level access and the completed TryHackMe challenge.
+
+### Root-level access — final privilege escalation
+
+<div align="center">
+  <img src="./evidence/21-nmap-suid-root-privilege-escalation.png" alt="Evidence 21 — Nmap SUID root privilege escalation" width="100%">
+</div>
+
+### CTF completion — all three keys recovered
+
+<div align="center">
+  <img src="./evidence/22-mr-robot-ctf-all-three-keys-completed.png" alt="Evidence 22 — Three keys recovered and room completed" width="100%">
 </div>
 
 <div align="center">
@@ -259,6 +321,7 @@ For the expanded technical walkthrough, see **[`docs/methodology.md`](./docs/met
 </div>
 
 ---
+
 <div align="center">
 
   <sub>FSOCIETY // MISSION ARCHIVE · FINAL TRANSMISSION</sub>
