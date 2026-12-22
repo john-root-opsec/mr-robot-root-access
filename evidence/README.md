@@ -2,7 +2,7 @@
 
 This directory contains the complete set of selected screenshots from the Mr. Robot CTF exercise, arranged in the order of the documented workflow.
 
-All 22 original image files are stored directly in this `evidence/` directory. The main repository README embeds them in chronological order under the Walkthrough section; this file remains the filename and evidence index.
+All 22 original image files are stored directly in this `evidence/` directory. The main repository README presents screenshots 01–20 in chronological order under **07 — Practical Evidence**, then places screenshots 21–22 under **08 — Root Access / Results** as the final proof. **06 — Walkthrough** contains the written stage-by-stage summary. This file remains the filename and evidence index.
 
 **Before publishing:** inspect every screenshot and redact temporary VPN endpoint details, public or private IP addresses that should not be disclosed, usernames or passwords, hashes, session cookies, authentication tokens, private keys, and unrelated personal information. In particular, review credential-testing, WPScan/XML-RPC, hash-cracking, shell, privilege-transition, and key-recovery screenshots carefully. Do not publish plaintext credentials or reusable secrets.
 
