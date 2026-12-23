@@ -152,19 +152,19 @@
   <circle cx="850" cy="34" r="3.1" fill="#a91a30"/>
   <circle cx="862" cy="34" r="3.1" fill="#5c5961"/>
   <path d="M1094 34H1106M1116 29V39M1125 29L1133 39M1133 29L1125 39" stroke="#c7bfc3" stroke-opacity=".72" stroke-width="1.1" fill="none"/>
-  <text x="878" y="37" font-family="monospace" font-size="10.8" font-weight="bold" fill="#e8e2e4">root@mr-robot:~</text>
+  <text x="989" y="37" text-anchor="middle" font-family="monospace" font-size="10.8" font-weight="bold" fill="#e8e2e4">root@mr-robot:~</text>
   <!-- command prompt and live cursor -->
   <text x="835" y="63" font-family="monospace" font-size="11" font-weight="bold" fill="#ff4058">root@mr-robot:~#</text>
-  <text x="930" y="63" font-family="monospace" font-size="11" fill="#e8dfe2">nmap</text>
-  <rect x="1026" y="55" width="4.2" height="9" rx=".5" fill="#f12b45">
+  <text x="954" y="63" font-family="monospace" font-size="11" fill="#e8dfe2">nmap</text>
+  <rect x="987" y="55" width="4.2" height="9" rx=".5" fill="#f12b45">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
   <!-- Nmap service discovery output -->
   <text x="835" y="78" font-family="monospace" font-size="10.4" fill="#d9d1d4">Nmap service discovery</text>
   <g font-family="monospace" font-size="10.6">
     <text x="835" y="94" fill="#9e9298">PORT</text><text x="879" y="94" fill="#9e9298">STATE</text><text x="928" y="94" fill="#9e9298">SERVICE</text>
-    <text x="835" y="108" fill="#d9d1d4">22/tcp</text><text x="879" y="108" fill="#ff5368">open</text><text x="928" y="108" fill="#d9d1d4">ssh</text>
-    <text x="835" y="122" fill="#d9d1d4">80/tcp</text><text x="879" y="122" fill="#ff5368">open</text><text x="928" y="122" fill="#d9d1d4">http</text>
+    <text x="835" y="110" fill="#d9d1d4">22/tcp</text><text x="879" y="110" fill="#ff5368">open</text><text x="928" y="110" fill="#d9d1d4">ssh</text>
+    <text x="835" y="126" fill="#d9d1d4">80/tcp</text><text x="879" y="126" fill="#ff5368">open</text><text x="928" y="126" fill="#d9d1d4">http</text>
   </g>
   <!-- compact activity waveform -->
   <g fill="#ed2944" filter="url(#cubeBloom)">
