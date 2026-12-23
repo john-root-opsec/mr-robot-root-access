@@ -142,7 +142,7 @@
     <path d="M17 24L22 29L32 18" fill="none" stroke="#7dffb2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="24" y="44" text-anchor="middle" font-family="monospace" font-size="5.5" fill="#d5ffe5">ROOT</text>
   </g>
-  <text x="836" y="143" font-family="monospace" font-size="12.5" letter-spacing=".7" fill="#c98b93">RECON / WEB / ROOT — 12 FILES</text>
+  <text x="836" y="136" font-family="monospace" font-size="12.5" letter-spacing="0" fill="#c98b93">RECON / WEB / ROOT — 12 FILES</text>
   <!-- compact activity waveform -->
   <g fill="#ed2944" filter="url(#cubeBloom)">
     <rect x="1082" y="53" width="2.2" height="8"><animate attributeName="height" values="5;10;5" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="56;51;56" dur="1.3s" repeatCount="indefinite"/></rect>
