@@ -126,18 +126,18 @@
   <circle cx="850" cy="34" r="3.1" fill="#a91a30"/>
   <circle cx="862" cy="34" r="3.1" fill="#5c5961"/>
   <path d="M1094 34H1106M1116 29V39M1125 29L1133 39M1133 29L1125 39" stroke="#c7bfc3" stroke-opacity=".72" stroke-width="1.1" fill="none"/>
-  <text x="878" y="37" font-family="monospace" font-size="12.5" font-weight="bold" fill="#e8e2e4">root@mr-robot:~</text>
+  <text x="989" y="37" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="bold" fill="#e8e2e4">root@mr-robot:~</text>
   <!-- command prompt and live cursor -->
   <text x="835" y="63" font-family="monospace" font-size="13" font-weight="bold" fill="#ff4058">root@mr-robot:~#</text>
-  <text x="930" y="63" font-family="monospace" font-size="13" fill="#e8dfe2">id</text>
-  <rect x="1026" y="55" width="4.2" height="9" rx=".5" fill="#f12b45">
+  <text x="976" y="63" font-family="monospace" font-size="13" fill="#e8dfe2">id</text>
+  <rect x="998" y="55" width="4.2" height="9" rx=".5" fill="#f12b45">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
   <!-- Original Walkthrough shell output -->
-  <text x="835" y="78" font-family="monospace" font-size="12.2" fill="#d9d1d4">uid=0(root) gid=0(root)</text>
+  <text x="835" y="80" font-family="monospace" font-size="12.2" fill="#d9d1d4">uid=0(root) gid=0(root)</text>
   <g font-family="monospace" font-size="12.5">
-    <text x="835" y="94" fill="#d9d1d4">Linux privilege context</text>
-    <text x="835" y="108" fill="#d9d1d4">interactive shell session</text>
+    <text x="835" y="98" fill="#d9d1d4">Linux privilege context</text>
+    <text x="835" y="116" fill="#d9d1d4">interactive shell session</text>
     
   </g>
   <!-- compact activity waveform -->
